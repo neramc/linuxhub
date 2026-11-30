@@ -81,8 +81,8 @@
   },
   "debian": {
     "releases": {
-      "failingSince": "2026-11-29",
-      "lastError": "HTTP 500"
+      "failingSince": null,
+      "lastError": null
     },
     "mirrors": {
       "failingSince": null,
@@ -152,7 +152,7 @@
   "gentoo": {
     "releases": {
       "failingSince": "2026-11-29",
-      "lastError": "HTTP 404 for https://distfiles.gentoo.org/releases/ppc/autobuilds/20261104T034557Z/install-ppc64le-minimal-20261104T034557Z.iso.DIGESTS"
+      "lastError": "HTTP 404 for https://distfiles.gentoo.org/releases/arm64/autobuilds/20261101T233055Z/di-arm64-cloudinit-20261101T233055Z.qcow2.DIGESTS"
     },
     "mirrors": {
       "failingSince": null,
@@ -251,8 +251,8 @@
   },
   "nixos": {
     "releases": {
-      "failingSince": "2026-11-28",
-      "lastError": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso.sha256 redirects to an unexpected place: https://releases.nixos.org/nixos/26.11/nixos-26.11beta506.113c61690ba6/nixos-graphical-26.11beta506.113c61690ba6-x86_64-linux.iso.sha256"
+      "failingSince": null,
+      "lastError": null
     },
     "mirrors": {
       "failingSince": null,
