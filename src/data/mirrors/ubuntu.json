@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -193,6 +193,14 @@
       "url": "https://deb.campolargo.pr.gov.br/ubuntu/releases/",
       "country": "BR",
       "name": "Prefeitura Municipal de Campo Largo",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.pop-sc.rnp.br/mirror/ubuntu-releases/",
+      "country": "BR",
+      "name": "PoP-SC/RNP",
       "lat": null,
       "lon": null,
       "score": null
@@ -2225,14 +2233,6 @@
       "url": "https://mirror.nexcess.net/ubuntu-releases/",
       "country": "US",
       "name": "Nexcess",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.pilotfiber.com/ubuntu-iso/",
-      "country": "US",
-      "name": "Pilot Fiber",
       "lat": null,
       "lon": null,
       "score": null

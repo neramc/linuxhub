@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrors.rockylinux.org/mirrormanager/mirrors"
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "mirrors": [
     {
       "url": "https://at.mirrors.cicku.me/rocky/",
@@ -577,6 +577,14 @@
       "url": "https://ftp.kaist.ac.kr/pub/rocky/",
       "country": "KR",
       "name": "ftp.kaist.ac.kr",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.krfoss.org/rocky/",
+      "country": "KR",
+      "name": "mirror.krfoss.org",
       "lat": null,
       "lon": null,
       "score": null

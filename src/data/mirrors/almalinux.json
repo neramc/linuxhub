@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrors.almalinux.org/"
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "mirrors": [
     {
       "url": "https://mirror.sitsa.com.ar/almalinux/",
@@ -121,6 +121,14 @@
       "url": "https://mirror.yer.az/almalinux/",
       "country": "AZ",
       "name": "mirror.yer.az",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.limda.net/almalinux/",
+      "country": "BD",
+      "name": "mirror.limda.net",
       "lat": null,
       "lon": null,
       "score": null
@@ -358,14 +366,6 @@
       "score": null
     },
     {
-      "url": "https://mirror.sjtu.edu.cn/almalinux/",
-      "country": "CN",
-      "name": "mirror.sjtu.edu.cn",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://mirrors.aliyun.com/almalinux/",
       "country": "CN",
       "name": "mirrors.aliyun.com",
@@ -374,25 +374,9 @@
       "score": null
     },
     {
-      "url": "https://mirrors.qlu.edu.cn/almalinux/",
-      "country": "CN",
-      "name": "mirrors.qlu.edu.cn",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://mirrors.tencent.com/almalinux/",
       "country": "CN",
       "name": "mirrors.tencent.com",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirrors.zju.edu.cn/almalinux/",
-      "country": "CN",
-      "name": "mirrors.zju.edu.cn",
       "lat": null,
       "lon": null,
       "score": null
@@ -638,14 +622,6 @@
       "score": null
     },
     {
-      "url": "https://mirror.hostarts.dz/almalinux/",
-      "country": "DZ",
-      "name": "mirror.hostarts.dz",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://mirror.cedia.org.ec/almalinux/",
       "country": "EC",
       "name": "mirror.cedia.org.ec",
@@ -734,6 +710,14 @@
       "score": null
     },
     {
+      "url": "https://www.nic.funet.fi/pub/mirrors/almalinux.org/",
+      "country": "FI",
+      "name": "nic.funet.fi",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://almalinux.mirrors.ovh.net/",
       "country": "FR",
       "name": "almalinux.mirrors.ovh.net",
@@ -761,6 +745,14 @@
       "url": "https://mirror.in2p3.fr/pub/linux/almalinux/",
       "country": "FR",
       "name": "mirror.in2p3.fr",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://almalinux.mirror.katapult.io/",
+      "country": "GB",
+      "name": "almalinux.mirror.katapult.io",
       "lat": null,
       "lon": null,
       "score": null
@@ -873,14 +865,6 @@
       "url": "https://mirror.amscloud.co.id/almalinux/",
       "country": "ID",
       "name": "mirror.amscloud.co.id",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.citrahost.com/almalinux/",
-      "country": "ID",
-      "name": "mirror.citrahost.com",
       "lat": null,
       "lon": null,
       "score": null
@@ -1054,14 +1038,6 @@
       "score": null
     },
     {
-      "url": "https://alma.acidman.thelefty.org/almalinux/",
-      "country": "JP",
-      "name": "alma.acidman.thelefty.org",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://ftp.iij.ad.jp/pub/linux/almalinux/",
       "country": "JP",
       "name": "ftp.iij.ad.jp",
@@ -1145,14 +1121,6 @@
       "url": "https://mirror.elice.io/almalinux/",
       "country": "KR",
       "name": "mirror.elice.io",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.krfoss.org/almalinux/",
-      "country": "KR",
-      "name": "mirror.krfoss.org",
       "lat": null,
       "lon": null,
       "score": null
@@ -1358,6 +1326,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.nforce.com/pub/linux/almalinux/",
+      "country": "NL",
+      "name": "mirror.nforce.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.nl.leaseweb.net/almalinux/",
       "country": "NL",
       "name": "mirror.nl.leaseweb.net",
@@ -1409,14 +1385,6 @@
       "url": "https://mirrors.xtom.nl/almalinux/",
       "country": "NL",
       "name": "mirrors.xtom.nl",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://almalinux.uib.no/",
-      "country": "NO",
-      "name": "almalinux.uib.no",
       "lat": null,
       "lon": null,
       "score": null
@@ -1961,6 +1929,14 @@
       "url": "https://linux-mirrors.fnal.gov/linux/almalinux/",
       "country": "US",
       "name": "linux-mirrors.fnal.gov",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.01link.hk/almalinux/",
+      "country": "US",
+      "name": "mirror.01link.hk",
       "lat": null,
       "lon": null,
       "score": null
