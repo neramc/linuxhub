@@ -8,20 +8,32 @@
  *   pages. They decide what is offered: every file they link under
  *   distfiles.gentoo.org/releases/<arch>/autobuilds/<build>/ is read (the
  *   Minimal Installation CD, the LiveGUI USB image, every stage archive of the
- *   "Stages" and "Stages (advanced)" tabs, the QCOW2 disk images), each with
- *   the build timestamp the page links today. The top page lists the
- *   architecture pages; one this module neither reads nor knowingly leaves out
- *   makes the sync throw.
+ *   "Stages" and "Stages (advanced)" tabs, the QCOW2 disk images). The top
+ *   page lists the architecture pages; one this module neither reads nor
+ *   knowingly leaves out makes the sync throw.
+ * - distfiles.gentoo.org/releases/<arch>/autobuilds/latest-{stage3,iso,qcow2}.txt:
+ *   clearsigned lists of "<build>/<file> <bytes>", the only exact sizes the
+ *   project publishes (the pages round them). Read for every architecture
+ *   before its page is used: they name the current build of each file, which
+ *   is what a file's URL and size are taken from when it is newer than the
+ *   build the page links.
+ *
+ *   The pages are rebuilt per architecture on each architecture's own schedule
+ *   and are served from a cache, so they lag behind distfiles: on 2026-11-30
+ *   the ppc page (last built 2026-11-07) still linked builds 20261022–20261105
+ *   that distfiles had already pruned, and the amd64 page linked a 2026-09-13
+ *   LiveGUI image that was gone, while the next build to be pruned took the
+ *   arm64 page's QCOW2 link with it. Taking the newer of the page's build and
+ *   the list's turns those into the current files instead of a 404. A file the
+ *   page links whose build is pruned and that no list names any more is left
+ *   out (the item is no longer published); it never fails the whole distro,
+ *   whose data would otherwise stay frozen for days.
  * - distfiles.gentoo.org/releases/<arch>/autobuilds/<build>/<file>.DIGESTS: the
  *   checksum file of each image on the origin host (clearsigned; SHA-512 and
  *   BLAKE2b; SHA-512 is used, the strongest type that the site shows commands
  *   for). Each file also has a detached .asc (OpenPGP signature), linked as
- *   its signature when the page links it. Gentoo publishes no torrents.
- * - distfiles.gentoo.org/releases/<arch>/autobuilds/latest-{stage3,iso,qcow2}.txt:
- *   clearsigned lists of "<build>/<file> <bytes>", the only exact sizes the
- *   project publishes (the pages round them). A file that is not in them
- *   (the page can be a few hours ahead of or behind the lists) keeps size null
- *   and run.ts asks the official URL.
+ *   its signature when the page links one for the same file name. Gentoo
+ *   publishes no torrents.
  * - api.gentoo.org/mirrors/distfiles.xml: the official source mirror list (the
  *   machine-readable file that www.gentoo.org/downloads/mirrors/, where the
  *   download pages send users, is generated from; both list the same HTTPS
@@ -74,7 +86,8 @@
  * Fails closed: a page without links, a file name or architecture this module
  * does not know, two files for the same edition, architecture and format, a
  * missing SHA-512, no amd64 Minimal Installation CD and openrc stage, or a
- * mirror list without groups or HTTPS entries throw.
+ * mirror list without groups or HTTPS entries throw. A page build that no
+ * longer exists and that no latest list carries is left out, not thrown.
  */
 
 import type { Artifact, Edition, Mirror, Release } from "../../../src/lib/data-schemas";
@@ -188,11 +201,18 @@ interface Found {
   dir: string;
   ts: string;
   file: string;
+  /** Bytes from the latest list, when one names the file (the page rounds sizes). */
+  size: number | null;
+  /** The page links a detached signature (.asc) for this file. */
+  signed: boolean;
   arch: Arch;
   format: Artifact["format"];
   def: EditionDef;
-  /** Which latest-*.txt lists the file's size. */
-  list: "stage3" | "iso" | "qcow2";
+}
+
+/** A file checked against a live build, with the SHA-512 of its .DIGESTS. */
+interface Live extends Found {
+  hash: string;
 }
 
 /** Classifies a linked file: null when it is deliberately left out, throws when unknown. */
@@ -200,7 +220,7 @@ function classify(
   dir: string,
   ts: string,
   file: string,
-): Omit<Found, "dir" | "ts" | "file"> | null {
+): Omit<Found, "dir" | "ts" | "file" | "size" | "signed"> | null {
   const where = `${SITE}${dir}/`;
   const install = INSTALL.exec(file)?.groups;
   if (install) {
@@ -211,7 +231,6 @@ function classify(
     return {
       arch,
       format: "iso",
-      list: "iso",
       def: {
         id: "install-minimal",
         name: "Minimal Installation CD",
@@ -229,7 +248,6 @@ function classify(
     return {
       arch,
       format: "iso",
-      list: "iso",
       def: { id: "livegui", name: "LiveGUI USB Image", desktop: "kde", kind: "live", rank: "0-1" },
     };
   }
@@ -252,7 +270,6 @@ function classify(
     return {
       arch: sub.arch,
       format: "tar.xz",
-      list: "stage3",
       def: {
         id: `stage-${id}`,
         name: `Stage (${all.map((t) => LABELS[t] ?? t).join(", ")})`,
@@ -271,7 +288,6 @@ function classify(
     return {
       arch: sub.arch,
       format: "qcow2",
-      list: "qcow2",
       def: {
         id: cloud ? "qcow2-cloudinit" : "qcow2-console",
         name: cloud ? "QCOW2 disk image (cloud-init)" : "QCOW2 disk image (no root password)",
@@ -285,6 +301,9 @@ function classify(
   throw new Error(`${where} links a file this module does not know: ${file} (${ts})`);
 }
 
+/** A file name (or a "<build>/<file>" path) with its build stamp taken out: the same file in any build. */
+const stem = (name: string) => name.replace(/\d{8}T\d{6}Z/, "<ts>");
+
 /** Reads the files an architecture page links (the main files, and which have a signature). */
 async function readPage(dir: string) {
   const url = `${SITE}${dir}/`;
@@ -295,17 +314,55 @@ async function readPage(dir: string) {
     "g",
   );
   for (const m of html.matchAll(re)) links.add(`${m[1]}/${m[2]}`);
-  const signed = new Set([...links].filter((l) => l.endsWith(".asc")).map((l) => l.slice(0, -4)));
+  const signed = new Set(
+    [...links]
+      .filter((l) => l.endsWith(".asc"))
+      .map((l) => stem((l.split("/")[1] ?? "").slice(0, -4))),
+  );
   const files = [...links].filter((l) => !l.endsWith(".asc")).sort();
   if (!files.length) throw new Error(`no autobuilds links on ${url}`);
   return { url, files, signed };
 }
 
-/** The "<build>/<file> <bytes>" lines of a latest-*.txt list. */
-function parseSizes(text: string): Map<string, number> {
-  const out = new Map<string, number>();
-  for (const m of text.matchAll(/^(\d{8}T\d{6}Z\/\S+) (\d+)\s*$/gm))
-    out.set(m[1] as string, Number(m[2]));
+/** One build of a file, as a latest-*.txt list names it. */
+interface Listed {
+  ts: string;
+  file: string;
+  size: number;
+}
+
+/** The lists that carry the current build of each kind of file Gentoo publishes. */
+const KINDS = ["iso", "stage3", "qcow2"] as const;
+
+/**
+ * The current build of every file an architecture publishes, from its
+ * latest-<kind>.txt lists, keyed by the file name with its build stamp taken
+ * out. The lists are Gentoo's own "latest" statements, refreshed hourly from
+ * distfiles as builds land, so they name a file's live build after the page's
+ * link to the build they replaced has gone. A kind the architecture does not
+ * publish answers 404 and is skipped.
+ */
+async function readLists(dir: string): Promise<Map<string, Listed>> {
+  const out = new Map<string, Listed>();
+  for (const kind of KINDS) {
+    const url = `${RELEASES}${dir}/autobuilds/latest-${kind}.txt`;
+    let text: string;
+    try {
+      text = await getText(url);
+    } catch (error) {
+      // A 404/410 is a kind this architecture does not publish; the page links no such file either.
+      if (
+        error instanceof RobotsDisallowed ||
+        (error instanceof HttpError && (error.status === 404 || error.status === 410))
+      )
+        continue;
+      throw error;
+    }
+    for (const m of text.matchAll(/^(\d{8}T\d{6}Z)\/(\S+) (\d+)\s*$/gm)) {
+      const [, ts = "", file = "", size = "0"] = m;
+      out.set(stem(file), { ts, file, size: Number(size) });
+    }
+  }
   return out;
 }
 
@@ -355,20 +412,31 @@ export default defineSource({
     if (missing.length) throw new Error(`${SITE} no longer lists: ${missing}`);
 
     const found: Found[] = [];
-    const signed = new Set<string>();
     for (const dir of PAGES) {
       const page = await readPage(dir);
+      const current = await readLists(dir);
       let kept = 0;
       for (const path of page.files) {
-        const [ts = "", file = ""] = path.split("/");
-        const item = classify(dir, ts, file);
+        const [pageTs = "", pageFile = ""] = path.split("/");
+        const item = classify(dir, pageTs, pageFile);
         if (!item) {
           ctx.log(`left out ${dir}/${path}`);
           continue;
         }
+        // The page keeps linking the build it was generated with, and distfiles prunes a
+        // build once a newer one lands: the later of the page's build and the latest list's
+        // is the one that exists and is current.
+        const listed = current.get(stem(pageFile));
+        const build = listed && listed.ts >= pageTs ? listed : null;
         kept++;
-        found.push({ dir, ts, file, ...item });
-        if (page.signed.has(path)) signed.add(`${dir}/${path}`);
+        found.push({
+          dir,
+          ts: build?.ts ?? pageTs,
+          file: build?.file ?? pageFile,
+          size: build?.size ?? null,
+          signed: page.signed.has(stem(pageFile)),
+          ...item,
+        });
       }
       if (!kept) throw new Error(`nothing usable on ${page.url}`);
     }
@@ -380,32 +448,38 @@ export default defineSource({
       if (seen.has(key)) throw new Error(`two files for ${key}: ${f.file}`);
       seen.add(key);
     }
-    for (const need of ["install-minimal/x86_64/iso", "stage-openrc/x86_64/tar.xz"])
-      if (!seen.has(need)) throw new Error(`no ${need} on ${SITE}amd64/`);
 
-    // Exact sizes from the clearsigned latest-*.txt lists, one per architecture and kind.
-    const sizes = new Map<string, number>();
-    for (const dir of PAGES) {
-      for (const list of ["stage3", "iso", "qcow2"] as const) {
-        if (!found.some((f) => f.dir === dir && f.list === list)) continue;
-        const url = `${RELEASES}${dir}/autobuilds/latest-${list}.txt`;
-        try {
-          for (const [path, size] of parseSizes(await getText(url)))
-            sizes.set(`${dir}/${path}`, size);
-        } catch (error) {
-          // Sizes are optional: run.ts asks the official URL for the ones that stay null.
-          if (error instanceof RobotsDisallowed || !(error instanceof HttpError)) throw error;
-          ctx.log(`no sizes from ${url}: ${error.message}`);
-        }
-      }
-    }
-
-    const byEdition = new Map<string, { def: EditionDef; artifacts: Artifact[] }>();
+    // Each file's SHA-512 from the origin's .DIGESTS.
+    const live: Live[] = [];
     for (const f of found) {
       const base = `${RELEASES}${f.dir}/autobuilds/${f.ts}/${f.file}`;
       const digests = `${base}.DIGESTS`;
-      const hash = sha512Of(await getText(digests), f.file);
+      let text: string;
+      try {
+        text = await getText(digests);
+      } catch (error) {
+        // A page-only file whose build was pruned is no longer published: leave it out
+        // rather than keep the whole distro's data frozen on a link nothing can download.
+        if (error instanceof HttpError && error.status === 404) {
+          ctx.log(
+            `left out ${f.dir}/${f.ts}/${f.file}: its build is gone and no latest list names it`,
+          );
+          continue;
+        }
+        throw error;
+      }
+      const hash = sha512Of(text, f.file);
       if (!hash) throw new Error(`${digests} has no SHA-512 for ${f.file}`);
+      live.push({ ...f, hash });
+    }
+
+    const present = new Set(live.map((f) => `${f.def.id}/${f.arch}/${f.format}`));
+    for (const need of ["install-minimal/x86_64/iso", "stage-openrc/x86_64/tar.xz"])
+      if (!present.has(need)) throw new Error(`no ${need} on ${SITE}amd64/`);
+
+    const byEdition = new Map<string, { def: EditionDef; artifacts: Artifact[] }>();
+    for (const f of live) {
+      const base = `${RELEASES}${f.dir}/autobuilds/${f.ts}/${f.file}`;
       const entry = byEdition.get(f.def.id) ?? { def: f.def, artifacts: [] };
       entry.artifacts.push({
         arch: f.arch,
@@ -414,9 +488,9 @@ export default defineSource({
         // Mirrors carry the same tree as distfiles.gentoo.org: root + releases/<arch>/autobuilds/…
         path: `releases/${f.dir}/autobuilds/${f.ts}/${f.file}`,
         url: base,
-        size: sizes.get(`${f.dir}/${f.ts}/${f.file}`) ?? null,
-        checksum: { type: "sha512", value: hash, url: digests },
-        signatureUrl: signed.has(`${f.dir}/${f.ts}/${f.file}`) ? `${base}.asc` : null,
+        size: f.size,
+        checksum: { type: "sha512", value: f.hash, url: `${base}.DIGESTS` },
+        signatureUrl: f.signed ? `${base}.asc` : null,
         torrentUrl: null,
       });
       byEdition.set(f.def.id, entry);
@@ -433,7 +507,7 @@ export default defineSource({
       }));
 
     // The amd64 Minimal Installation CD (checked above) names the release.
-    const anchor = found.find((f) => f.def.id === "install-minimal" && f.arch === "x86_64");
+    const anchor = live.find((f) => f.def.id === "install-minimal" && f.arch === "x86_64");
     const date = (anchor?.ts ?? "").slice(0, 8);
     if (!date) throw new Error(`no amd64 Minimal Installation CD on ${SITE}amd64/`);
     const release: Release = {
