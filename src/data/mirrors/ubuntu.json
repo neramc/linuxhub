@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -638,6 +638,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.netsite.dk/ubuntu/releases/",
+      "country": "DK",
+      "name": "Netsite",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.one.com/ubuntu-cd/",
       "country": "DK",
       "name": "One.com",
@@ -713,6 +721,14 @@
       "url": "https://ftp.rediris.es/mirror/ubuntu-releases/",
       "country": "ES",
       "name": "RedIRIS",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://ftp.udc.es/ubuntu-releases/",
+      "country": "ES",
+      "name": "Oficina de Software Libre - CIXUG",
       "lat": null,
       "lon": null,
       "score": null
@@ -817,14 +833,6 @@
       "url": "https://ubuntu.syxpi.fr/ubuntu-releases/",
       "country": "FR",
       "name": "Syxpi's Ubuntu Mirror",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://ubuntu.univ-nantes.fr/ubuntu-cd/",
-      "country": "FR",
-      "name": "Université de Nantes",
       "lat": null,
       "lon": null,
       "score": null
