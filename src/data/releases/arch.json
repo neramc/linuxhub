@@ -4,15 +4,15 @@
     "https://archlinux.org/releng/releases/json/",
     "https://geo.mirror.pkgbuild.com/images/latest/"
   ],
-  "updated": "2026-11-15",
+  "updated": "2026-12-02",
   "releases": [
     {
-      "version": "2026.11.01",
+      "version": "2026.12.01",
       "channel": "rolling",
       "codename": null,
-      "releaseDate": "2026-11-01",
+      "releaseDate": "2026-12-01",
       "eol": null,
-      "notesUrl": "https://archlinux.org/releng/releases/2026.11.01/",
+      "notesUrl": "https://archlinux.org/releng/releases/2026.12.01/",
       "editions": [
         {
           "id": "live",
@@ -23,17 +23,17 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "archlinux-2026.11.01-x86_64.iso",
-              "path": "iso/2026.11.01/archlinux-2026.11.01-x86_64.iso",
-              "url": "https://geo.mirror.pkgbuild.com/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso",
-              "size": 1317568512,
+              "file": "archlinux-2026.12.01-x86_64.iso",
+              "path": "iso/2026.12.01/archlinux-2026.12.01-x86_64.iso",
+              "url": "https://geo.mirror.pkgbuild.com/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso",
+              "size": 1333084160,
               "checksum": {
                 "type": "sha256",
-                "value": "01bcdcf01af2f7d58f2794899c834770d25c9bfc945bd092b32bb66672a4a216",
-                "url": "https://archlinux.org/iso/2026.11.01/sha256sums.txt"
+                "value": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+                "url": "https://archlinux.org/iso/2026.12.01/sha256sums.txt"
               },
-              "signatureUrl": "https://archlinux.org/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso.sig",
-              "torrentUrl": "https://archlinux.org/releng/releases/2026.11.01/torrent/"
+              "signatureUrl": "https://archlinux.org/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso.sig",
+              "torrentUrl": "https://archlinux.org/releng/releases/2026.12.01/torrent/"
             }
           ]
         },
@@ -46,16 +46,16 @@
             {
               "arch": "x86_64",
               "format": "qcow2",
-              "file": "Arch-Linux-x86_64-basic-20261115.625457.qcow2",
+              "file": "Arch-Linux-x86_64-basic-20261201.633489.qcow2",
               "path": null,
-              "url": "https://geo.mirror.pkgbuild.com/images/v20261115.625457/Arch-Linux-x86_64-basic-20261115.625457.qcow2",
-              "size": 525926400,
+              "url": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-basic-20261201.633489.qcow2",
+              "size": 509607936,
               "checksum": {
                 "type": "sha256",
-                "value": "8c5b86a30573e373140158d7c019ba8244f9a8c1344e496f69052029e2a55b33",
-                "url": "https://geo.mirror.pkgbuild.com/images/v20261115.625457/Arch-Linux-x86_64-basic-20261115.625457.qcow2.SHA256"
+                "value": "2313138f1fc50afbdce29f9ed800a3671e11397b48733b96212ffb197b620b05",
+                "url": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-basic-20261201.633489.qcow2.SHA256"
               },
-              "signatureUrl": "https://geo.mirror.pkgbuild.com/images/v20261115.625457/Arch-Linux-x86_64-basic-20261115.625457.qcow2.sig",
+              "signatureUrl": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-basic-20261201.633489.qcow2.sig",
               "torrentUrl": null
             }
           ]
@@ -69,16 +69,16 @@
             {
               "arch": "x86_64",
               "format": "qcow2",
-              "file": "Arch-Linux-x86_64-cloudimg-20261115.625457.qcow2",
+              "file": "Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2",
               "path": null,
-              "url": "https://geo.mirror.pkgbuild.com/images/v20261115.625457/Arch-Linux-x86_64-cloudimg-20261115.625457.qcow2",
-              "size": 569933312,
+              "url": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2",
+              "size": 570939392,
               "checksum": {
                 "type": "sha256",
-                "value": "dbd02830f6eb0fe07ef6e5edaddbae8b577ce4296d9e79118904704cce0a1f60",
-                "url": "https://geo.mirror.pkgbuild.com/images/v20261115.625457/Arch-Linux-x86_64-cloudimg-20261115.625457.qcow2.SHA256"
+                "value": "5f4797b16fa8a3eb8a0fcb1bb14ba779e5f229122a23c605715ad43a4d57f361",
+                "url": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2.SHA256"
               },
-              "signatureUrl": "https://geo.mirror.pkgbuild.com/images/v20261115.625457/Arch-Linux-x86_64-cloudimg-20261115.625457.qcow2.sig",
+              "signatureUrl": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2.sig",
               "torrentUrl": null
             }
           ]
