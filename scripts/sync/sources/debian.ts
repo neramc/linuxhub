@@ -68,11 +68,19 @@
  * (webwml "remove all unneeded info from obsolete release") while the release
  * table still lists the line as supported until 2028-06-30 and its images stay
  * in cdimage/archive/12.15.0/: the release page's link answers 403, so the sync
- * reads the official tree of the point release the release page names — one
- * directory per architecture, iso-cd holding the netinst image and iso-dvd the
- * DVD set, each with its SHA512SUMS. That is the same set of images the page
- * offered (the ports the data model cannot represent stay out), and mirrors do
- * not carry the archive, so their paths are null like any older line's.
+ * reads the official tree of the point release the release page names — its
+ * directory is named with the ISO's own version (the page's "12.15" is
+ * "12.15.0"), and holds one directory per architecture, iso-cd holding the
+ * netinst image and iso-dvd the DVD set, each with its SHA512SUMS. That is the
+ * same set of images the page offered (the ports the data model cannot
+ * represent stay out), and mirrors do not carry the archive, so their paths are
+ * null like any older line's. The tree is read by those names, never by its
+ * autoindex: cdimage answers a share of its listing pages with HTTP 500 (5 of
+ * 15 on 2026-12-04, when this line's sync had just failed on a bare "HTTP
+ * 500") while the files below them answer 200, and an architecture the tree
+ * does not carry answers 404 on its SHA512SUMS. Only when that directory holds
+ * no images at all is the archive's listing read, to find a point release
+ * rebuilt under another build number.
  *
  * Fails closed when the release table or one of the pages changes shape, when
  * the page offers an image that its checksum file lacks, when the installer
@@ -85,7 +93,7 @@ import type { Artifact, Edition, Mirror, Release } from "../../../src/lib/data-s
 import type { Desktop } from "../../../src/lib/taxonomy";
 import { getText, HttpError, request } from "../http";
 import { parseChecksums } from "../lib/checksums";
-import { debianArch } from "../lib/debarch";
+import { debianArch, MAPPED_ARCHES } from "../lib/debarch";
 import { listDirectory } from "../lib/dirlist";
 import { countryCode, withSlash } from "../lib/mirrors";
 import { compareVersions } from "../lib/versions";
@@ -222,7 +230,19 @@ async function sumsOf(dir: string): Promise<Sums> {
     const signatureUrl = (await exists(`${dir}${name}.sign`)) ? `${dir}${name}.sign` : null;
     return { url: `${dir}${name}`, type, values, signatureUrl };
   }
-  throw new Error(`no SHA512SUMS or SHA256SUMS in ${dir}`);
+  // 404, so that a caller reading a tree it does not know can tell a directory
+  // the host does not carry from a directory whose checksum files changed name.
+  throw new HttpError(`no SHA512SUMS or SHA256SUMS in ${dir}`, dir, 404);
+}
+
+/** An image directory's sums, or null when the host does not carry the directory. */
+async function sumsOrNull(dir: string): Promise<Sums | null> {
+  try {
+    return await sumsOf(dir);
+  } catch (error) {
+    if (error instanceof HttpError && error.status === 404) return null;
+    throw error;
+  }
 }
 
 /**
@@ -371,46 +391,28 @@ function installerEditionList(line: Line, netinst: Artifact[], dvd: Artifact[]):
 }
 
 /**
- * The installer images of a line Debian publishes without a download page: the
- * point release's directory in cdimage's archive. The tree is the release's own
- * (one directory per architecture, iso-cd and iso-dvd inside), so it says what
- * the removed page said; files are found by the release's own names in each
- * directory's SHA512SUMS, which is also the checksum shown.
+ * The netinst and DVD-1 images of one archived point release directory: its
+ * iso-cd holds the release's netinst image and its iso-dvd the DVD set, each
+ * with a SHA512SUMS, which is also the checksum shown. The architectures are the
+ * data model's, alphabetically, read by their directory names; a port the tree
+ * does not carry answers 404 on its checksum file.
  */
-async function archiveInstaller(
-  line: Line,
-  version: string,
-  log: (message: string) => void,
-): Promise<{ source: string; editions: Edition[] }> {
-  const build = (await listDirectory(`${CD}cdimage/archive/`))
-    .map((name) => name.match(/^(\d+\.\d+\.\d+)\/$/)?.[1])
-    .filter((name): name is string => Boolean(name))
-    .filter((name) => name.startsWith(`${version}.`))
-    .sort(compareVersions)
-    .pop();
-  if (!build) throw new Error(`no archived images for Debian ${version} in ${CD}cdimage/archive/`);
-  const base = `${CD}cdimage/archive/${build}`;
-  log(`${base}: the line's debian-installer page is gone, its images are in the archive tree`);
+async function archivedImages(
+  base: string,
+  build: string,
+): Promise<{ netinst: Artifact[]; dvd: Artifact[] }> {
   const netinst: Artifact[] = [];
   const dvd: Artifact[] = [];
-  for (const entry of (await listDirectory(`${base}/`)).sort()) {
-    if (!entry.endsWith("/")) continue;
-    const debArch = entry.slice(0, -1);
-    // Not architectures, and ports the data model has no key for.
-    if (debArch === "source" || debArch === "trace") continue;
-    const arch = debianArch(debArch, base);
-    if (!arch) continue;
-    const dirs = await listDirectory(`${base}/${debArch}/`);
-    if (!dirs.includes("iso-cd/")) continue;
+  for (const [debArch, arch] of MAPPED_ARCHES) {
     const cdDir = `${base}/${debArch}/iso-cd/`;
-    const cdSums = await sumsOf(cdDir);
-    const name = `debian-${build}-${debArch}-netinst.iso`;
-    const file = [...cdSums.values.keys()].find((f) => f === name);
-    if (!file) throw new Error(`${cdDir} has no ${name}`);
+    const cdSums = await sumsOrNull(cdDir);
+    if (!cdSums) continue;
+    const file = `debian-${build}-${debArch}-netinst.iso`;
+    if (!cdSums.values.has(file)) throw new Error(`${cdDir} has no ${file}`);
     netinst.push(await artifact({ dir: cdDir, bt: "bt-cd", file, arch, path: null, sums: cdSums }));
-    if (!dirs.includes("iso-dvd/")) continue;
     const dvdDir = `${base}/${debArch}/iso-dvd/`;
-    const dvdSums = await sumsOf(dvdDir);
+    const dvdSums = await sumsOrNull(dvdDir);
+    if (!dvdSums) continue;
     const dvdFile = [...dvdSums.values.keys()].find((f) =>
       new RegExp(`^debian-${build.replace(/\./g, "\\.")}-${debArch}-DVD-1\\.iso$`).test(f),
     );
@@ -422,7 +424,48 @@ async function archiveInstaller(
       await artifact({ dir: dvdDir, bt: "bt-dvd", file: dvdFile, arch, path: null, sums: dvdSums }),
     );
   }
-  return { source: `${base}/`, editions: installerEditionList(line, netinst, dvd) };
+  return { netinst, dvd };
+}
+
+/**
+ * The installer images of a line Debian publishes without a download page: the
+ * point release's directory in cdimage's archive. Its name is the ISO's own
+ * version (the release page's "12.15" is "12.15.0", as every archived point
+ * release is named), so the tree is read by that name, by the release's file
+ * names and the data model's architectures — never by its autoindex: cdimage
+ * answers a share of its listing pages with HTTP 500 (5 of 15 on 2026-12-04,
+ * when this line's sync had just failed on a bare "HTTP 500") while the files
+ * below them answer 200. The archive's listing is read only when that name
+ * holds no images, which is what a point release rebuilt under another build
+ * number would look like.
+ */
+async function archiveInstaller(
+  line: Line,
+  version: string,
+  log: (message: string) => void,
+): Promise<{ source: string; editions: Edition[] }> {
+  const archive = `${CD}cdimage/archive/`;
+  let build = `${version}.0`;
+  let base = `${archive}${build}`;
+  let images = await archivedImages(base, build);
+  if (!images.netinst.length) {
+    const listed = (await listDirectory(archive))
+      .map((name) => name.match(/^(\d+\.\d+\.\d+)\/$/)?.[1])
+      .filter((name): name is string => Boolean(name))
+      .filter((name) => name.startsWith(`${version}.`))
+      .sort(compareVersions)
+      .pop();
+    if (!listed) throw new Error(`no archived images for Debian ${version} in ${archive}`);
+    if (listed !== build) {
+      build = listed;
+      base = `${archive}${build}`;
+      images = await archivedImages(base, build);
+    }
+  }
+  if (!images.netinst.length)
+    throw new Error(`no archived images for Debian ${version} in ${base}/`);
+  log(`${base}/: the line's debian-installer page is gone, its images are in the archive tree`);
+  return { source: `${base}/`, editions: installerEditionList(line, images.netinst, images.dvd) };
 }
 
 /**

@@ -198,3 +198,25 @@ describe("http redirects", () => {
     }
   });
 });
+
+describe("http server errors", () => {
+  it("names the URL and the attempts, so a source's last error says what answered 500", async () => {
+    const { request, HttpError, useFixtures } = await import("../http");
+    const real = globalThis.fetch;
+    globalThis.fetch = (async (input: string | URL) =>
+      String(input).endsWith("/robots.txt")
+        ? new Response("", { status: 200 })
+        : new Response("DEFEKT", { status: 500 })) as typeof fetch;
+    try {
+      useFixtures("off");
+      const error = await request("https://flaky.example/page", {
+        noCache: true,
+        retries: 0,
+      }).catch((e: unknown) => e);
+      expect(error).toBeInstanceOf(HttpError);
+      expect((error as Error).message).toBe("HTTP 500 for https://flaky.example/page after 1 try");
+    } finally {
+      globalThis.fetch = real;
+    }
+  });
+});

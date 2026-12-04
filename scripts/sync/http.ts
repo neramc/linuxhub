@@ -25,7 +25,7 @@ export const USER_AGENT = `LinuxhubBot/1.0 (+${SITE.replace(/\/$/, "")}/about/#b
 const UA_TOKEN = "LinuxhubBot";
 const MIN_INTERVAL_MS = 1000;
 const TIMEOUT_MS = 30_000;
-const RETRIES = 2;
+const RETRIES = 3;
 const MAX_RETRY_AFTER_MS = 60_000;
 
 // Node-compatible (no Bun globals): the fixture replay test runs under Vitest.
@@ -286,7 +286,7 @@ export interface FetchOptions {
   headers?: Record<string, string>;
   /** Skip the ETag cache (for HEAD or tiny responses). */
   noCache?: boolean;
-  /** Retries after 429/5xx/network errors (default 2). */
+  /** Retries after 429/5xx/network errors (default 3). */
   retries?: number;
   /** Per-attempt timeout (default 30 s). */
   timeoutMs?: number;
@@ -398,7 +398,13 @@ export async function request(url: string, options: FetchOptions = {}): Promise<
       }
       if (res.status === 429 || res.status >= 500) {
         retryAfter = retryAfterMs(res.headers.get("retry-after")) ?? 0;
-        lastError = new HttpError(`HTTP ${res.status}`, url, res.status);
+        // The URL and the attempts belong in the message: the sync's issue shows
+        // a failing source's last error, and a bare "HTTP 500" names nothing.
+        lastError = new HttpError(
+          `HTTP ${res.status} for ${url} after ${attempt + 1} ${attempt === 0 ? "try" : "tries"}`,
+          url,
+          res.status,
+        );
         continue;
       }
       if (!res.ok) {
