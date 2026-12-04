@@ -11,8 +11,8 @@
   },
   "alpine-linux": {
     "releases": {
-      "failingSince": null,
-      "lastError": null
+      "failingSince": "2026-12-04",
+      "lastError": "https://alpinelinux.org/cloud/ has no cloud image for v3.25"
     },
     "mirrors": {
       "failingSince": null,
@@ -81,8 +81,8 @@
   },
   "debian": {
     "releases": {
-      "failingSince": "2026-12-03",
-      "lastError": "HTTP 500"
+      "failingSince": null,
+      "lastError": null
     },
     "mirrors": {
       "failingSince": null,

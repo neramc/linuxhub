@@ -6,13 +6,13 @@
     "https://get.opensuse.org/leap/16.1/",
     "https://endoflife.date/opensuse"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "releases": [
     {
-      "version": "20261201",
+      "version": "20261202",
       "channel": "rolling",
       "codename": null,
-      "releaseDate": "2026-12-01",
+      "releaseDate": "2026-12-02",
       "eol": null,
       "notesUrl": "https://doc.opensuse.org/release-notes/x86_64/openSUSE/Tumbleweed/",
       "editions": [
@@ -25,13 +25,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261201-Media.iso",
+              "file": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261202-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
               "size": 4672454656,
               "checksum": {
                 "type": "sha256",
-                "value": "5da73e722e7c26237da9793117a15d2d3fabaad7b1cb4c2ce41d0101e9f500db",
+                "value": "5069dcb7031ca48601656c96fdae0506673a133a478aa4ba686b2aaa8d07c681",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc",
@@ -55,13 +55,13 @@
             {
               "arch": "i686",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-LegacyX86-DVD-i586-Snapshot20261130-Media.iso",
+              "file": "openSUSE-Tumbleweed-LegacyX86-DVD-i586-Snapshot20261203-Media.iso",
               "path": null,
               "url": "https://download.opensuse.org/ports/i586/tumbleweed/iso/openSUSE-Tumbleweed-LegacyX86-DVD-i586-Current.iso",
-              "size": 3713007616,
+              "size": 3714056192,
               "checksum": {
                 "type": "sha256",
-                "value": "54c639c2c6463eec735dc50318c47a9272921676cda3be6beb3af8212d22c9d0",
+                "value": "987a35baf08a2dc240d351667c1b47073b3cd1544dfeaa4fb7c9dd67ca1daa89",
                 "url": "https://download.opensuse.org/ports/i586/tumbleweed/iso/openSUSE-Tumbleweed-LegacyX86-DVD-i586-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/ports/i586/tumbleweed/iso/openSUSE-Tumbleweed-LegacyX86-DVD-i586-Current.iso.sha256.asc",
@@ -108,13 +108,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261201-Media.iso",
+              "file": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261202-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
-              "size": 422576128,
+              "size": 421527552,
               "checksum": {
                 "type": "sha256",
-                "value": "e4a1866af197d8a2864331fae6215fd9c712d20144d7dc6f83c71a3a2f258565",
+                "value": "c066ce9bd609f89a81b5ec1f2a8a60da3cefcf45f07f063b55f61b2e9c360880",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc",
@@ -138,13 +138,13 @@
             {
               "arch": "i686",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-LegacyX86-NET-i586-Snapshot20261130-Media.iso",
+              "file": "openSUSE-Tumbleweed-LegacyX86-NET-i586-Snapshot20261203-Media.iso",
               "path": null,
               "url": "https://download.opensuse.org/ports/i586/tumbleweed/iso/openSUSE-Tumbleweed-LegacyX86-NET-i586-Current.iso",
-              "size": 339738624,
+              "size": 340787200,
               "checksum": {
                 "type": "sha256",
-                "value": "a5273b48ed993103c702a129a3b9f55608ce40d9ae0022674a8b22f41463b63d",
+                "value": "08fe775efb0ac7d35d6f79c53ea9de1b83e33ccdf464de014ef4c152a6636743",
                 "url": "https://download.opensuse.org/ports/i586/tumbleweed/iso/openSUSE-Tumbleweed-LegacyX86-NET-i586-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/ports/i586/tumbleweed/iso/openSUSE-Tumbleweed-LegacyX86-NET-i586-Current.iso.sha256.asc",
@@ -194,10 +194,10 @@
               "file": "openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2",
-              "size": 306970624,
+              "size": 306708480,
               "checksum": {
                 "type": "sha256",
-                "value": "5d7264c91cf8d4103159ec7bc65a688e04e07d1c2b6d78d1d66a7318423eefa9",
+                "value": "cc9c7343cb9e3283b2578d15455417dc1f79abd2f8a9a638f7a3b7eb7951d28a",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2.sha256.asc",
@@ -232,10 +232,10 @@
               "file": "openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2",
-              "size": 294715392,
+              "size": 294649856,
               "checksum": {
                 "type": "sha256",
-                "value": "ae188920731b90903339d6f63ff32f0240b086e7ba909a9c8ff531e642b9c8a7",
+                "value": "0f8a220b8f68fe35a4f60b6b4c5c953fcc97e981a737f5119f203dee715878cf",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2.sha256.asc",
@@ -255,10 +255,10 @@
               "file": "openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2",
-              "size": 318204928,
+              "size": 318068224,
               "checksum": {
                 "type": "sha256",
-                "value": "95e2bc8482c87f207c62bf5aa7a864224a44360aca3ad33972511f6e583fa3f9",
+                "value": "04f6a466ad5b0463620719c1def5a31e2a322533797fe50cd14e41d9770eff5a",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2.sha256.asc",
@@ -290,13 +290,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261201-Media.iso",
+              "file": "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261202-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
-              "size": 1309370368,
+              "size": 1309310976,
               "checksum": {
                 "type": "sha256",
-                "value": "db62ad963e9a459cbef09c1dbe82506146176075c79c061022b2a61753da5235",
+                "value": "8dc45a4373171cf3bfbcfd9bce1f087006083e80d8da63915f9ca2aa3c299429",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc",
@@ -328,13 +328,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261201-Media.iso",
+              "file": "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261202-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
-              "size": 1305507840,
+              "size": 1306126336,
               "checksum": {
                 "type": "sha256",
-                "value": "987146f10f6aafb685cc9cfbbb2ecd60fb5b393990b54f0a42d799a20388be4a",
+                "value": "c9c32c7446669a24cd844075dad8f0b368a7f2e4e66e7303a258f801affe7152",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc",
@@ -366,13 +366,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261201-Media.iso",
+              "file": "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261202-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
-              "size": 1264105472,
+              "size": 1262702592,
               "checksum": {
                 "type": "sha256",
-                "value": "b5eb4248051d2c32215c875789f9a3773616d4c7d20c3860bb952313fe7844ab",
+                "value": "863a6e8fd8a9f0a7b1da12f6bc65d1504bad8d120b731f0d03d524f0b46c85f5",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc",
@@ -404,13 +404,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261201-Media.iso",
+              "file": "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261202-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
-              "size": 910352384,
+              "size": 911532032,
               "checksum": {
                 "type": "sha256",
-                "value": "1dcf6a983300ba0d0ef3790b8aea529ce8735c4ee56db986b6ea33d89291355d",
+                "value": "5c2218411afdfc1d99e5abdf8ab67d4a504bbe3ece3344f8b48f907c2f1be477",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc",
@@ -445,10 +445,10 @@
               "file": "Tumbleweed-OEM.x86_64-GNOME.iso",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-GNOME.iso",
-              "size": 3233574912,
+              "size": 3235213312,
               "checksum": {
                 "type": "sha256",
-                "value": "85fa802aed52d8d85438713bd3bb47b3f6589a309bfb7bcc1ae3ea8d68b68ce3",
+                "value": "360afc168a77b34a0665b1871298c146b7631f49b0d3b0aa56a9e911ef08acfc",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-GNOME.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-GNOME.iso.sha256.asc",
@@ -468,10 +468,10 @@
               "file": "Tumbleweed-OEM.x86_64-GNOME.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-GNOME.raw.xz",
-              "size": 2511664420,
+              "size": 2511383584,
               "checksum": {
                 "type": "sha256",
-                "value": "cd60c62616938f035997cc5f7fa5e581d800440cb63cfc3a13bce7aa113edee5",
+                "value": "6aa26c49dcec43f9436acc9bed0c7544be93925608f8f5b81bfce93645fbb2e4",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-GNOME.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-GNOME.raw.xz.sha256.asc",
@@ -491,10 +491,10 @@
               "file": "Tumbleweed-OEM.x86_64-KDE.iso",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-KDE.iso",
-              "size": 3314593792,
+              "size": 3313479680,
               "checksum": {
                 "type": "sha256",
-                "value": "8f38906050a9599aee38fff8a507c4dee66ac9f87db847770be458b3f97aac5d",
+                "value": "e90987d484ed3a21868f750ffd867b18df8c7776aba89063c5906b615515e38e",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-KDE.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-KDE.iso.sha256.asc",
@@ -514,10 +514,10 @@
               "file": "Tumbleweed-OEM.x86_64-KDE.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-KDE.raw.xz",
-              "size": 2594508136,
+              "size": 2592286960,
               "checksum": {
                 "type": "sha256",
-                "value": "41d68c74fb757cc1cc5a80fd8873a81c98413949c498e80d388bb5a5ef23b8cb",
+                "value": "34f6408cf957371b2ca9c705588d47c67a2ef9727a297faf3818a8b77b3b4cce",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-KDE.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-KDE.raw.xz.sha256.asc",

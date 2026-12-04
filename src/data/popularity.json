@@ -1,341 +1,341 @@
 {
   "source": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/",
   "project": "en.wikipedia",
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "items": [
     {
       "slug": "ubuntu",
       "article": "Ubuntu",
-      "views": 1207,
+      "views": 1164,
       "rank": 1,
       "prevRank": 1
     },
     {
       "slug": "debian",
       "article": "Debian",
-      "views": 920,
+      "views": 779,
       "rank": 2,
-      "prevRank": 3
+      "prevRank": 2
     },
     {
       "slug": "linux-mint",
       "article": "Linux Mint",
-      "views": 754,
+      "views": 730,
       "rank": 3,
-      "prevRank": 2
-    },
-    {
-      "slug": "fedora",
-      "article": "Fedora Linux",
-      "views": 553,
-      "rank": 4,
-      "prevRank": 5
-    },
-    {
-      "slug": "arch",
-      "article": "Arch Linux",
-      "views": 549,
-      "rank": 5,
-      "prevRank": 4
+      "prevRank": 3
     },
     {
       "slug": "nixos",
       "article": "NixOS",
-      "views": 437,
-      "rank": 6,
+      "views": 661,
+      "rank": 4,
       "prevRank": 6
+    },
+    {
+      "slug": "arch",
+      "article": "Arch Linux",
+      "views": 568,
+      "rank": 5,
+      "prevRank": 5
+    },
+    {
+      "slug": "fedora",
+      "article": "Fedora Linux",
+      "views": 548,
+      "rank": 6,
+      "prevRank": 4
     },
     {
       "slug": "cachyos",
       "article": "CachyOS",
-      "views": 356,
+      "views": 439,
       "rank": 7,
       "prevRank": 7
     },
     {
       "slug": "gentoo",
       "article": "Gentoo Linux",
-      "views": 311,
+      "views": 303,
       "rank": 8,
-      "prevRank": 9
-    },
-    {
-      "slug": "kali-linux",
-      "article": "Kali Linux",
-      "views": 305,
-      "rank": 9,
       "prevRank": 8
-    },
-    {
-      "slug": "bazzite",
-      "article": "Bazzite (operating system)",
-      "views": 278,
-      "rank": 10,
-      "prevRank": 14
-    },
-    {
-      "slug": "opensuse",
-      "article": "OpenSUSE",
-      "views": 268,
-      "rank": 11,
-      "prevRank": 12
     },
     {
       "slug": "slackware",
       "article": "Slackware",
-      "views": 262,
-      "rank": 12,
+      "views": 285,
+      "rank": 9,
+      "prevRank": 12
+    },
+    {
+      "slug": "opensuse",
+      "article": "OpenSUSE",
+      "views": 271,
+      "rank": 10,
+      "prevRank": 11
+    },
+    {
+      "slug": "bazzite",
+      "article": "Bazzite (operating system)",
+      "views": 266,
+      "rank": 11,
       "prevRank": 10
     },
     {
-      "slug": "tails",
-      "article": "Tails (operating system)",
-      "views": 248,
-      "rank": 13,
-      "prevRank": 11
+      "slug": "kali-linux",
+      "article": "Kali Linux",
+      "views": 266,
+      "rank": 12,
+      "prevRank": 9
     },
     {
       "slug": "zorin-os",
       "article": "Zorin OS",
-      "views": 244,
-      "rank": 14,
-      "prevRank": 18
+      "views": 247,
+      "rank": 13,
+      "prevRank": 14
     },
     {
       "slug": "alpine-linux",
       "article": "Alpine Linux",
-      "views": 238,
+      "views": 239,
+      "rank": 14,
+      "prevRank": 15
+    },
+    {
+      "slug": "tails",
+      "article": "Tails (operating system)",
+      "views": 239,
       "rank": 15,
       "prevRank": 13
     },
     {
       "slug": "pop-os",
       "article": "Pop!_OS",
-      "views": 237,
+      "views": 196,
       "rank": 16,
-      "prevRank": 15
+      "prevRank": 16
     },
     {
       "slug": "raspberry-pi-os",
       "article": "Raspberry Pi OS",
-      "views": 206,
+      "views": 187,
       "rank": 17,
       "prevRank": 17
     },
     {
-      "slug": "rocky-linux",
-      "article": "Rocky Linux",
-      "views": 194,
-      "rank": 18,
-      "prevRank": 16
-    },
-    {
       "slug": "qubes-os",
       "article": "Qubes OS",
-      "views": 189,
-      "rank": 19,
+      "views": 176,
+      "rank": 18,
       "prevRank": 19
-    },
-    {
-      "slug": "oracle-linux",
-      "article": "Oracle Linux",
-      "views": 158,
-      "rank": 20,
-      "prevRank": 26
-    },
-    {
-      "slug": "mx-linux",
-      "article": "MX Linux",
-      "views": 147,
-      "rank": 21,
-      "prevRank": 20
-    },
-    {
-      "slug": "elementary-os",
-      "article": "Elementary OS",
-      "views": 142,
-      "rank": 22,
-      "prevRank": 27
     },
     {
       "slug": "manjaro",
       "article": "Manjaro",
-      "views": 140,
-      "rank": 23,
-      "prevRank": 21
-    },
-    {
-      "slug": "almalinux",
-      "article": "AlmaLinux",
-      "views": 139,
-      "rank": 24,
-      "prevRank": 24
-    },
-    {
-      "slug": "antix",
-      "article": "AntiX",
-      "views": 139,
-      "rank": 25,
-      "prevRank": 25
-    },
-    {
-      "slug": "puppy-linux",
-      "article": "Puppy Linux",
-      "views": 134,
-      "rank": 26,
-      "prevRank": 29
+      "views": 171,
+      "rank": 19,
+      "prevRank": 23
     },
     {
       "slug": "void-linux",
       "article": "Void Linux",
-      "views": 124,
-      "rank": 27,
-      "prevRank": 22
+      "views": 170,
+      "rank": 20,
+      "prevRank": 27
     },
     {
-      "slug": "kubuntu",
-      "article": "Kubuntu",
-      "views": 123,
-      "rank": 28,
-      "prevRank": 30
+      "slug": "rocky-linux",
+      "article": "Rocky Linux",
+      "views": 158,
+      "rank": 21,
+      "prevRank": 18
     },
     {
       "slug": "lubuntu",
       "article": "Lubuntu",
-      "views": 121,
-      "rank": 29,
-      "prevRank": 23
+      "views": 149,
+      "rank": 22,
+      "prevRank": 29
     },
     {
-      "slug": "devuan",
-      "article": "Devuan",
+      "slug": "almalinux",
+      "article": "AlmaLinux",
+      "views": 125,
+      "rank": 23,
+      "prevRank": 24
+    },
+    {
+      "slug": "oracle-linux",
+      "article": "Oracle Linux",
+      "views": 123,
+      "rank": 24,
+      "prevRank": 20
+    },
+    {
+      "slug": "mx-linux",
+      "article": "MX Linux",
       "views": 120,
-      "rank": 30,
-      "prevRank": 28
+      "rank": 25,
+      "prevRank": 21
     },
     {
-      "slug": "deepin",
-      "article": "Deepin",
-      "views": 87,
-      "rank": 31,
-      "prevRank": 32
+      "slug": "puppy-linux",
+      "article": "Puppy Linux",
+      "views": 113,
+      "rank": 26,
+      "prevRank": 26
     },
     {
-      "slug": "nobara",
-      "article": "Nobara (operating system)",
-      "views": 85,
-      "rank": 32,
-      "prevRank": 36
+      "slug": "antix",
+      "article": "AntiX",
+      "views": 109,
+      "rank": 27,
+      "prevRank": 25
     },
     {
       "slug": "centos-stream",
       "article": "CentOS Stream",
-      "views": 77,
-      "rank": 33,
-      "prevRank": 37
+      "views": 108,
+      "rank": 28,
+      "prevRank": 33
+    },
+    {
+      "slug": "kubuntu",
+      "article": "Kubuntu",
+      "views": 105,
+      "rank": 29,
+      "prevRank": 28
+    },
+    {
+      "slug": "devuan",
+      "article": "Devuan",
+      "views": 103,
+      "rank": 30,
+      "prevRank": 30
     },
     {
       "slug": "endeavouros",
       "article": "EndeavourOS",
-      "views": 76,
-      "rank": 34,
-      "prevRank": 31
-    },
-    {
-      "slug": "q4os",
-      "article": "Q4OS",
-      "views": 73,
-      "rank": 35,
-      "prevRank": 33
-    },
-    {
-      "slug": "kde-neon",
-      "article": "KDE neon",
-      "views": 72,
-      "rank": 36,
-      "prevRank": 38
+      "views": 95,
+      "rank": 31,
+      "prevRank": 34
     },
     {
       "slug": "xubuntu",
       "article": "Xubuntu",
-      "views": 71,
-      "rank": 37,
-      "prevRank": 34
+      "views": 95,
+      "rank": 32,
+      "prevRank": 37
+    },
+    {
+      "slug": "nobara",
+      "article": "Nobara (operating system)",
+      "views": 88,
+      "rank": 33,
+      "prevRank": 32
+    },
+    {
+      "slug": "elementary-os",
+      "article": "Elementary OS",
+      "views": 82,
+      "rank": 34,
+      "prevRank": 22
+    },
+    {
+      "slug": "deepin",
+      "article": "Deepin",
+      "views": 73,
+      "rank": 35,
+      "prevRank": 31
+    },
+    {
+      "slug": "kde-neon",
+      "article": "KDE neon",
+      "views": 62,
+      "rank": 36,
+      "prevRank": 36
     },
     {
       "slug": "parrot-os",
       "article": "Parrot OS",
-      "views": 59,
-      "rank": 38,
-      "prevRank": 39
-    },
-    {
-      "slug": "peppermint-os",
-      "article": "Peppermint OS",
-      "views": 58,
-      "rank": 39,
-      "prevRank": 40
-    },
-    {
-      "slug": "garuda-linux",
-      "article": "Garuda Linux",
-      "views": 49,
-      "rank": 40,
-      "prevRank": 45
-    },
-    {
-      "slug": "mageia",
-      "article": "Mageia",
-      "views": 43,
-      "rank": 41,
-      "prevRank": 43
-    },
-    {
-      "slug": "pclinuxos",
-      "article": "PCLinuxOS",
-      "views": 41,
-      "rank": 42,
-      "prevRank": 35
-    },
-    {
-      "slug": "bodhi-linux",
-      "article": "Bodhi Linux",
-      "views": 40,
-      "rank": 43,
-      "prevRank": 41
+      "views": 53,
+      "rank": 37,
+      "prevRank": 38
     },
     {
       "slug": "solus",
       "article": "Solus (operating system)",
-      "views": 40,
-      "rank": 44,
+      "views": 46,
+      "rank": 38,
+      "prevRank": 44
+    },
+    {
+      "slug": "pclinuxos",
+      "article": "PCLinuxOS",
+      "views": 43,
+      "rank": 39,
       "prevRank": 42
     },
     {
-      "slug": "openmandriva",
-      "article": "OpenMandriva Lx",
-      "views": 34,
-      "rank": 45,
-      "prevRank": 47
+      "slug": "q4os",
+      "article": "Q4OS",
+      "views": 43,
+      "rank": 40,
+      "prevRank": 35
+    },
+    {
+      "slug": "peppermint-os",
+      "article": "Peppermint OS",
+      "views": 42,
+      "rank": 41,
+      "prevRank": 39
+    },
+    {
+      "slug": "bodhi-linux",
+      "article": "Bodhi Linux",
+      "views": 41,
+      "rank": 42,
+      "prevRank": 43
+    },
+    {
+      "slug": "garuda-linux",
+      "article": "Garuda Linux",
+      "views": 41,
+      "rank": 43,
+      "prevRank": 40
+    },
+    {
+      "slug": "mageia",
+      "article": "Mageia",
+      "views": 35,
+      "rank": 44,
+      "prevRank": 41
     },
     {
       "slug": "linux-lite",
       "article": "Linux Lite",
-      "views": 31,
+      "views": 32,
+      "rank": 45,
+      "prevRank": 46
+    },
+    {
+      "slug": "openmandriva",
+      "article": "OpenMandriva Lx",
+      "views": 29,
       "rank": 46,
-      "prevRank": 44
+      "prevRank": 45
     },
     {
       "slug": "ubuntu-mate",
       "article": "Ubuntu MATE",
-      "views": 31,
+      "views": 28,
       "rank": 47,
-      "prevRank": 46
+      "prevRank": 47
     },
     {
       "slug": "sparkylinux",
       "article": "SparkyLinux",
-      "views": 19,
+      "views": 23,
       "rank": 48,
       "prevRank": 48
     }
