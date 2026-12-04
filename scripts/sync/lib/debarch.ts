@@ -28,3 +28,12 @@ export function debianArch(name: string, where: string): Architecture | null {
   if (arch === undefined) throw new Error(`unknown architecture "${name}" on ${where}`);
   return arch;
 }
+
+/**
+ * The Debian architecture names the model maps, alphabetically. For a tree that
+ * is read by file names instead of its listing (Debian's archive): every name
+ * here is tried, and the ones the tree does not carry answer 404.
+ */
+export const MAPPED_ARCHES: [string, Architecture][] = [...ARCHES].filter(
+  (entry): entry is [string, Architecture] => entry[1] !== null,
+);
