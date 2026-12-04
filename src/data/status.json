@@ -12,7 +12,7 @@
   "alpine-linux": {
     "releases": {
       "failingSince": "2026-12-04",
-      "lastError": "https://alpinelinux.org/cloud/ has no cloud image for v3.25"
+      "lastError": "cloud variant \"x86_64 • limine • tiny • vm\" has no QCOW2 or metadata link"
     },
     "mirrors": {
       "failingSince": null,
@@ -261,8 +261,8 @@
   },
   "nobara": {
     "releases": {
-      "failingSince": null,
-      "lastError": null
+      "failingSince": "2026-12-04",
+      "lastError": "Nobara 44: official, gnome, kde missing from https://nobaraproject.org/download.html"
     },
     "mirrors": {
       "failingSince": null,
