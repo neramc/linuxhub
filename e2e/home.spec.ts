@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page, test } from "@playwright/test";
 
@@ -337,14 +337,24 @@ test("RSS keeps one item per version", async ({ request }) => {
     slug: string;
     version: string;
   }[];
-  const titles = [...xml.matchAll(/<item>\s*<title>([^<]*)<\/title>/g)].map((m) => m[1]);
-  // The feed carries the 50 newest entries; in it, flavors and point releases stay
-  // separate items (only the pages group them).
-  const newest = history.slice(0, 50);
-  expect(titles.length).toBe(newest.length);
-  const kubuntu = newest.filter((h) => h.slug === "kubuntu").length;
-  expect(kubuntu).toBeGreaterThan(0);
-  expect(titles.filter((t) => t?.startsWith("Kubuntu ")).length).toBe(kubuntu);
+  const items = [...xml.matchAll(/<item><title>([^<]*)<\/title><link>([^<]*)<\/link>/g)].map(
+    (m) => ({ title: m[1] ?? "", link: m[2] ?? "" }),
+  );
+  // The feed carries the 50 newest history entries; in it, flavors and point
+  // releases stay separate items (only the pages group them). Which distro holds
+  // the newest entries changes with every sync, so each entry is matched by its
+  // own link (the version is the fragment) instead of a distro picked by name.
+  const catalog = new Set(readdirSync("src/content/distros").map((f) => f.replace(/\.yaml$/, "")));
+  const newest = history.filter((h) => catalog.has(h.slug)).slice(0, 50);
+  expect(items.length).toBe(newest.length);
+  expect(new Set(items.map((i) => i.link)).size).toBe(items.length);
+  for (const h of newest) {
+    const mine = items.filter((i) =>
+      i.link.endsWith(`/distros/${h.slug}/#v${encodeURIComponent(h.version)}`),
+    );
+    expect(mine, `${h.slug} ${h.version}`).toHaveLength(1);
+    expect(mine[0]?.title.endsWith(` ${h.version}`), mine[0]?.title).toBe(true);
+  }
 });
 
 test("about explains the ranking and folds the logo credits", async ({ page }) => {
