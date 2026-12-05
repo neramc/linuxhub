@@ -31,7 +31,10 @@
  *   newest build of every line (cloud images follow the ISOs by several hours,
  *   so a line can briefly show the previous point release's cloud images); the
  *   exact size comes from the variant's .yaml metadata, linked on the page,
- *   and the .qcow2.sha512 file (a bare digest) is the checksum.
+ *   and the .qcow2.sha512 file (a bare digest) is the checksum. The page links
+ *   these images on cdn.alpinelinux.org, the tree itself "/v<branch>/…";
+ *   dl-cdn.alpinelinux.org (where the ISOs live, under "/alpine/") answers the
+ *   same files, so both hosts are read.
  * - mirrors.alpinelinux.org/mirrors.json: the official mirror list (the data
  *   of the "mirrors" page and MIRRORS.txt): name, free-text location, URLs.
  *
@@ -69,6 +72,8 @@ const RELEASES_JSON = `${SITE}releases.json`;
 const DOWNLOADS = `${SITE}downloads/`;
 const CLOUD_PAGE = `${SITE}cloud/`;
 const CDN = "https://dl-cdn.alpinelinux.org/alpine/";
+/** The hosts the cloud page links its images on (same tree; either may be the one used). */
+const CLOUD_CDN = /^https:\/\/(?:dl-cdn|cdn)\.alpinelinux\.org\//;
 const MIRRORS_JSON = "https://mirrors.alpinelinux.org/mirrors.json";
 
 /** Alpine architecture directory → data-model architecture. */
@@ -342,9 +347,9 @@ function parseCloudPage(html: string): CloudVariant[] {
       const [archName, firmware, bootstrap, machine] = parts as [string, string, string, string];
       const arch = CLOUD_ARCHES[archName];
       if (!arch) throw new Error(`unknown cloud architecture "${archName}" on ${CLOUD_PAGE}`);
-      const links = [...chunk.matchAll(/href="(https:\/\/dl-cdn\.alpinelinux\.org\/[^"]+)"/g)].map(
-        (m) => (m[1] as string).replaceAll("&#x2F;", "/"),
-      );
+      const links = [...chunk.matchAll(/href="(https:\/\/[^"]+)"/g)]
+        .map((m) => (m[1] as string).replaceAll("&#x2F;", "/"))
+        .filter((l) => CLOUD_CDN.test(l));
       const url = links.find((l) => l.endsWith(".qcow2"));
       const meta = links.find((l) => l.endsWith(".yaml"));
       if (!url || !meta)
@@ -457,7 +462,7 @@ function checkDownloadsPage(html: string, releases: Release[], newest: string) {
 
 export default defineSource({
   slug: "alpine-linux",
-  hosts: ["dl-cdn.alpinelinux.org"],
+  hosts: ["dl-cdn.alpinelinux.org", "cdn.alpinelinux.org"],
   async releases(ctx) {
     const lines = supportedLines(await getJson(RELEASES_JSON), ctx.today);
     const cloudPage = parseCloudPage(await getText(CLOUD_PAGE, { accept: "text/html" }));

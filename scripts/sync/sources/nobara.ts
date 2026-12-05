@@ -8,6 +8,12 @@
  *   project's CDN) and the link to the `<file>.sha256sum` next to it. This
  *   page alone decides which versions and editions are listed. Every row is a
  *   unified image for AMD/Intel and NVIDIA systems, x86_64 only.
+ *
+ * Editions (changed 2026-12-04). The page no longer offers the separate
+ * "Official", "GNOME" and "KDE" images: one "Desktop" image now ships every
+ * desktop (Tessel, KDE or GNOME is picked in the installer), and the page says
+ * so under "See the desktop first". Its `desktop` stays null because the ISO
+ * carries no single one. Steam-HTPC and Steam-Handheld continue as before.
  * - nobara-images.nobaraproject.org (the project's origin): the
  *   `<file>.sha256sum` of each image (SHA-256). A listed image without one is
  *   a format change and throws.
@@ -39,10 +45,9 @@ const PAGE = "https://nobaraproject.org/download.html";
 const CDN = "https://nobara-images.nobaraproject.org/";
 
 /** Editions the current download page is known to offer (a missing one is a format change). */
-const KNOWN: Record<string, Desktop> = {
-  official: "kde",
-  gnome: "gnome",
-  kde: "kde",
+const KNOWN: Record<string, Desktop | null> = {
+  /** In the installer one of Tessel, KDE or GNOME is chosen. */
+  desktop: null,
   "steam-htpc": "kde",
   "steam-handheld": "kde",
 };
