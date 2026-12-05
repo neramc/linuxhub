@@ -4,15 +4,15 @@
     "https://parrotsec.org/download/",
     "https://parrotsec.org/sitemap.xml"
   ],
-  "updated": "2026-10-28",
+  "updated": "2026-12-05",
   "releases": [
     {
-      "version": "7.4",
+      "version": "7.5",
       "channel": "stable",
       "codename": null,
-      "releaseDate": "2026-10-03",
+      "releaseDate": "2026-12-05",
       "eol": null,
-      "notesUrl": "https://parrotsec.org/blog/2026-10-03-parrot-7.4-release-notes/",
+      "notesUrl": "https://parrotsec.org/blog/2026-12-05-parrot-7.5-release-notes/",
       "editions": [
         {
           "id": "security",
@@ -23,24 +23,24 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "Parrot-security-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-security-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_amd64.iso",
-              "size": 8682078208,
+              "file": "Parrot-security-7.5_amd64.iso",
+              "path": "iso/7.5/Parrot-security-7.5_amd64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_amd64.iso",
+              "size": 7772276736,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_amd64.iso.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_amd64.iso.torrent"
             },
             {
               "arch": "aarch64",
               "format": "iso",
-              "file": "Parrot-security-7.4_arm64.iso",
-              "path": "iso/7.4/Parrot-security-7.4_arm64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_arm64.iso",
-              "size": 8370298880,
+              "file": "Parrot-security-7.5_arm64.iso",
+              "path": "iso/7.5/Parrot-security-7.5_arm64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_arm64.iso",
+              "size": 8265041920,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_arm64.iso.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_arm64.iso.torrent"
             }
           ]
         },
@@ -53,24 +53,24 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "Parrot-home-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-home-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_amd64.iso",
-              "size": 4165287936,
+              "file": "Parrot-home-7.5_amd64.iso",
+              "path": "iso/7.5/Parrot-home-7.5_amd64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_amd64.iso",
+              "size": 3503013888,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_amd64.iso.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_amd64.iso.torrent"
             },
             {
               "arch": "aarch64",
               "format": "iso",
-              "file": "Parrot-home-7.4_arm64.iso",
-              "path": "iso/7.4/Parrot-home-7.4_arm64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_arm64.iso",
-              "size": 3856328704,
+              "file": "Parrot-home-7.5_arm64.iso",
+              "path": "iso/7.5/Parrot-home-7.5_arm64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_arm64.iso",
+              "size": 3234811904,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_arm64.iso.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_arm64.iso.torrent"
             }
           ]
         },
@@ -83,13 +83,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "Parrot-spin-htb-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-spin-htb-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-htb-7.4_amd64.iso",
-              "size": 8365111296,
+              "file": "Parrot-spin-htb-7.5_amd64.iso",
+              "path": "iso/7.5/Parrot-spin-htb-7.5_amd64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-htb-7.5_amd64.iso",
+              "size": 8916234240,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-htb-7.4_amd64.iso.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-htb-7.5_amd64.iso.torrent"
             }
           ]
         },
@@ -102,13 +102,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "Parrot-security-tuned-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-security-tuned-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-tuned-7.4_amd64.iso",
-              "size": 8696252416,
+              "file": "Parrot-security-tuned-7.5_amd64.iso",
+              "path": "iso/7.5/Parrot-security-tuned-7.5_amd64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-tuned-7.5_amd64.iso",
+              "size": 9100142592,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-tuned-7.4_amd64.iso.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-tuned-7.5_amd64.iso.torrent"
             }
           ]
         },
@@ -121,89 +121,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "Parrot-home-tuned-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-home-tuned-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-tuned-7.4_amd64.iso",
-              "size": 4169367552,
+              "file": "Parrot-home-tuned-7.5_amd64.iso",
+              "path": "iso/7.5/Parrot-home-tuned-7.5_amd64.iso",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-tuned-7.5_amd64.iso",
+              "size": 4072882176,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-tuned-7.4_amd64.iso.torrent"
-            }
-          ]
-        },
-        {
-          "id": "mate",
-          "name": "MATE spin",
-          "desktop": "mate",
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "x86_64",
-              "format": "iso",
-              "file": "Parrot-spin-mate-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-spin-mate-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-mate-7.4_amd64.iso",
-              "size": 3700523008,
-              "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-mate-7.4_amd64.iso.torrent"
-            }
-          ]
-        },
-        {
-          "id": "lxqt",
-          "name": "LXQt spin",
-          "desktop": "lxqt",
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "x86_64",
-              "format": "iso",
-              "file": "Parrot-spin-lxqt-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-spin-lxqt-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-lxqt-7.4_amd64.iso",
-              "size": 2195668992,
-              "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-lxqt-7.4_amd64.iso.torrent"
-            }
-          ]
-        },
-        {
-          "id": "enlightenment",
-          "name": "Enlightenment spin",
-          "desktop": null,
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "x86_64",
-              "format": "iso",
-              "file": "Parrot-spin-enlightenment-7.4_amd64.iso",
-              "path": "iso/7.4/Parrot-spin-enlightenment-7.4_amd64.iso",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-enlightenment-7.4_amd64.iso",
-              "size": 2628878336,
-              "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-enlightenment-7.4_amd64.iso.torrent"
-            }
-          ]
-        },
-        {
-          "id": "security-orangepi5-ultra",
-          "name": "Security (Orange Pi 5 Ultra)",
-          "desktop": "kde",
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "aarch64",
-              "format": "img.xz",
-              "file": "Parrot-security-7.4_orangepi5-ultra.img.xz",
-              "path": "iso/7.4/Parrot-security-7.4_orangepi5-ultra.img.xz",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_orangepi5-ultra.img.xz",
-              "size": 6252315040,
-              "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": null
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-tuned-7.5_amd64.iso.torrent"
             }
           ]
         },
@@ -216,13 +140,13 @@
             {
               "arch": "aarch64",
               "format": "img.xz",
-              "file": "Parrot-security-7.4_rpi.img.xz",
-              "path": "iso/7.4/Parrot-security-7.4_rpi.img.xz",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_rpi.img.xz",
-              "size": 4178220796,
+              "file": "Parrot-security-7.5_rpi.img.xz",
+              "path": "iso/7.5/Parrot-security-7.5_rpi.img.xz",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_rpi.img.xz",
+              "size": 4754230468,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_rpi.img.xz.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_rpi.img.xz.torrent"
             }
           ]
         },
@@ -235,13 +159,13 @@
             {
               "arch": "aarch64",
               "format": "img.xz",
-              "file": "Parrot-home-7.4_rpi.img.xz",
-              "path": "iso/7.4/Parrot-home-7.4_rpi.img.xz",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_rpi.img.xz",
-              "size": 1630377200,
+              "file": "Parrot-home-7.5_rpi.img.xz",
+              "path": "iso/7.5/Parrot-home-7.5_rpi.img.xz",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_rpi.img.xz",
+              "size": 1510768668,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_rpi.img.xz.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_rpi.img.xz.torrent"
             }
           ]
         },
@@ -254,13 +178,32 @@
             {
               "arch": "aarch64",
               "format": "img.xz",
-              "file": "Parrot-core-7.4_rpi.img.xz",
-              "path": "iso/7.4/Parrot-core-7.4_rpi.img.xz",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-core-7.4_rpi.img.xz",
-              "size": 702054920,
+              "file": "Parrot-core-7.5_rpi.img.xz",
+              "path": "iso/7.5/Parrot-core-7.5_rpi.img.xz",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-core-7.5_rpi.img.xz",
+              "size": 710644168,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-core-7.4_rpi.img.xz.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "spin-orangepi5-ultra",
+          "name": "spin (Orange Pi 5 Ultra)",
+          "desktop": null,
+          "kind": "desktop",
+          "artifacts": [
+            {
+              "arch": "aarch64",
+              "format": "img.xz",
+              "file": "Parrot-spin-7.5_orangepi5-ultra.img.xz",
+              "path": "iso/7.5/Parrot-spin-7.5_orangepi5-ultra.img.xz",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-7.5_orangepi5-ultra.img.xz",
+              "size": 7848896676,
+              "checksum": null,
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": null
             }
           ]
         },
@@ -273,13 +216,13 @@
             {
               "arch": "riscv64",
               "format": "tar.xz",
-              "file": "Parrot-core-7.4_riscv64.tar.xz",
-              "path": "iso/7.4/Parrot-core-7.4_riscv64.tar.xz",
-              "url": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-core-7.4_riscv64.tar.xz",
-              "size": 125159544,
+              "file": "Parrot-core-7.5_riscv64.tar.xz",
+              "path": "iso/7.5/Parrot-core-7.5_riscv64.tar.xz",
+              "url": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-core-7.5_riscv64.tar.xz",
+              "size": 125241900,
               "checksum": null,
-              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt",
-              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.4/Parrot-core-7.4_riscv64.tar.xz.torrent"
+              "signatureUrl": "https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt",
+              "torrentUrl": "https://deb.parrot.sh/parrot/iso/7.5/Parrot-core-7.5_riscv64.tar.xz.torrent"
             }
           ]
         }
