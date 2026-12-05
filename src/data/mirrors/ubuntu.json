@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -1070,7 +1070,7 @@
       "score": null
     },
     {
-      "url": "https://mirror.balvinder.in/ubuntu/",
+      "url": "https://mirror.balvinder.in/ubuntu-releases/",
       "country": "IN",
       "name": "Balvinder Rawat",
       "lat": null,
@@ -1598,14 +1598,6 @@
       "score": null
     },
     {
-      "url": "https://ftp.icm.edu.pl/pub/Linux/ubuntu-releases/",
-      "country": "PL",
-      "name": "ICM - Interdisciplinary Centre for Mathematical and Computational Modelling",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://ubuntu.man.lodz.pl/ubuntu-releases/",
       "country": "PL",
       "name": "Miejska Sieć Komputerowa LODMAN / Politechnika Łódzka UCI",
@@ -2001,6 +1993,14 @@
       "url": "https://ftp.ubuntu-tw.net/ubuntu-releases/",
       "country": "TW",
       "name": "Ubuntu-TW",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.ossplanet.net/ubuntu-releases/",
+      "country": "TW",
+      "name": "OSSPlanet",
       "lat": null,
       "lon": null,
       "score": null

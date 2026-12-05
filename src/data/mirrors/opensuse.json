@@ -5,7 +5,7 @@
     "https://get.opensuse.org/api/v0/distributions.json",
     "https://endoflife.date/opensuse"
   ],
-  "updated": "2026-11-13",
+  "updated": "2026-12-05",
   "mirrors": [
     {
       "url": "https://opensuse.ucom.am/",
@@ -339,6 +339,14 @@
       "url": "https://mirror.mai.co.ua/opensuse/",
       "country": "UA",
       "name": "mirror.mai.co.ua",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.clarkson.edu/opensuse/opensuse/",
+      "country": "US",
+      "name": "mirror.clarkson.edu",
       "lat": null,
       "lon": null,
       "score": null
