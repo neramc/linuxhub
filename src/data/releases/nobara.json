@@ -3,7 +3,7 @@
   "sources": [
     "https://nobaraproject.org/download.html"
   ],
-  "updated": "2026-10-28",
+  "updated": "2026-12-06",
   "releases": [
     {
       "version": "44",
@@ -14,68 +14,22 @@
       "notesUrl": null,
       "editions": [
         {
-          "id": "official",
-          "name": "Official",
-          "desktop": "kde",
+          "id": "desktop",
+          "name": "Desktop",
+          "desktop": null,
           "kind": "desktop",
           "artifacts": [
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "Nobara-44-Official-2026-10-13.iso",
-              "path": "Nobara-44-Official-2026-10-13.iso",
-              "url": "https://nobara-images.nobaraproject.org/Nobara-44-Official-2026-10-13.iso",
-              "size": 7629307904,
+              "file": "Nobara-44-Desktop-2026-12-04.iso",
+              "path": "Nobara-44-Desktop-2026-12-04.iso",
+              "url": "https://nobara-images.nobaraproject.org/Nobara-44-Desktop-2026-12-04.iso",
+              "size": 8310761472,
               "checksum": {
                 "type": "sha256",
-                "value": "1eedf22cbfdd245b0ad08120b9bf4123910eff42ca9fede054542f99356ea995",
-                "url": "https://nobara-images.nobaraproject.org/Nobara-44-Official-2026-10-13.iso.sha256sum"
-              },
-              "signatureUrl": null,
-              "torrentUrl": null
-            }
-          ]
-        },
-        {
-          "id": "gnome",
-          "name": "GNOME",
-          "desktop": "gnome",
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "x86_64",
-              "format": "iso",
-              "file": "Nobara-44-GNOME-2026-10-13.iso",
-              "path": "Nobara-44-GNOME-2026-10-13.iso",
-              "url": "https://nobara-images.nobaraproject.org/Nobara-44-GNOME-2026-10-13.iso",
-              "size": 7004375040,
-              "checksum": {
-                "type": "sha256",
-                "value": "47087299d03ecedd67fd3fc6d69803118991caeb26faace9f39429f14ffdb2fd",
-                "url": "https://nobara-images.nobaraproject.org/Nobara-44-GNOME-2026-10-13.iso.sha256sum"
-              },
-              "signatureUrl": null,
-              "torrentUrl": null
-            }
-          ]
-        },
-        {
-          "id": "kde",
-          "name": "KDE",
-          "desktop": "kde",
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "x86_64",
-              "format": "iso",
-              "file": "Nobara-44-KDE-2026-10-13.iso",
-              "path": "Nobara-44-KDE-2026-10-13.iso",
-              "url": "https://nobara-images.nobaraproject.org/Nobara-44-KDE-2026-10-13.iso",
-              "size": 7594487808,
-              "checksum": {
-                "type": "sha256",
-                "value": "9f5f7c126f71d2c79fa410cd14a72f103e9575ee94688d43926195c5d1e6e36b",
-                "url": "https://nobara-images.nobaraproject.org/Nobara-44-KDE-2026-10-13.iso.sha256sum"
+                "value": "0d2c5426370645b6590ac785607cc9d7d858dd54385ebc4d987887af2e8124ea",
+                "url": "https://nobara-images.nobaraproject.org/Nobara-44-Desktop-2026-12-04.iso.sha256sum"
               },
               "signatureUrl": null,
               "torrentUrl": null

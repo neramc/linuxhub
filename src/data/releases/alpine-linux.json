@@ -4,12 +4,478 @@
     "https://alpinelinux.org/releases.json",
     "https://alpinelinux.org/downloads/",
     "https://alpinelinux.org/cloud/",
+    "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/",
     "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/",
     "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/",
     "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/"
   ],
-  "updated": "2026-11-13",
+  "updated": "2026-12-06",
   "releases": [
+    {
+      "version": "3.25.0",
+      "channel": "stable",
+      "codename": null,
+      "releaseDate": "2026-12-03",
+      "eol": "2028-11-01",
+      "notesUrl": "https://alpinelinux.org/posts/Alpine-3.25.0-released.html",
+      "editions": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "desktop": "none",
+          "kind": "minimal",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
+              "size": 396361728,
+              "checksum": {
+                "type": "sha512",
+                "value": "bd0e490bdf63d7c4e711930625c26c607349866bc521e6780f65813ecd9f9f8f3bfe5575f3daaadfc670699ce6dfccf2e7e79e24f8478899a798af2a3fa267fe",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "aarch64",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-aarch64.iso",
+              "path": "v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso",
+              "size": 432345088,
+              "checksum": {
+                "type": "sha512",
+                "value": "6ebeb819e29512504ecaf235b46660ea29ce057301db25174cfb2117f03f095e1c3ebec8f009a4f51f19fec693c50087cb50aa4e052b9908ef72162b64d66b86",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "i686",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-x86.iso",
+              "path": "v3.25/releases/x86/alpine-standard-3.25.0-x86.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.0-x86.iso",
+              "size": 313524224,
+              "checksum": {
+                "type": "sha512",
+                "value": "9dfa811023e255d90cd1d892ca5bfd6bba165e43b7899a2277b0b05fa66bedb48852b6f7b1cf20b905f4033ff1aee7c585e5e8ade77c55793894dcff21e12d1a",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.0-x86.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.0-x86.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "armhf",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-armv7.iso",
+              "path": "v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso",
+              "size": 140214272,
+              "checksum": {
+                "type": "sha512",
+                "value": "d65754d022ad2e096a0fec67dc19dbc88cf350001e62bba1d38cd90718f689edf082ea33024037bda9a002899a73187d2709186fa72884e0475914c7751a8417",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "riscv64",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-riscv64.iso",
+              "path": "v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso",
+              "size": 92381184,
+              "checksum": {
+                "type": "sha512",
+                "value": "2188a93acbf71773e407f23c432c1300b56d4efa70e5381c722d2567987db9546a965b99be59d02f9519ac005b09d05555a0b896691a203721e2999f8cd60ca9",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "ppc64le",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-ppc64le.iso",
+              "path": "v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso",
+              "size": 257908736,
+              "checksum": {
+                "type": "sha512",
+                "value": "2294950f46f9074a8b5adc360acb520ec07118494bbf2ae11155c24603d83886b1f91a834dcf2454dc96ee3434fe54bfb71e07039e134c242900145fa728167d",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "s390x",
+              "format": "iso",
+              "file": "alpine-standard-3.25.0-s390x.iso",
+              "path": "v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso",
+              "size": 94781440,
+              "checksum": {
+                "type": "sha512",
+                "value": "86a7d0d1fa548ac9c5eac090d29f63782bb3490f387c9f14237ed4f31bc3e3cc76d453ea3bf37e89eed2f8b20ce2cadd18d63f5263cf4a82b35ad8599be1ee33",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "extended",
+          "name": "Extended",
+          "desktop": "none",
+          "kind": "server",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "alpine-extended-3.25.0-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
+              "size": 1573978112,
+              "checksum": {
+                "type": "sha512",
+                "value": "cbe148dd56916e85eded8362e2d1de8ccbb318860e9ad649db93c55e2df0800a0409178476b46627fef6a2fb4eb3bba827045c589fca1e2cc1bc1228a1da0800",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "i686",
+              "format": "iso",
+              "file": "alpine-extended-3.25.0-x86.iso",
+              "path": "v3.25/releases/x86/alpine-extended-3.25.0-x86.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.0-x86.iso",
+              "size": 1419100160,
+              "checksum": {
+                "type": "sha512",
+                "value": "20d89fbeed58d8f55cb05cc33370ff247b4b3a91da976570c5be6ddfb08c4bfb224b68327fe9176b9e04ebd70b20160bf59fad9422a336c79039523c9e6c5904",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.0-x86.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.0-x86.iso.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "raspberry-pi",
+          "name": "Raspberry Pi",
+          "desktop": "none",
+          "kind": "other",
+          "artifacts": [
+            {
+              "arch": "aarch64",
+              "format": "img.gz",
+              "file": "alpine-rpi-3.25.0-aarch64.img.gz",
+              "path": "v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz",
+              "size": 88465150,
+              "checksum": {
+                "type": "sha512",
+                "value": "02a4c961b0a8b015abada03e37bbf3d25e121d399d7c220d3b7c6aba6594b755805b4e3ce16ca2830dcfeb402e3564bb3a97897583ddfc10bebda740f603f041",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "armhf",
+              "format": "img.gz",
+              "file": "alpine-rpi-3.25.0-armhf.img.gz",
+              "path": "v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz",
+              "size": 70669006,
+              "checksum": {
+                "type": "sha512",
+                "value": "c2a03969945a2be81e39d1838a8fb0534e93a892126384cb156d132b4de65c05eb2ac33176e9bc3551388da5e134d6029e6aee6ff2274b906b79007751e4c7e7",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "raspberry-pi-armv7",
+          "name": "Raspberry Pi (armv7)",
+          "desktop": "none",
+          "kind": "other",
+          "artifacts": [
+            {
+              "arch": "armhf",
+              "format": "img.gz",
+              "file": "alpine-rpi-3.25.0-armv7.img.gz",
+              "path": "v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz",
+              "size": 70248513,
+              "checksum": {
+                "type": "sha512",
+                "value": "3f27a7da9bc9b908e428a82ca110ee1657ef201cac23e961ce5e8e82fe8fde8cd3ce6a8456e2c387575e048394ee7560d5fcea8f2ee4635a616efdcfd4cab734",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "virtual",
+          "name": "Virtual",
+          "desktop": "none",
+          "kind": "other",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "alpine-virt-3.25.0-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
+              "size": 71303168,
+              "checksum": {
+                "type": "sha512",
+                "value": "f2b7f1a697f83560996b7fdd44436e1c63dd4a300c0291f64394200f6cecafd0419174fab67602547ac8b8dc5a42f4c08ecfeec2b143251e3abc8b9ae82e5925",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "aarch64",
+              "format": "iso",
+              "file": "alpine-virt-3.25.0-aarch64.iso",
+              "path": "v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso",
+              "size": 106803200,
+              "checksum": {
+                "type": "sha512",
+                "value": "2334e6d09f5923afe8575971bd36d2615dd8a313d3f66540de320716077bd1beafb813763665c130f77f5f207d52d017405e18eb4bc2c3d8d0ff778e33f6bc84",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "i686",
+              "format": "iso",
+              "file": "alpine-virt-3.25.0-x86.iso",
+              "path": "v3.25/releases/x86/alpine-virt-3.25.0-x86.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.0-x86.iso",
+              "size": 53477376,
+              "checksum": {
+                "type": "sha512",
+                "value": "dc9f5ad86895f6d139c846e06d2b6ba63d9b5d9bedf454bd63f7148fc0b29075d96b2982fcc80fc061bf2292b6072d0c3aef5bf45e9cae40bcec742f5ca58723",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.0-x86.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.0-x86.iso.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "armhf",
+              "format": "iso",
+              "file": "alpine-virt-3.25.0-armv7.iso",
+              "path": "v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso",
+              "size": 50262016,
+              "checksum": {
+                "type": "sha512",
+                "value": "4b8268ba5aea1790775d209a7ed9e20a29cbe9e24cdcf41fe611bb00bf002ca4fb0d9c1a9100f24848d561049b71fec7ce22a1f646cd4d1269f4d3d9f9e87c1f",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "xen",
+          "name": "Xen",
+          "desktop": "none",
+          "kind": "other",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "alpine-xen-3.25.0-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso",
+              "size": 1644167168,
+              "checksum": {
+                "type": "sha512",
+                "value": "6e6361275bbc6945b53202cca0e8889ec23783a8857de19d8d3bba001457d2a81a9c709f6a27cacf632c1a2531e10145aedecd413eae669fbc940cea0ba67b7b",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso.sha512"
+              },
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "cloud-tiny-limine",
+          "name": "Cloud image (Tiny Cloud, Limine)",
+          "desktop": "none",
+          "kind": "cloud",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-x86_64-tiny-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-r0.qcow2",
+              "size": 99352576,
+              "checksum": {
+                "type": "sha512",
+                "value": "4a36ea785cb9c4366cc390ec90761148a9ae33404ce975b0e10872ecd8a65f63076df71c40172a579c057fda0645d97f6349cdcf658595be43a2262055736840",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-r0.qcow2.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "aarch64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-aarch64-tiny-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-r0.qcow2",
+              "size": 139264000,
+              "checksum": {
+                "type": "sha512",
+                "value": "5f4d85f4170bf9a50aeef8b481d9c575e4a11586cc7848edf071364566131a92577007bb3ab15e50827e2dfd8199356115b3cd063106bd695fa23667f7cd5d5e",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-r0.qcow2.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "cloud-tiny-metal-limine",
+          "name": "Cloud image (Tiny Cloud, bare metal, Limine)",
+          "desktop": "none",
+          "kind": "cloud",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-x86_64-tiny-metal-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-metal-r0.qcow2",
+              "size": 695468032,
+              "checksum": {
+                "type": "sha512",
+                "value": "1b24237d1995a9753510c440ac4eb9bc937b88baa7ab88550d0dc88d7fcef23a47372b73a798de620a20a41d2bf81541f9a6feab971edeab1a9b442c8285e8a7",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-metal-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-tiny-metal-r0.qcow2.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "aarch64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-aarch64-tiny-metal-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-metal-r0.qcow2",
+              "size": 748027904,
+              "checksum": {
+                "type": "sha512",
+                "value": "009fedd973c575c7f246cd4a8da1ae8cee344dc7d5c0e239863fa850f76753ab3df7350e7d3ed8e03195b8f6740801843fe6e100a6a0138f6ea196c342885592",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-metal-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-tiny-metal-r0.qcow2.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "cloud-cloudinit-limine",
+          "name": "Cloud image (cloud-init, Limine)",
+          "desktop": "none",
+          "kind": "cloud",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-x86_64-cloudinit-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2",
+              "size": 160235520,
+              "checksum": {
+                "type": "sha512",
+                "value": "af5290eea096885627ee65ec2642cdcf5fcd7737dfc0cb6c2bf5a7a4089639ba9d49a6f07fe535f87715f5efa687403474017d75e219bb505bc0b838697d22b2",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "aarch64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-aarch64-cloudinit-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-r0.qcow2",
+              "size": 206503936,
+              "checksum": {
+                "type": "sha512",
+                "value": "aa75553feb2d73eceb6c53ff93f2f979de4fa397bb8f169fa32d933d9120b0f182f7f019759c8417efcb2e2793120dd46da1e9efe4ba61fbf480043c4a2d55f5",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-r0.qcow2.asc",
+              "torrentUrl": null
+            }
+          ]
+        },
+        {
+          "id": "cloud-cloudinit-metal-limine",
+          "name": "Cloud image (cloud-init, bare metal, Limine)",
+          "desktop": "none",
+          "kind": "cloud",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-x86_64-cloudinit-metal-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-metal-r0.qcow2",
+              "size": 761790464,
+              "checksum": {
+                "type": "sha512",
+                "value": "fb499633e3e92d6f463ea787c31f3255a559e6ba1499a1f513134197c0e7d01d6bc9505dd5c156f5885a317ec2719a0ff8af8d44afb2ebc060787c1a420da018",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-metal-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-metal-r0.qcow2.asc",
+              "torrentUrl": null
+            },
+            {
+              "arch": "aarch64",
+              "format": "qcow2",
+              "file": "alpine-3.25.0-aarch64-cloudinit-metal-r0.qcow2",
+              "path": "v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-metal-r0.qcow2",
+              "size": 820576256,
+              "checksum": {
+                "type": "sha512",
+                "value": "00391cfd938d5cd041f36a523ce7e8b41d7570a86dc5dd19b977c2c10c3fbc6f1520d848cb4fb29369f0361a2f64afb69f15b28fd60bd8267ae41a087681d158",
+                "url": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-metal-r0.qcow2.sha512"
+              },
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-metal-r0.qcow2.asc",
+              "torrentUrl": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "3.24.4",
       "channel": "stable",
@@ -332,14 +798,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-x86_64-tiny-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2",
               "size": 98697216,
               "checksum": {
                 "type": "sha512",
                 "value": "2b58f6774f7102c8366b00e00eb1075d7e9d30ff2df25fbce2f88952b33da056a582655332495c09f12a5fb07135ebcdf08b9e03710ddc84b74999f01c514f51",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -347,14 +813,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-aarch64-tiny-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2",
               "size": 126287872,
               "checksum": {
                 "type": "sha512",
                 "value": "0b82595259ae4602cbebb2abb55c76fe32a85baebf8931ddf7bc377f9b3ffa776166979bf28f3bf17ae0fd8d5b24f4066da35bee86c4f86b5905b50571f30992",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -370,14 +836,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-x86_64-tiny-metal-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2",
               "size": 634585088,
               "checksum": {
                 "type": "sha512",
                 "value": "91d29fd4386ac980a62257f3ae759fb372aec4174fff3b3f32941a2e6381b3486c2bad739a41964a522027ce1d29f8c14de340448f79d8742af1db303fe4ab61",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -385,14 +851,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-aarch64-tiny-metal-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2",
               "size": 668729344,
               "checksum": {
                 "type": "sha512",
                 "value": "2d306417b1fc18900699d2401857e5c1f33c46c303819cdac1512fcf2ad64fe096e431cbe59a36418c5f5b6fd97c0f79c607fd99489be3caab849b0f48b95ae0",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -408,14 +874,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-x86_64-cloudinit-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2",
               "size": 158007296,
               "checksum": {
                 "type": "sha512",
                 "value": "deaf133ef03ea58fc38abcfe11ec8847d97a7e4b30b9ec5d9df62b945eead7a59638464bd4a421caca6498fe8e4ee5d0c8e21d828c34ec529aecc88ab6f01364",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -423,14 +889,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-aarch64-cloudinit-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2",
               "size": 192020480,
               "checksum": {
                 "type": "sha512",
                 "value": "a30a4f096adcdc193f27f15b3b6f3e84ec42aa1bc2b98042baa36f48bd9ae9b3175b4f18b8825992eea18304ed90e92d25f74fa6584d4267a4f5bcf8d6defb0d",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -446,14 +912,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2",
               "size": 699924480,
               "checksum": {
                 "type": "sha512",
                 "value": "c7bb2eb6fc6ef13512eab83273d5a255335b846c73c568b0db67d6dcd3bc7eba5b450cc2b0cb9be74fcf8619a537d9657d3a8e78644709bfa7a0ec8c9b482468",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-x86_64-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -461,14 +927,14 @@
               "format": "qcow2",
               "file": "alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2",
               "path": "v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2",
               "size": 740032512,
               "checksum": {
                 "type": "sha512",
                 "value": "67408489efeebd43d0c99fdb9332ae2ccbc4af91c79d92404967947a999d8a1569d6e71cd09abd9c212ed1f82ad1f19b9d7a65d85eb2dd25b7239a55f22c6640",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.24/releases/cloud/alpine-3.24.4-aarch64-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -797,14 +1263,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-bios-tiny-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2",
               "size": 104005632,
               "checksum": {
                 "type": "sha512",
                 "value": "557af62462f83969d9e3d449702fd239417808038cc23b3974b715e30a7ded484fc82ba05947fe14fdfedb4461d774afc87a2fcf070feba34cfffe015d4367e9",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -820,14 +1286,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2",
               "size": 629211136,
               "checksum": {
                 "type": "sha512",
                 "value": "edc9daf28f0b85256955e713a5d18ee90329160090a01248e9b1fe9130c753afd8c3a9ca35aab38a1089058bea5279b1927c2508961f2fd3d778a492cf5c37ca",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -843,14 +1309,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2",
               "size": 165150720,
               "checksum": {
                 "type": "sha512",
                 "value": "a25fda500f1dbce25a0283b5fe155cbc7da8718996664d5975b2747d9fb8e03bad332d973b04662aa59dc957c7c2098dbefea7cd5dd631fefcca82362b97d387",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -866,14 +1332,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2",
               "size": 695926784,
               "checksum": {
                 "type": "sha512",
                 "value": "68ca4569ff6d527f9413077c5a8a09ca7ebfd0d9a18db0beb1810d2c8970c10176593a8c6f8b86e86d81775cd5b37abc06bf7dcd27df5b482d252055ef87aeca",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -889,14 +1355,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2",
               "size": 125566976,
               "checksum": {
                 "type": "sha512",
                 "value": "d69457a2003d21eb026834dc3e9b5f1ee7cbdeb1dd390ef514cb0c154fbe5dba92a42463c670b7a66e29bc1006a10b99395a2cd884c59a1ddebefa2eb79e52fe",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -904,14 +1370,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2",
               "size": 153812992,
               "checksum": {
                 "type": "sha512",
                 "value": "3370c575d7f4a0838395dd06be9fdf3eb4013de3dbfc339f1899e62508a2be327320d6babdc05c25c9ade5a5952622e144e841c1653f9cca0c70f01479da6269",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -927,14 +1393,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2",
               "size": 655818752,
               "checksum": {
                 "type": "sha512",
                 "value": "4d4851bc7fbd450b7d42d0fbbd73b4d8691859bdfc8ddce768fb502ddf2f7bbd94089880e6ef404ad7bad3e4285b6c59edce8f60f1190af03f3e970d8718b500",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -942,14 +1408,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2",
               "size": 691535872,
               "checksum": {
                 "type": "sha512",
                 "value": "7baa7dbe8337c8b5aad3366349ff2aca243e1fe37c5755817d733f6cdfa7272e9a56518663231a68fcd0ea10bc57f4d3a8357aacc8bca402658bffddd44ee345",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -965,14 +1431,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2",
               "size": 186712064,
               "checksum": {
                 "type": "sha512",
                 "value": "0216a1c94d89eaf02e43f05c5504ff2031044ecfe219da246102dd9c91cb52227c3994ec08178f6e260c26f11bf4de4ce41722f93cca5a7b6a493e13366fa308",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -980,14 +1446,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2",
               "size": 221839360,
               "checksum": {
                 "type": "sha512",
                 "value": "bd1347e5d9647c581a8671e654c0f0702b5adf27c133907d9622ade39b6dd51688cecf0745f5bf408088372932d981346e3eaa86a30e6396ab088b3e5dc62452",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1003,14 +1469,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
               "size": 720044032,
               "checksum": {
                 "type": "sha512",
                 "value": "5c04e5bb157f46abeba107a05db22ff84c16b85cd694916cdcae89ae71e35f278fa99190fee00c9e75ec0165cd57056c66373276e7acf99a73c849cab231ac68",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -1018,14 +1484,14 @@
               "format": "qcow2",
               "file": "alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
               "path": "v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
               "size": 762052608,
               "checksum": {
                 "type": "sha512",
                 "value": "4c2c496c5ba4e2dc6e607f059d55463a11d53acf72ef5e76e551ae598b9aa0ffb82730a00cbca300bc6b5004f4aae3440c9aa9bc89aa03f579bfae22d9aada07",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1339,14 +1805,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-bios-tiny-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2",
               "size": 100532224,
               "checksum": {
                 "type": "sha512",
                 "value": "e4c7cf95d9f7295d8598c2219b7305128c1a14b50bbb70b4beda95eefd4b79b7b7e47fa4ae43f1197137f4219dae4ec0a5a818c3715c2f6b9e500dc8118f6448",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1362,14 +1828,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2",
               "size": 544407552,
               "checksum": {
                 "type": "sha512",
                 "value": "f525cc5d874b9d413264f01da92247b61d7538d4a2532e6a44333e01ddef09b43ffa40a2ca8006372f4968a2d80c99965dd8a4cd60453b45666e32598583d694",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1385,14 +1851,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2",
               "size": 161677312,
               "checksum": {
                 "type": "sha512",
                 "value": "36b89ac687c9c8bc4712e874f7bc92d6d880144be03093dbb7d2fdc63678afd32733992776aedeeb32c4b93810267a12d58e45ecd5b6be8267c83afa72c98810",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1408,14 +1874,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2",
               "size": 611123200,
               "checksum": {
                 "type": "sha512",
                 "value": "9b1b92b3bd3679b5e8c72402eba2e8d0a140f7698f1da08ba741fea0aeb232a87d4ab942a701b6bb945f12600a1e9d1e97cc41906a194ba25f1f905d0cc0d2ba",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-bios-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1431,14 +1897,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2",
               "size": 122028032,
               "checksum": {
                 "type": "sha512",
                 "value": "1934666454a80e5feae240f69743469119bb9d4e993d5b90dab597d76203ef5b248ab9269c2dead856a8f3adb0984d55987ea53727a03d7f3cc18b670ce431ff",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -1446,14 +1912,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2",
               "size": 139001856,
               "checksum": {
                 "type": "sha512",
                 "value": "c2f10e05b7f9224f47a6f6d63eb4f8c439b25bdfe0194a9030df98e70359f0b87f30d3f04952233eb0630b0bb087661d7df1061da748e349f423123d557525eb",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1469,14 +1935,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2",
               "size": 571932672,
               "checksum": {
                 "type": "sha512",
                 "value": "38284edabe37de7acf7abf35b82ac27c1e4c4264239b31d18fa3f665b0f2408c4ed04eeefe595072ebc248b6725c91b94f31e9cd5c5ce883736ed4a45644d963",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -1484,14 +1950,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2",
               "size": 581500928,
               "checksum": {
                 "type": "sha512",
                 "value": "9b84319aeee96b051d20275d4d94282dbf3197e92d28fdc8a0dd31c09ad769411342f2643cf02e3a95941ec28fd0ba0c80ebadcfe8427829c0c8e5bec9e228ee",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-tiny-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1507,14 +1973,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2",
               "size": 183238656,
               "checksum": {
                 "type": "sha512",
                 "value": "b7cc65d68d7f69b88190bbc4601c8055b1a16dcab9d25919e1f9992a02a0bc50bbe4d56aedbb4779970bdd9aae10b434da1438955987001e79a32e9319ff5825",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -1522,14 +1988,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2",
               "size": 206700544,
               "checksum": {
                 "type": "sha512",
                 "value": "1058154815107b1ebb094483dbe520eff2f2809309c42047f14d3dbf82b2c77aa0e0dc3b36760482870a62675bbf7e860132b67e48afb0d9a7ede36f8f2c241c",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
@@ -1545,14 +2011,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2",
               "size": 635633664,
               "checksum": {
                 "type": "sha512",
                 "value": "9aa349647fe36b580156988e53bb9f51b63fd719be21abd55bd188f1de2fcfe0a97bfaab0b8b2ef6f63f8a2d1bab0c3c5435f0b5fe74c95bca554bdf3acfe81c",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-x86_64-uefi-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             },
             {
@@ -1560,14 +2026,14 @@
               "format": "qcow2",
               "file": "alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
               "path": "v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
+              "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2",
               "size": 652017664,
               "checksum": {
                 "type": "sha512",
                 "value": "f3c969bb6b4f0164839e58e6990dc873bef1dead8938be560a77355fc02cb9f37ec43f2687cb9fc1e34dfc230d649acc9d6850abd48449b68411fa3f7a2c020a",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2.sha512"
+                "url": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2.asc",
+              "signatureUrl": "https://cdn.alpinelinux.org/v3.22/releases/cloud/alpine-3.22.8-aarch64-uefi-cloudinit-metal-r0.qcow2.asc",
               "torrentUrl": null
             }
           ]
