@@ -5,7 +5,7 @@
     "https://get.opensuse.org/api/v0/distributions.json",
     "https://endoflife.date/opensuse"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "mirrors": [
     {
       "url": "https://opensuse.ucom.am/",
@@ -64,17 +64,17 @@
       "score": null
     },
     {
-      "url": "https://mirror.sjtu.edu.cn/opensuse/",
+      "url": "https://mirrors.bfsu.edu.cn/opensuse/",
       "country": "CN",
-      "name": "mirror.sjtu.edu.cn",
+      "name": "mirrors.bfsu.edu.cn",
       "lat": null,
       "lon": null,
       "score": null
     },
     {
-      "url": "https://mirrors.bfsu.edu.cn/opensuse/",
+      "url": "https://mirrors.nju.edu.cn/opensuse/",
       "country": "CN",
-      "name": "mirrors.bfsu.edu.cn",
+      "name": "mirrors.nju.edu.cn",
       "lat": null,
       "lon": null,
       "score": null
@@ -136,6 +136,14 @@
       "score": null
     },
     {
+      "url": "https://ftp.uni-bayreuth.de/linux/opensuse/",
+      "country": "DE",
+      "name": "ftp.uni-bayreuth.de",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://ftp.uni-erlangen.de/opensuse/",
       "country": "DE",
       "name": "ftp.uni-erlangen.de",
@@ -147,6 +155,14 @@
       "url": "https://mirror.dogado.de/opensuse/",
       "country": "DE",
       "name": "mirror.dogado.de",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.stadtwerke-soest.de/opensuse/",
+      "country": "DE",
+      "name": "mirror.stadtwerke-soest.de",
       "lat": null,
       "lon": null,
       "score": null
@@ -200,9 +216,9 @@
       "score": null
     },
     {
-      "url": "https://fr2.rpmfind.net/linux/opensuse/",
-      "country": "FR",
-      "name": "fr2.rpmfind.net",
+      "url": "https://mirror.download.org/opensuse/",
+      "country": "FI",
+      "name": "mirror.download.org",
       "lat": null,
       "lon": null,
       "score": null
@@ -211,6 +227,14 @@
       "url": "https://download.opensuse.id/",
       "country": "ID",
       "name": "download.opensuse.id",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mr.heru.id/opensuse/",
+      "country": "ID",
+      "name": "mr.heru.id",
       "lat": null,
       "lon": null,
       "score": null
@@ -264,17 +288,17 @@
       "score": null
     },
     {
-      "url": "https://opensuse.mirror.liteserver.nl/",
+      "url": "https://mirror.rtin.bz/opensuse/",
       "country": "NL",
-      "name": "opensuse.mirror.liteserver.nl",
+      "name": "mirror.rtin.bz",
       "lat": null,
       "lon": null,
       "score": null
     },
     {
-      "url": "https://ftp.rnl.tecnico.ulisboa.pt/pub/opensuse/",
-      "country": "PT",
-      "name": "ftp.rnl.tecnico.ulisboa.pt",
+      "url": "https://opensuse.mirror.liteserver.nl/",
+      "country": "NL",
+      "name": "opensuse.mirror.liteserver.nl",
       "lat": null,
       "lon": null,
       "score": null
@@ -352,9 +376,25 @@
       "score": null
     },
     {
+      "url": "https://mirror.fcix.net/opensuse/",
+      "country": "US",
+      "name": "mirror.fcix.net",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://slc-mirror.opensuse.org/",
       "country": "US",
       "name": "slc-mirror.opensuse.org",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.dc.uz/opensuse/",
+      "country": "UZ",
+      "name": "mirror.dc.uz",
       "lat": null,
       "lon": null,
       "score": null
