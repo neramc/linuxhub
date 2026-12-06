@@ -4,8 +4,41 @@
     "https://peppermintos.com/trixie-base-downloads/",
     "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/"
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-12-06",
   "releases": [
+    {
+      "version": "2026-12-06",
+      "channel": "stable",
+      "codename": "Debian trixie",
+      "releaseDate": "2026-12-06",
+      "eol": null,
+      "notesUrl": "https://sourceforge.net/p/peppermintos/pepwiki/BuildDate/",
+      "editions": [
+        {
+          "id": "flagship",
+          "name": "Flagship",
+          "desktop": "xfce",
+          "kind": "desktop",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "peppermint_debian-amd64.iso",
+              "path": "isos/XFCE/peppermint_debian-amd64.iso",
+              "url": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/peppermint_debian-amd64.iso/download",
+              "size": null,
+              "checksum": {
+                "type": "sha256",
+                "value": "d8155685fc7634c4df5e4d47af82f0928e01e6595cd3326ec228bdabb1dd5bbc",
+                "url": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/"
+              },
+              "signatureUrl": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/peppermint_debian-amd64.iso.sig/download",
+              "torrentUrl": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "2026-11-27",
       "channel": "stable",
@@ -33,39 +66,6 @@
                 "url": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/"
               },
               "signatureUrl": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/pepvoid-x86_64-linux-xfce-xlibre-loaded.iso.asc/download",
-              "torrentUrl": null
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "version": "2026-11-18",
-      "channel": "stable",
-      "codename": "Debian trixie",
-      "releaseDate": "2026-11-18",
-      "eol": null,
-      "notesUrl": "https://sourceforge.net/p/peppermintos/pepwiki/BuildDate/",
-      "editions": [
-        {
-          "id": "flagship",
-          "name": "Flagship",
-          "desktop": "xfce",
-          "kind": "desktop",
-          "artifacts": [
-            {
-              "arch": "x86_64",
-              "format": "iso",
-              "file": "peppermint_debian-amd64.iso",
-              "path": "isos/XFCE/peppermint_debian-amd64.iso",
-              "url": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/peppermint_debian-amd64.iso/download",
-              "size": null,
-              "checksum": {
-                "type": "sha256",
-                "value": "2dd411327dffa60355dc679b37d37917a353b292a519facff218c45472119ee6",
-                "url": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/"
-              },
-              "signatureUrl": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/peppermint_debian-amd64.iso.sig/download",
               "torrentUrl": null
             }
           ]

@@ -10,13 +10,13 @@
     "https://www.gentoo.org/downloads/ppc/",
     "https://www.gentoo.org/downloads/s390/"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "releases": [
     {
-      "version": "20261129",
+      "version": "20261206",
       "channel": "rolling",
       "codename": null,
-      "releaseDate": "2026-11-29",
+      "releaseDate": "2026-12-06",
       "eol": null,
       "notesUrl": "https://www.gentoo.org/news/",
       "editions": [
@@ -29,16 +29,16 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "install-amd64-minimal-20261129T170102Z.iso",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/install-amd64-minimal-20261129T170102Z.iso",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/install-amd64-minimal-20261129T170102Z.iso",
-              "size": 1052008448,
+              "file": "install-amd64-minimal-20261206T170153Z.iso",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso",
+              "size": 1052233728,
               "checksum": {
                 "type": "sha512",
-                "value": "2e27c3a468d966a30d064fe2da3da70c522e7f6f19764b79eb50037e9cd3e62f2ed7c205e25c617df962e1a3d98758b26310cc61c752a7483096a595b997eb8c",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/install-amd64-minimal-20261129T170102Z.iso.DIGESTS"
+                "value": "dea3879ce8465ef9e03e45a546b576b0061fbc6761f37822cd3d8f129f82f0f12f3b4d2abc9eb6923bf5c6d7103c810d82c4efcc409367486ed064dc90996a14",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/install-amd64-minimal-20261129T170102Z.iso.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso.asc",
               "torrentUrl": null
             },
             {
@@ -97,16 +97,16 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "livegui-amd64-20261129T170102Z.iso",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/livegui-amd64-20261129T170102Z.iso",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/livegui-amd64-20261129T170102Z.iso",
-              "size": 4785143808,
+              "file": "livegui-amd64-20261206T170153Z.iso",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/livegui-amd64-20261206T170153Z.iso",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/livegui-amd64-20261206T170153Z.iso",
+              "size": 4509032448,
               "checksum": {
                 "type": "sha512",
-                "value": "f5566b90eafe5525b6de08ab9ec4272601c54e75d04c8fd08f87bf1a0659aa61fba9ea98772f8689df3e9415dcc50eb4511e30fc29de09e4a29bf83a12edcdfa",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/livegui-amd64-20261129T170102Z.iso.DIGESTS"
+                "value": "59044171a97f940355b0f2063128330fa24cdbe4676b3790cf4448d1caa0bbf845d8f8016e049bb12145655756b96995ae4a698c9a69df1ed7be4da1e456001b",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/livegui-amd64-20261206T170153Z.iso.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/livegui-amd64-20261129T170102Z.iso.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/livegui-amd64-20261206T170153Z.iso.asc",
               "torrentUrl": null
             }
           ]
@@ -120,16 +120,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-openrc-20261129T170102Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-20261129T170102Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-20261129T170102Z.tar.xz",
-              "size": 278375304,
+              "file": "stage3-amd64-openrc-20261206T170153Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz",
+              "size": 276766396,
               "checksum": {
                 "type": "sha512",
-                "value": "7811d067529d24e6eb064cb3e15f11345b71d18083722029da9236829ec713e06d5bf7612a6342bd64044c23dcf33e9c71298812a854e71ac2999f3622211bcb",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-20261129T170102Z.tar.xz.DIGESTS"
+                "value": "4acaad85e39e0742d8be95a8df3c9ea0f4f4a62124b5451ac6665823c073a666ea631616cf86ca75ef4cce837bf125e5c3e0498f8ea8a888b11c335f6eeedd3d",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-20261129T170102Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -233,16 +233,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-systemd-20261129T170102Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-systemd-20261129T170102Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-systemd-20261129T170102Z.tar.xz",
-              "size": 291771492,
+              "file": "stage3-amd64-systemd-20261206T170153Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-systemd-20261206T170153Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-systemd-20261206T170153Z.tar.xz",
+              "size": 293806496,
               "checksum": {
                 "type": "sha512",
-                "value": "b7d5c14c1d5957ee46c2942eb8b1b9a0d0ec03b7358de5d48127b39e12aa28899a3a40426d69f029f68969fcf0d8172a34899e07cce021ee1d1f81dbc3489d96",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-systemd-20261129T170102Z.tar.xz.DIGESTS"
+                "value": "a0cf569891de01a07a9f169109c517203d9c913c8846d072a9a6564f5d20f0520ee220d4b81f439a2713fa417b6fcbbcb91ead349eaa1178fcb5429fd23bfb48",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-systemd-20261206T170153Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-systemd-20261129T170102Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-systemd-20261206T170153Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -346,16 +346,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-desktop-openrc-20261129T170102Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-openrc-20261129T170102Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-openrc-20261129T170102Z.tar.xz",
-              "size": 904949708,
+              "file": "stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz",
+              "size": 906286396,
               "checksum": {
                 "type": "sha512",
-                "value": "a27c89d2a44e33408e1333c02f3ad86531a60d27a6bb0fe2ac1d1ae89c51296024af9de968c38825e176c5bbc3fe08b82a7607d95890ffb38b4c2efd2afce8dc",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-openrc-20261129T170102Z.tar.xz.DIGESTS"
+                "value": "f4c412a34b482ed60eadfb959a45d0a3442632d305ff6c98ce8ec205a38a6ad35ca1076dd39a364351435d97ff9d7b23c53ed09da9e6985744cae0103652a51d",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-openrc-20261129T170102Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -384,16 +384,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-desktop-systemd-20261129T170102Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-systemd-20261129T170102Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-systemd-20261129T170102Z.tar.xz",
-              "size": 910785108,
+              "file": "stage3-amd64-desktop-systemd-20261206T170153Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-systemd-20261206T170153Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-systemd-20261206T170153Z.tar.xz",
+              "size": 913653972,
               "checksum": {
                 "type": "sha512",
-                "value": "127baf98e00b3a72e9c152cf6a894046dbe63062f7982ea454f8e2a4c1af530708f2001fd4f88f0fb4a15c40b767e68f80a60b1a2e57100554d4dbb2f2076c74",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-systemd-20261129T170102Z.tar.xz.DIGESTS"
+                "value": "ac2638cde9798b50241b18035418c0a7b44b356764db14ec662543a0caebcd6ce216090ff714036d2dcb4a573eacc240dd109ec04b0bfe78fccfc7ca12696867",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-systemd-20261206T170153Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-desktop-systemd-20261129T170102Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-systemd-20261206T170153Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -1090,16 +1090,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-openrc-splitusr-20261129T170102Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-splitusr-20261129T170102Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-splitusr-20261129T170102Z.tar.xz",
-              "size": 275945900,
+              "file": "stage3-amd64-openrc-splitusr-20261206T170153Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-splitusr-20261206T170153Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-splitusr-20261206T170153Z.tar.xz",
+              "size": 277980064,
               "checksum": {
                 "type": "sha512",
-                "value": "a455110c930de33285d48944c0e7b2cca02ee671c0b660e9311587076d1fd71b3d806c58dea89d6c5a7292c1c2305c26e53b12abc07b49dbeadd5cf7031dd1b1",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-splitusr-20261129T170102Z.tar.xz.DIGESTS"
+                "value": "d8e73c6bcb45ab271c3c996081da9462c5f57f161e6b6371d3f66bd628c96be53c0ad34f8c0c57735b0dd6f96a395badaea30b03b10fc710a831172bbadccb8b",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-splitusr-20261206T170153Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261129T170102Z/stage3-amd64-openrc-splitusr-20261129T170102Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-splitusr-20261206T170153Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
