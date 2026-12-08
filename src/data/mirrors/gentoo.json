@@ -3,7 +3,7 @@
   "sources": [
     "https://api.gentoo.org/mirrors/distfiles.xml"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "mirrors": [
     {
       "url": "https://gentoo.zero.com.ar/gentoo/",
@@ -401,6 +401,14 @@
       "url": "https://mirror.netzwerge.de/gentoo/",
       "country": "DE",
       "name": "Netzwerge GmbH",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.rabisu.com/mirrors/gentoo/",
+      "country": "DE",
+      "name": "Rabisu",
       "lat": null,
       "lon": null,
       "score": null
