@@ -6,13 +6,13 @@
     "https://get.opensuse.org/leap/16.1/",
     "https://endoflife.date/opensuse"
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "releases": [
     {
-      "version": "20261205",
+      "version": "20261206",
       "channel": "rolling",
       "codename": null,
-      "releaseDate": "2026-12-05",
+      "releaseDate": "2026-12-06",
       "eol": null,
       "notesUrl": "https://doc.opensuse.org/release-notes/x86_64/openSUSE/Tumbleweed/",
       "editions": [
@@ -25,13 +25,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261205-Media.iso",
+              "file": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261206-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
               "size": 4657774592,
               "checksum": {
                 "type": "sha256",
-                "value": "79ac2a9bacae2af8334c56ec1c7052cb223c135d4bb95d366316debdec7f0e69",
+                "value": "b8ac684beda0c0cee8a0293c39118886fa0ead211384f17147d8237636d6c0df",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc",
@@ -108,13 +108,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261205-Media.iso",
+              "file": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261206-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
               "size": 423624704,
               "checksum": {
                 "type": "sha256",
-                "value": "bc2cafd88eb91126d4a4b7ccf45a411bf69fdff164f9adaa200f46c30d93fe6f",
+                "value": "d227b0112aa05bcd44dff8a502f907ad1a95782efbb8e4043797fa30618c8c47",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc",
@@ -194,10 +194,10 @@
               "file": "openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2",
-              "size": 306774016,
+              "size": 306577408,
               "checksum": {
                 "type": "sha256",
-                "value": "88dfb7623b12e3ffa52f24483f56ecdc98a112dd7c90b7e4e360c6a3a792cd66",
+                "value": "5acf50e66bada0f7cd2c5e127ebd4dec406d591121f15069b912f0bfa536c873",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen.qcow2.sha256.asc",
@@ -232,10 +232,10 @@
               "file": "openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2",
-              "size": 294649856,
+              "size": 295174144,
               "checksum": {
                 "type": "sha256",
-                "value": "3ac969154ea4e92f721af769a909643f8fbb7ac0ff248aa4caa718427096466c",
+                "value": "b7494ffd66eef261caf8bdb29c22c6a0b186040ac54690144ae1f11add0f0321",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-kvm-and-xen-sdboot.qcow2.sha256.asc",
@@ -255,10 +255,10 @@
               "file": "openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2",
-              "size": 318134272,
+              "size": 318218240,
               "checksum": {
                 "type": "sha256",
-                "value": "9154e0988dc6c90c73fe689539a5eea3b9960973a1b4b42e90ece8cfb43788a4",
+                "value": "5b3c02beaa93f1fdad85aeca155b568cfb4eef909c5224bf6ebe1e28cd9d28d0",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/openSUSE-Tumbleweed-Minimal-VM.x86_64-Cloud.qcow2.sha256.asc",
@@ -290,13 +290,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261205-Media.iso",
+              "file": "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261206-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
               "size": 1311053824,
               "checksum": {
                 "type": "sha256",
-                "value": "15ea31296bb05e85c13d4e280cde468b67f393e1928d64fa9b6ad402265a213e",
+                "value": "2abcb9ee54279f5fc39e807b9773c35792bda434e262b07f79e8e62551546d1a",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc",
@@ -328,13 +328,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261205-Media.iso",
+              "file": "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261206-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
-              "size": 1306329088,
+              "size": 1309016064,
               "checksum": {
                 "type": "sha256",
-                "value": "b4ae6a7bf102c095e01ec268b5111d0d036621f31345b95ae307c5bcc0937ecf",
+                "value": "a9ac5e9540c9b391a3e443bedb6e76adef92f55909c353f9b365cf7ffa3715e9",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc",
@@ -366,13 +366,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261205-Media.iso",
+              "file": "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261206-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
               "size": 1264007168,
               "checksum": {
                 "type": "sha256",
-                "value": "ab2ad8ec950d6d74a27cbc54e54bee1471e9cc1bce145cad1dd4f05a5f973136",
+                "value": "3181be92e5b9394664f3337f7a61a659ce8161e9ee140ec987a2df613fc65c50",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc",
@@ -404,13 +404,13 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261205-Media.iso",
+              "file": "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261206-Media.iso",
               "path": "tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
               "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
               "size": 910012416,
               "checksum": {
                 "type": "sha256",
-                "value": "8880f45e01450a476530470eca219c863702831cd2fc4eed8013a4c9f8b771c4",
+                "value": "daca5ef46ddb0e36c8bf28c5e129d7167c5e250321d53eed18c3a78d2fab87a5",
                 "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc",
@@ -445,10 +445,10 @@
               "file": "Tumbleweed-OEM.x86_64-GNOME.iso",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-GNOME.iso",
-              "size": 3237890048,
+              "size": 3238807552,
               "checksum": {
                 "type": "sha256",
-                "value": "fd01011ad23941b26a1b2f1197e0d33120d05b9aac161102bef56ef1e7044c98",
+                "value": "adfb22b7472aec2497e89f649f9770d776f7632e5837d04878f735f62b53108a",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-GNOME.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-GNOME.iso.sha256.asc",
@@ -468,10 +468,10 @@
               "file": "Tumbleweed-OEM.x86_64-GNOME.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-GNOME.raw.xz",
-              "size": 2512842480,
+              "size": 2512723924,
               "checksum": {
                 "type": "sha256",
-                "value": "c5547ab38576a2623fad31d310d4be242b8ae734e8a4e7abcd783750b4df24e3",
+                "value": "280f0548f8bb26d3e5148af914bcb67607e6b9a92ca9f41245a7600d9b20018a",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-GNOME.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-GNOME.raw.xz.sha256.asc",
@@ -491,10 +491,10 @@
               "file": "Tumbleweed-OEM.x86_64-KDE.iso",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-KDE.iso",
-              "size": 3316135936,
+              "size": 3316529152,
               "checksum": {
                 "type": "sha256",
-                "value": "48942eb91e86d3b6245bfbbba09098fb390f65667dec7cc316f78e6fbefaf960",
+                "value": "690cff4a010763d466846155b9fcc8cd8c6a1500c5db79c6f84da7a4c0fecdd6",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-KDE.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/iso/Tumbleweed-OEM.x86_64-KDE.iso.sha256.asc",
@@ -514,10 +514,10 @@
               "file": "Tumbleweed-OEM.x86_64-KDE.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-KDE.raw.xz",
-              "size": 2592993288,
+              "size": 2594420880,
               "checksum": {
                 "type": "sha256",
-                "value": "6ffdaaffb7cbc1bada47a39e0cefe93e3baa0ecc7f1500bfa07b631370cd905e",
+                "value": "40f3d686773cb8a10f9b27abe05b455324d3270cf426d6a4f2a167ab20024bb9",
                 "url": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-KDE.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/tumbleweed/appliances/Tumbleweed-OEM.x86_64-KDE.raw.xz.sha256.asc",
@@ -683,10 +683,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base-SelfInstall.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.x86_64-Base-SelfInstall.iso",
-              "size": 1649500160,
+              "size": 1651476480,
               "checksum": {
                 "type": "sha256",
-                "value": "1e684fe5c2fe422bcc8777b643259430e0e843b51d6d9e4d4c300c94287ab8b6",
+                "value": "06dad26df98c58a981179440d56e3fc1340d939b587078633e53144283cf6ab1",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.x86_64-Base-SelfInstall.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.x86_64-Base-SelfInstall.iso.sha256.asc",
@@ -698,10 +698,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-SelfInstall.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-SelfInstall.iso",
-              "size": 1568088064,
+              "size": 1566394368,
               "checksum": {
                 "type": "sha256",
-                "value": "8bd3b288383269f3c85b9f90cd1ca6253703c8f2fcda2511eb7bc510eaf263e9",
+                "value": "6ecb03f6af2787d557f60d754502171e2c9543f6b20451062f1faa98b438dc76",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-SelfInstall.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-SelfInstall.iso.sha256.asc",
@@ -721,10 +721,10 @@
               "file": "Leap-16.1-Minimal-VM.x86_64-kvm-and-xen.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-kvm-and-xen.qcow2",
-              "size": 327483392,
+              "size": 329056256,
               "checksum": {
                 "type": "sha256",
-                "value": "84350a54e0c4911f36115e73b186391d1a3ae59254e84c03a25270ee9ed36740",
+                "value": "d3666900e90b6d225234f7ab4961e2e22799c019be45a2eb1e8465f0d635f03a",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-kvm-and-xen.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-kvm-and-xen.qcow2.sha256.asc",
@@ -736,10 +736,10 @@
               "file": "Leap-16.1-Minimal-VM.aarch64-kvm.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-kvm.qcow2",
-              "size": 309723136,
+              "size": 309657600,
               "checksum": {
                 "type": "sha256",
-                "value": "c63216660aaa0230d58a0ed2dd4f863ca89999defea56e5191a0caafe3825812",
+                "value": "80fc8a38d63771fce84e85b6e838fa7af8dcf9d2d2461e2ba32f7acca9761507",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-kvm.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-kvm.qcow2.sha256.asc",
@@ -751,10 +751,10 @@
               "file": "Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-qcow2.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-qcow2.qcow2",
-              "size": 314441728,
+              "size": 314769408,
               "checksum": {
                 "type": "sha256",
-                "value": "6665d1ab7a6e539a92e446061caa36279d78383e3999bd81ad0fc9f4f5be6031",
+                "value": "6f3ea0d4d81f9de29a6f895301027df40a8e6b02abdb7489fdc34b1db1ad7904",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-qcow2.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-qcow2.qcow2.sha256.asc",
@@ -766,10 +766,10 @@
               "file": "Leap-16.1-Minimal-VM.s390x-s390x-kvm.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.s390x-s390x-kvm.qcow2",
-              "size": 471939584,
+              "size": 502088704,
               "checksum": {
                 "type": "sha256",
-                "value": "13cb7307545c4cfe8841088eba577db5aeee084ce2726ba249cb2037a388b8ca",
+                "value": "7492f6b1935d09c803c86e5b7720420ebe776387967cd61331d6f5a809f6d528",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.s390x-s390x-kvm.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.s390x-s390x-kvm.qcow2.sha256.asc",
@@ -792,7 +792,7 @@
               "size": 329187328,
               "checksum": {
                 "type": "sha256",
-                "value": "e5ff86c5516b5566b91fff463ef93c05bf1aefa5ecc712a1b546fc78dae928c7",
+                "value": "6d72e4b770e9e3ab2889839ed2e073af68c0605ea37b467a21dfd29a4232ce1e",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-kvm-and-xen-encrypt.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-kvm-and-xen-encrypt.qcow2.sha256.asc",
@@ -804,10 +804,10 @@
               "file": "Leap-16.1-Minimal-VM.aarch64-kvm-encrypt.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-kvm-encrypt.qcow2",
-              "size": 321978368,
+              "size": 321650688,
               "checksum": {
                 "type": "sha256",
-                "value": "ca38532d645d39991a346486dad7f4aeec4fe6274ba39f0d238fa091eff45837",
+                "value": "95216ef11e9ab7558c01cd4dd8fc061a6b463191e5f2c35ee81eecc78156f42c",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-kvm-encrypt.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-kvm-encrypt.qcow2.sha256.asc",
@@ -827,10 +827,10 @@
               "file": "Leap-16.1-Minimal-VM.x86_64-Cloud.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud.qcow2",
-              "size": 341984768,
+              "size": 342416896,
               "checksum": {
                 "type": "sha256",
-                "value": "6d230a6f6a70886288100bcc31c63262ceaf8ea0914a9dd5a89c89f7167f81e7",
+                "value": "e7b4451d32e7f00a96af0e97ab6d2cd09dc1b46ef197d5ab6ae0440b7eefe8bb",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud.qcow2.sha256.asc",
@@ -842,10 +842,10 @@
               "file": "Leap-16.1-Minimal-VM.aarch64-Cloud.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-Cloud.qcow2",
-              "size": 324796416,
+              "size": 325517312,
               "checksum": {
                 "type": "sha256",
-                "value": "91b61c7ca09871e3369597144974bf95a4f01c02045754e1d8e649b3a17e51be",
+                "value": "3375d3861f31166b3a9f9fbc365a63d4d529c324fae73ee792fc17c9d86adceb",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-Cloud.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.aarch64-Cloud.qcow2.sha256.asc",
@@ -865,10 +865,10 @@
               "file": "Leap-16.1-Minimal-Image.aarch64-RaspberryPi.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-Image.aarch64-RaspberryPi.raw.xz",
-              "size": 374784656,
+              "size": 374009564,
               "checksum": {
                 "type": "sha256",
-                "value": "f5d3f20542ec96316e128797253f4507a5bb10a573372477be22299c65accdde",
+                "value": "12236712f45967555c67900221bd9fb282e3ce47ed884515c44f5fa29e6ccd7f",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-Image.aarch64-RaspberryPi.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-Image.aarch64-RaspberryPi.raw.xz.sha256.asc",
@@ -888,10 +888,10 @@
               "file": "Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-raw.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-raw.raw.xz",
-              "size": 204983380,
+              "size": 205024844,
               "checksum": {
                 "type": "sha256",
-                "value": "26c1a9accc1e6aaf74f89ca02cabbe862bd769fbd0e0435f9381b8a3b791a97f",
+                "value": "49c005ac37c2b82efb19c317c304deec6d4af611cf03961a4fdb243931e59505",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-raw.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.ppc64le-ppc64le-4096-raw.raw.xz.sha256.asc",
@@ -911,10 +911,10 @@
               "file": "Leap-16.1-Minimal-VM.s390x-s390x-Cloud.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.s390x-s390x-Cloud.qcow2",
-              "size": 474623488,
+              "size": 474200576,
               "checksum": {
                 "type": "sha256",
-                "value": "489488085182762cb7062ff9b670253ea9f198b535d9116bd2f9019a5d5f59e3",
+                "value": "836268f1c221ffea81afebaff6b367fdb5b4af7cb9036d990383e83f19c2ce6e",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.s390x-s390x-Cloud.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.s390x-s390x-Cloud.qcow2.sha256.asc",
@@ -934,10 +934,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base.raw.xz",
-              "size": 1242823724,
+              "size": 1240737404,
               "checksum": {
                 "type": "sha256",
-                "value": "3f1c5b2b9e228c7759c8a85a5bc4c5e3d38eca2f38b558d23f19e206ab5ee5f6",
+                "value": "6a5a24948dd5e0606e60b32b0645cfa24bd53aec57fb88143ce5e485697468f8",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base.raw.xz.sha256.asc",
@@ -949,10 +949,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base.raw.xz",
-              "size": 1180961956,
+              "size": 1176603852,
               "checksum": {
                 "type": "sha256",
-                "value": "4522c26d8c25a225d8bc29233f73935418e7a08c4d0e1e052973419d85dd1762",
+                "value": "ac964225fd9bce6bcb7606c7f9204ed949a649ef8d9a11312a6f0bf6d948b689",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base.raw.xz.sha256.asc",
@@ -972,10 +972,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base-encrypted.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-encrypted.raw.xz",
-              "size": 2024487120,
+              "size": 2064765268,
               "checksum": {
                 "type": "sha256",
-                "value": "26fe50725ad8d05bd895ca289e91a8353219a36ae23996fc331a923a0ad09ca4",
+                "value": "ae9a1f6f26b750dce584fbd1ebd3fa78ace7951288c5b2131392acb3a58a964a",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-encrypted.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-encrypted.raw.xz.sha256.asc",
@@ -995,10 +995,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base-qcow.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-qcow.qcow2",
-              "size": 1420886016,
+              "size": 1423048704,
               "checksum": {
                 "type": "sha256",
-                "value": "1f800391d87430d3dc61af7232339b1eb4ed9f3d8a17b001ebe50359f6daefaf",
+                "value": "b51465e2af5459da7c69ca18eab96cf3d2ec1b8c968c2f27a1e0be028dc883d0",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-qcow.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-qcow.qcow2.sha256.asc",
@@ -1010,10 +1010,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-qcow.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-qcow.qcow2",
-              "size": 1353449472,
+              "size": 1354104832,
               "checksum": {
                 "type": "sha256",
-                "value": "36922a25b8f420d80eca00b7bd4c5160393478695c28a3cbea90b941671bc59d",
+                "value": "1d9d9f93851fd9cc2807db2aa52d09eb1befb3c98537efef4dacc38978968813",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-qcow.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-qcow.qcow2.sha256.asc",
@@ -1025,10 +1025,10 @@
               "file": "Leap-16.1-Immutable.s390x-Base-qcow.qcow2",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-qcow.qcow2",
-              "size": 1378607104,
+              "size": 1423187968,
               "checksum": {
                 "type": "sha256",
-                "value": "c1607733c48880fc9c9d793ab136f7641a9725c7a7124bc65f70b5bc78f45a0f",
+                "value": "047028e9bc1b57b5f127dada2a054b326c5a4b2bdc5465a6519a27b6195e94c1",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-qcow.qcow2.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-qcow.qcow2.sha256.asc",
@@ -1048,10 +1048,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base-RT-SelfInstall.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.x86_64-Base-RT-SelfInstall.iso",
-              "size": 1643556864,
+              "size": 1648683008,
               "checksum": {
                 "type": "sha256",
-                "value": "a07eeecaf479b4092bef4d48549dc24b146d4c14d5e38b9c672059ecb4fc9c2b",
+                "value": "1ab6397b4a01cd3a54d5b5f81ff259e4363f58c40a4623dc8886a87ed6ceab97",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.x86_64-Base-RT-SelfInstall.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.x86_64-Base-RT-SelfInstall.iso.sha256.asc",
@@ -1063,10 +1063,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-RT-SelfInstall.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-RT-SelfInstall.iso",
-              "size": 1568817152,
+              "size": 1567852544,
               "checksum": {
                 "type": "sha256",
-                "value": "754b1283995de478bea8464500c1f6fdd39a6811c6bf7192152a56ec18a2b301",
+                "value": "12067023365ef7eb2258a05f3839f99ed312ece8d6e07c5a9802bbe866a975f7",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-RT-SelfInstall.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-RT-SelfInstall.iso.sha256.asc",
@@ -1086,10 +1086,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base-RT.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-RT.raw.xz",
-              "size": 1240561312,
+              "size": 1240593744,
               "checksum": {
                 "type": "sha256",
-                "value": "302ba817712bd608424851d033dc88316f137e4421db86cfc23c9d1943aa89cc",
+                "value": "6d4ebd3affdd5301b06fce8d81f32b3d3e43664b1d6a0a074fa11756d7698d28",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-RT.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-RT.raw.xz.sha256.asc",
@@ -1101,10 +1101,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-RT.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-RT.raw.xz",
-              "size": 1177460204,
+              "size": 1176406848,
               "checksum": {
                 "type": "sha256",
-                "value": "07a5f7b837059bcbfdd6099c4cb27144408cfb85ad9b260b15a5b93715f9d11c",
+                "value": "1503f99630ddfd3d2bc12f87326843f895f22c8e6479687aebd92f4a9217e585",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-RT.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-RT.raw.xz.sha256.asc",
@@ -1124,10 +1124,10 @@
               "file": "Leap-16.1-Immutable.x86_64-Base-RT-encrypted.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-RT-encrypted.raw.xz",
-              "size": 2061268632,
+              "size": 2035311884,
               "checksum": {
                 "type": "sha256",
-                "value": "ae895fa84b2c51646dfafa337679e1898039278ad297a5b1bddb1136c6fb7db1",
+                "value": "ab1ca19ec2ebbf4b84152251121cd9974967322b0d7b0f8c7424383e5ba2d9f4",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-RT-encrypted.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.x86_64-Base-RT-encrypted.raw.xz.sha256.asc",
@@ -1147,10 +1147,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-64kb-SelfInstall.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-64kb-SelfInstall.iso",
-              "size": 1550954496,
+              "size": 1550317568,
               "checksum": {
                 "type": "sha256",
-                "value": "9dd250e922e147fdc1a2368671028777b4b073b9d8a26943fb184ee337d7c021",
+                "value": "80579048212dafd03b02d0cc58c98712ff098f814eeafe5acad1539bfc59f2d2",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-64kb-SelfInstall.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-Immutable.aarch64-Base-64kb-SelfInstall.iso.sha256.asc",
@@ -1170,10 +1170,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-64kb.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-64kb.raw.xz",
-              "size": 1166271992,
+              "size": 1168390372,
               "checksum": {
                 "type": "sha256",
-                "value": "8a3eab358662b9731f18963189dd1f92577f7eb558b69f8b2e4dcf432438fab2",
+                "value": "54b6cfcd8619c48c5b60877601f51afd26219d94f932c679d0c49262a697f241",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-64kb.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-64kb.raw.xz.sha256.asc",
@@ -1193,10 +1193,10 @@
               "file": "Leap-16.1-Immutable.aarch64-Base-64kb-encrypted.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-64kb-encrypted.raw.xz",
-              "size": 2026322352,
+              "size": 2032065920,
               "checksum": {
                 "type": "sha256",
-                "value": "86d1d39f6ba6e6d083ca829259f5df8669b5d2a4f74ac1773c5960e71ea73fa7",
+                "value": "5f29e6cc9d871acd0549fc858163313fa7baa59539e13984648db8e2a1db6933",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-64kb-encrypted.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.aarch64-Base-64kb-encrypted.raw.xz.sha256.asc",
@@ -1216,10 +1216,10 @@
               "file": "Leap-16.1-Immutable.s390x-Base-dasd.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-dasd.raw.xz",
-              "size": 1235361424,
+              "size": 1296918060,
               "checksum": {
                 "type": "sha256",
-                "value": "e6cee3057352360c03192dc5a89e31343c7d94cda6ace43d425fa1b4053919c7",
+                "value": "318f54366aa9bab71d934f3c95bdb7548252950fea1eee9ddbf1517da6c9d2b4",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-dasd.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-dasd.raw.xz.sha256.asc",
@@ -1239,10 +1239,10 @@
               "file": "Leap-16.1-Immutable.s390x-Base-fba.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-fba.raw.xz",
-              "size": 1199903256,
+              "size": 1263801528,
               "checksum": {
                 "type": "sha256",
-                "value": "13110ff118a13e152ef0fcd14beb64c4163117f5cc892abef28dff2ee3619a88",
+                "value": "549bc96f246b2f56a3a12d1814452fb465f1b7d3e1131abc56c8bb60dcd02de9",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-fba.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-fba.raw.xz.sha256.asc",
@@ -1262,10 +1262,10 @@
               "file": "Leap-16.1-Immutable.s390x-Base-fcp.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-fcp.raw.xz",
-              "size": 1263216160,
+              "size": 1285016824,
               "checksum": {
                 "type": "sha256",
-                "value": "69b7a4ae70d07c00fb69a958e4df365e288e5f6c8c05b169dec8e6508c80d356",
+                "value": "1a808e7ef7eff77906dc72eaa413f007e8fc75f5f981f83a63653f446794ad9b",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-fcp.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Immutable.s390x-Base-fcp.raw.xz.sha256.asc",
@@ -1285,10 +1285,10 @@
               "file": "Leap-16.1-OEM.x86_64-GNOME.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-OEM.x86_64-GNOME.iso",
-              "size": 2993182720,
+              "size": 2991085568,
               "checksum": {
                 "type": "sha256",
-                "value": "86e72034f890bd42126d9543a199ce2daf3a4db9a80f32cd2e5577bc442b9922",
+                "value": "f4d067f212359cf8d31284624c54ad249b34451e145f3c84438b0da53fd85786",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-OEM.x86_64-GNOME.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-OEM.x86_64-GNOME.iso.sha256.asc",
@@ -1308,10 +1308,10 @@
               "file": "Leap-16.1-OEM.x86_64-GNOME.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-OEM.x86_64-GNOME.raw.xz",
-              "size": 2319866928,
+              "size": 2319076044,
               "checksum": {
                 "type": "sha256",
-                "value": "089fd92145cff92f4cd559998e8c64da49a36c6cbbe0cd63f1f2a7d3fbf74266",
+                "value": "5e77e7215e3de4f4570935a567de522d08134ab019e9ae881fb2cfe6677a1959",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-OEM.x86_64-GNOME.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-OEM.x86_64-GNOME.raw.xz.sha256.asc",
@@ -1331,10 +1331,10 @@
               "file": "Leap-16.1-OEM.x86_64-KDE.iso",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-OEM.x86_64-KDE.iso",
-              "size": 3183175680,
+              "size": 3183953920,
               "checksum": {
                 "type": "sha256",
-                "value": "2299226e0c56d333b73902f3b3ad7a94bdf9f306147b3b6ff9c0c699f66448a7",
+                "value": "7b55de591c616214b28349d2ee18dddff3df75ed0b8293359c223b700f81db4a",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-OEM.x86_64-KDE.iso.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/iso/Leap-16.1-OEM.x86_64-KDE.iso.sha256.asc",
@@ -1354,10 +1354,10 @@
               "file": "Leap-16.1-OEM.x86_64-KDE.raw.xz",
               "path": null,
               "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-OEM.x86_64-KDE.raw.xz",
-              "size": 2504722172,
+              "size": 2507961760,
               "checksum": {
                 "type": "sha256",
-                "value": "a1ae537fd37db800170959a7c3c0b1b4356bafc2bbceb2925ca9550e50dbd0fa",
+                "value": "d57bc0921500ad858cbdc8485f9e7d404b6366760d3fe58784c8375d2ed985dc",
                 "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-OEM.x86_64-KDE.raw.xz.sha256"
               },
               "signatureUrl": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-OEM.x86_64-KDE.raw.xz.sha256.asc",
