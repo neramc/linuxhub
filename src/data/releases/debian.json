@@ -9,7 +9,7 @@
     "https://www.debian.org/releases/bookworm/",
     "https://cdimage.debian.org/cdimage/archive/12.15.0/"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "releases": [
     {
       "version": "13.8",
@@ -431,14 +431,14 @@
             {
               "arch": "x86_64",
               "format": "qcow2",
-              "file": "debian-13-generic-amd64-20261130-2678.qcow2",
+              "file": "debian-13-generic-amd64-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-amd64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-amd64-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "34df5beb4e112480ee30c205083cc0890ca2b9f27471b15dcf183799c3c5a547ce0b5fa75fcf1447a353ba077a9da1fee2820ef147027a977c57ffc3f8fe7af0",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "2f6149e776a8d64b7d3d4625786ac51e0ce39804d1f8bfe4b6a38ad08b67d670d5812a2b1707294878312afad6dcce587b47d40b90954a467ad919204e9b2d78",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -446,14 +446,14 @@
             {
               "arch": "x86_64",
               "format": "img",
-              "file": "debian-13-generic-amd64-20261130-2678.raw",
+              "file": "debian-13-generic-amd64-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-amd64-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-amd64-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "225e5aab00585c4bc805b2753c8c3d3eaf4fccf1d744cf190260c1b9e577b76b3c67ba1b68406be7f8c21c8ca1a27019b62d7c4d8fec536b84a7b163dfd84a12",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "bdbe6994030d2bd6b480a5cd8c8ea294ff915b8121a79c03e38739ac6223ec0ac58fb4cd5dff8a46cc25d5b8755329d698405973f91e89defae3f0d1e0899d11",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -461,14 +461,14 @@
             {
               "arch": "aarch64",
               "format": "qcow2",
-              "file": "debian-13-generic-arm64-20261130-2678.qcow2",
+              "file": "debian-13-generic-arm64-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-arm64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-arm64-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "cb7b8eeebba4ba932fbae212e4753d01ea6df1886d896ce8aee90200744bae7ef9b737de117ac9c3fd89b65a1c282f0fbaf3143769d00c619390c9c3117c052f",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "4dae67fa91a9e0e01d1cb541e44a69fd0c85cf7f5fcab16d009193c296c1e6b96263a282063069a7dc1c72404ca54cd3f17698c666eee01f55d76d5a28f2a816",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -476,14 +476,14 @@
             {
               "arch": "aarch64",
               "format": "img",
-              "file": "debian-13-generic-arm64-20261130-2678.raw",
+              "file": "debian-13-generic-arm64-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-arm64-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-arm64-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "49f436ff2d17f137b6e434cc143f170dc60e42fec99fa811754c9024ba99cc0dfd0ed506890e2e9f025c7027f5800f4d42e468e1cb2eb5486c17df0d456b090f",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "7b6e836aaf390721adb5eafaf6c5221547979227317d80a07ed0015eaeb12770652c68266ecbac02cf8c31ce46529c5c8d0b6bc855ad7ac56ab576dd13058871",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -491,14 +491,14 @@
             {
               "arch": "riscv64",
               "format": "qcow2",
-              "file": "debian-13-generic-riscv64-20261130-2678.qcow2",
+              "file": "debian-13-generic-riscv64-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-riscv64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-riscv64-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "b80ac7f9acfda5c388d1116c06e142bb85bb1757abf0d8db2760127130da8c6393ddfdb1b85a7a4e3071a72371b5643541e8f0b5aa89c307ba77f85b98395f59",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "17f5a83fc539aa4839fe0b9378a4d8b809303c8ad7ba5dc85b43686790737f3994d310a85f889d3b15224d7cd0fa3b90829dd6c3a4620def61e9e204b9ac2037",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -506,14 +506,14 @@
             {
               "arch": "riscv64",
               "format": "img",
-              "file": "debian-13-generic-riscv64-20261130-2678.raw",
+              "file": "debian-13-generic-riscv64-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-riscv64-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-riscv64-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "29f5cecc12c3d820bd0a34afac139feba50a5982d589e2639ccbeed9422eb2de687ec8c6a862f7f26b0412c2566fd7474cf5d98459aa40bf055c7b04cb935ccf",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "b600ecf0895c37d030f41a03ade5b523aa190b998e43204cd298646a121f3f2461926f6c17b30f32ccfd895c85da23dc69d133c07ba589602443aa04fd6ce261",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -521,14 +521,14 @@
             {
               "arch": "ppc64le",
               "format": "qcow2",
-              "file": "debian-13-generic-ppc64el-20261130-2678.qcow2",
+              "file": "debian-13-generic-ppc64el-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-ppc64el-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-ppc64el-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "d70c94e569941745d521f9c7fa4381d06e8b6a4f5881b02e1578ffadc5d170dfe77890bcdd8c37ba6c8b2ea3819259340b477fb00e1ccda540bbff15527ab45c",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "43fa5edcef9b74dd66c55d16768b66db4ab58398d480e4e696bfac8a47bc45d4bb936d2ab04965b964f06636fcbe950b683ffd7f2a3b24a82166fd3913f069f7",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -536,14 +536,14 @@
             {
               "arch": "ppc64le",
               "format": "img",
-              "file": "debian-13-generic-ppc64el-20261130-2678.raw",
+              "file": "debian-13-generic-ppc64el-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-generic-ppc64el-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-generic-ppc64el-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "165f42a6464a02f959b580405db8b6846cebde876667a531b75801b5002aadb6c53d816fa3ef21cd94d9847dc63aef9ed0355be36e5f189cc7eb8bb79cf5b60d",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "19f2246ce445d1d03fb271f05a0343aa9028679f61732d0b2959780e90f8b3e3828e3dda37bb9290ea3eab7a11f74ed63eb06f7a6a7a06a922e5fec1b676641f",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -559,14 +559,14 @@
             {
               "arch": "x86_64",
               "format": "qcow2",
-              "file": "debian-13-nocloud-amd64-20261130-2678.qcow2",
+              "file": "debian-13-nocloud-amd64-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-amd64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-amd64-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "b2afdb141b26bb461a6bb7afe7f31c6f41cbb70fa7c2728cbb10160e77e2eb08693bc7effe1e90977ae2c7df6efcdbb5b5651e1309243fde5eb4495eb98f4c02",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "cc63b4f74a412d055de852e40f4f3c2c522eee5322368cbff85afb25669a26b5882db546150df2b6475abfef0a81fa8c241e61e6ee8a323276734aa7f3f3d3d8",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -574,14 +574,14 @@
             {
               "arch": "x86_64",
               "format": "img",
-              "file": "debian-13-nocloud-amd64-20261130-2678.raw",
+              "file": "debian-13-nocloud-amd64-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-amd64-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-amd64-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "55df3cc0985fa95252ddb5983afae557387e84d2b9b0d6878751184dad8d1eccf6efc4355c713e5d16d47bccdc6997192ecce62c09c900eb30b6af3681fb1a76",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "7bc3d804480a114f3e675a315347a2a96ed8fc9b71af98002239dbf3e4b2dcef76593787a4dc0032c61c63a79f864ff242e0473cbe48a521fe194821d9434f9b",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -589,14 +589,14 @@
             {
               "arch": "aarch64",
               "format": "qcow2",
-              "file": "debian-13-nocloud-arm64-20261130-2678.qcow2",
+              "file": "debian-13-nocloud-arm64-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-arm64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-arm64-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "c30b658bb3ed9268dba72d2c7004f9b64795d019f1c56c903ce7aade9ed9c054775400380d232ff5b45e7240e64b5553a8d126c9bfd6dcea9c5773e623119c56",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "4c80105795fb890fc68bf5add565319633567e5a09b6ef9ef66115ff8500f86007cc16d7f27c26c7aa187c50b148c5440b00ab8a1c54e26f6d7940287706b7fe",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -604,14 +604,14 @@
             {
               "arch": "aarch64",
               "format": "img",
-              "file": "debian-13-nocloud-arm64-20261130-2678.raw",
+              "file": "debian-13-nocloud-arm64-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-arm64-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-arm64-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "938c9652332673b23179eeda307469d2a47f5e33a6acc64d140add1bf5084a4408cd4bcbb4fefb9bebbd19b1e1ea7a2b2b335e1769c532a79eb8b7d426440a37",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "821378d9e4e7acd437170706215c73b13a07565de87688b6c9feacc0d795b859c81cf5511eaa8e424a1e5a96bfd657f2806ac1ade9cecb650e6565f662b46652",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -619,14 +619,14 @@
             {
               "arch": "riscv64",
               "format": "qcow2",
-              "file": "debian-13-nocloud-riscv64-20261130-2678.qcow2",
+              "file": "debian-13-nocloud-riscv64-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-riscv64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-riscv64-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "c76a577ffe7caada0987559d2cbf257b6f38ba5e127e4e564b5139ab9a3918a631d934860c543492e4d7d83a8230281d22f752f8a77cd371afd7354070acc455",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "2ae3caf7b0caa08bc56588dfdfb322fc7cebbecfd80145f4d0b195f60c39a9a3d6f42472717e7889684939ab8d2fde9fc5d03cf51a4de1b001b51b2821c64b73",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -634,14 +634,14 @@
             {
               "arch": "riscv64",
               "format": "img",
-              "file": "debian-13-nocloud-riscv64-20261130-2678.raw",
+              "file": "debian-13-nocloud-riscv64-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-riscv64-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-riscv64-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "1a906fe537d42ffc5e19c26537d28b316144e9d625f82d4a32e0fbe545c9a4e9e8bcec5c5557d4f14fb8bda94eecf8484f050dbae6334ad685425a972da8a5f7",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "5953a4d65636e2e4b6f8caf51f6e5803044994e97873ae79151d803bdb965e55ab92a6591b7d65e52ee4877a94b5aaa68b2a4e85d20dffcba2ae7b855f007962",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -649,14 +649,14 @@
             {
               "arch": "ppc64le",
               "format": "qcow2",
-              "file": "debian-13-nocloud-ppc64el-20261130-2678.qcow2",
+              "file": "debian-13-nocloud-ppc64el-20261208-2686.qcow2",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-ppc64el-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-ppc64el-20261208-2686.qcow2",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "754e58c5321257fb6406b1e521f3b98d4b7e559e006886d65135261259eba36208d28d98c32207fd7e7d14162283ecac95121c1aebe1b535352a1a3eddfebeab",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "e02d100297b1fa95920cfe1a253c94fd9b3baee7f32ecd20e031082b78c9071353f9815e855be1b02349c488b6d155bc565f4784e6cd9b25467adc3c6a9bb560",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
@@ -664,14 +664,14 @@
             {
               "arch": "ppc64le",
               "format": "img",
-              "file": "debian-13-nocloud-ppc64el-20261130-2678.raw",
+              "file": "debian-13-nocloud-ppc64el-20261208-2686.raw",
               "path": null,
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-nocloud-ppc64el-20261130-2678.raw",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-nocloud-ppc64el-20261208-2686.raw",
               "size": null,
               "checksum": {
                 "type": "sha512",
-                "value": "72df58192fd381482ceb5dcf620aef4705f3315e5d63d2a0c86641ab300205f8b74df61e24986feff4f975ada8bae821409697fe318f54b0d1fafe7d47f70a54",
-                "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS"
+                "value": "b4a4effd6aee46be178671eaf517f836165a95436ee19d22e12cd1028812f0253804a64bf3ebafa5a85a54f57eedd091ad1e4ed6df578dabdcf25aa11c577f81",
+                "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS"
               },
               "signatureUrl": null,
               "torrentUrl": null
