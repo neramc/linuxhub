@@ -10,7 +10,7 @@
     "https://www.gentoo.org/downloads/ppc/",
     "https://www.gentoo.org/downloads/s390/"
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "releases": [
     {
       "version": "20261206",
@@ -74,16 +74,16 @@
             {
               "arch": "ppc64le",
               "format": "iso",
-              "file": "install-ppc64le-minimal-20261202T020105Z.iso",
-              "path": "releases/ppc/autobuilds/20261202T020105Z/install-ppc64le-minimal-20261202T020105Z.iso",
-              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/install-ppc64le-minimal-20261202T020105Z.iso",
-              "size": 861980672,
+              "file": "install-ppc64le-minimal-20261209T020056Z.iso",
+              "path": "releases/ppc/autobuilds/20261209T020056Z/install-ppc64le-minimal-20261209T020056Z.iso",
+              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/install-ppc64le-minimal-20261209T020056Z.iso",
+              "size": 862146560,
               "checksum": {
                 "type": "sha512",
-                "value": "00fe2e9c24b8d5ae7f95ee2441b0967c9d368c84e834414c9758ebab680ae9d4f1f14d9addbaff1be9b3b06de4e4f5bb41f8a84cc006d32f221b33d848ca3147",
-                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/install-ppc64le-minimal-20261202T020105Z.iso.DIGESTS"
+                "value": "91a9b77b79469d679c8b20e20550113d42e02ca2a9973637bcfb2a4391cfbe0840d645858e3d1f69bfc4b28b2a2f2174fbc51924135505b17a78c77d4594774a",
+                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/install-ppc64le-minimal-20261209T020056Z.iso.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/install-ppc64le-minimal-20261202T020105Z.iso.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/install-ppc64le-minimal-20261209T020056Z.iso.asc",
               "torrentUrl": null
             }
           ]
@@ -150,16 +150,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-openrc-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-openrc-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-openrc-20261201T170104Z.tar.xz",
-              "size": 283213596,
+              "file": "stage3-i686-openrc-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-openrc-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-openrc-20261208T170055Z.tar.xz",
+              "size": 283899672,
               "checksum": {
                 "type": "sha512",
-                "value": "a00b878be3300800285750ca3651e74128f9e7617ad93e49382fd5b237e2e5121172c83b3cc6fc03ae3addc689ba8a2ac17728749a342b4590ef7033cb232112",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-openrc-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "609997895eb637fd5fd133ad4b0060bfca8820a858d634bdc534971aaea233181495f867d3f411cb10983899d6d7498a489af972f1105ef33af3945c5131ed7a",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-openrc-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-openrc-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-openrc-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -195,16 +195,16 @@
             {
               "arch": "ppc64le",
               "format": "tar.xz",
-              "file": "stage3-ppc64le-openrc-20261202T020105Z.tar.xz",
-              "path": "releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-openrc-20261202T020105Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-openrc-20261202T020105Z.tar.xz",
-              "size": 260192012,
+              "file": "stage3-ppc64le-openrc-20261209T020056Z.tar.xz",
+              "path": "releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-openrc-20261209T020056Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-openrc-20261209T020056Z.tar.xz",
+              "size": 258149420,
               "checksum": {
                 "type": "sha512",
-                "value": "ff12e2abfab2595ea583dc7f7a0737a8ff3e68584051f9726f87cb66eccaf24a0bd32867c864ef753510a06d044b5916f419b8b6dd6a1020b34ec5af14d774fd",
-                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-openrc-20261202T020105Z.tar.xz.DIGESTS"
+                "value": "89e6cc01a2b3462f48fa841b713d16444e2dcf0a2d4bd91e15117a962e06f369c21a2db1c647034c8e4a1cadbcab87b0d2d1aeba62f9edd3125a994854161148",
+                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-openrc-20261209T020056Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-openrc-20261202T020105Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-openrc-20261209T020056Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -263,16 +263,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-systemd-20261201T170104Z.tar.xz",
-              "size": 303117196,
+              "file": "stage3-i686-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-systemd-20261208T170055Z.tar.xz",
+              "size": 302794752,
               "checksum": {
                 "type": "sha512",
-                "value": "dd6a9561b7ec834a2ee878b8bc2b8dbb82d3ef29f810a3bf78112faef1159d066f45756341ac27bd04a31ced8e48e4facc3965a3e19d4203dc0783bfd445a0af",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "98f96d7101a9bdae2af47211c3758878d34abf8f153f3eb26da9a6c8f105d5d7429cb88402125418639566a218d55a62f15bd9f325be351c53ddd4ecdd82ecc7",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -308,16 +308,16 @@
             {
               "arch": "ppc64le",
               "format": "tar.xz",
-              "file": "stage3-ppc64le-systemd-20261202T020105Z.tar.xz",
-              "path": "releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-systemd-20261202T020105Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-systemd-20261202T020105Z.tar.xz",
-              "size": 272475988,
+              "file": "stage3-ppc64le-systemd-20261209T020056Z.tar.xz",
+              "path": "releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-systemd-20261209T020056Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-systemd-20261209T020056Z.tar.xz",
+              "size": 274148092,
               "checksum": {
                 "type": "sha512",
-                "value": "4295cc4bf497d344be39676d5bdbda5f596ecba88ba20f05701b27c386aaf9138c575c94710ed25aab9a9460f3530d7e9b711eb2e66004bf3a3ab4fc946f8eaf",
-                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-systemd-20261202T020105Z.tar.xz.DIGESTS"
+                "value": "004a150b985b3def35ff11c76b792e91381f876a7548d218301a2f35ca3be59dc6a329721ccd34e27a9f5254469995b5b229e04bef2020f1c5051939544f3d2d",
+                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-systemd-20261209T020056Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-ppc64le-systemd-20261202T020105Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-ppc64le-systemd-20261209T020056Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -483,16 +483,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-hardened-openrc-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-openrc-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-openrc-20261201T170104Z.tar.xz",
-              "size": 284911636,
+              "file": "stage3-i686-hardened-openrc-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-openrc-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-openrc-20261208T170055Z.tar.xz",
+              "size": 284410876,
               "checksum": {
                 "type": "sha512",
-                "value": "4f9f38a819d9be4dbe47c6fe2352ea24c06ba72d9b4fc231e46631a30094ccb17b4d4a9e9b2c47321404a27364e16b55914f75299fe7a8592680b17405981d8c",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-openrc-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "4a4cea40c248d86935aa448bfcee9eb1039104e5c8c1f52446b8439ac2254293207a9b030d16308efe111d045f395511b28870caa170ee5f1514a60b7e87b470",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-openrc-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-openrc-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-openrc-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -521,16 +521,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-hardened-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-systemd-20261201T170104Z.tar.xz",
-              "size": 303816176,
+              "file": "stage3-i686-hardened-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-systemd-20261208T170055Z.tar.xz",
+              "size": 303783016,
               "checksum": {
                 "type": "sha512",
-                "value": "d36c10f3961c8a5d93e0746f240c23053594eac79bdaf03eab00e7f3cacc74d37bc4708eb7b022c982e8b716c0aac42be39e664837c57da2ef4bfe3d8d1571ed",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "f03a72d3eefd140272b0d9f5042d1e8ee23fde776dc4ced711ad01e21b2bd5d2f4db545d6fe1e21174aca365006cf0951fd5142dc3f4c1b53486e803c4f8642a",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -574,16 +574,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-musl-openrc-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-openrc-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-openrc-20261201T170104Z.tar.xz",
-              "size": 272291508,
+              "file": "stage3-i686-musl-openrc-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-openrc-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-openrc-20261208T170055Z.tar.xz",
+              "size": 272939132,
               "checksum": {
                 "type": "sha512",
-                "value": "ae17c0cb3f5461736bf041bf006d4691b8424fb61b25bc9f6481b0200e6f480e6b5cbbdc54fcc5486e9108026c1b56dbc801325e513952b8236fd1e15154d017",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-openrc-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "83b8c9e61581d53b242dd2f0584b7c30ce5ee69bebfcebd337c4232cf73b79ec1dfc0b6361e755a45e3804e0c51fc0664db9557d8c1d59e05fe2bbadf2709fb3",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-openrc-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-openrc-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-openrc-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -657,16 +657,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-musl-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-systemd-20261201T170104Z.tar.xz",
-              "size": 289246548,
+              "file": "stage3-i686-musl-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-systemd-20261208T170055Z.tar.xz",
+              "size": 289259340,
               "checksum": {
                 "type": "sha512",
-                "value": "654ac2ba106f6d8e545da83ec4472d28488fb8b66aca7ebcf6bb54fbc6ce222ea4e51f735319e2f5ff2e4ee256a5e81c4927f2858569e6d61f99771f2a60e60b",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "44987cb80be16fa6afb2841f60a7adb16d36ab703e5d70e1ce6acfa72c9b33311148fec61741ba001b7347303ea0489caeb388aaa4fa5da07fbee6b4fc38d067",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-musl-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-musl-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -687,16 +687,16 @@
             {
               "arch": "riscv64",
               "format": "tar.xz",
-              "file": "stage3-rv64_lp64d_musl-systemd-20261130T170103Z.tar.xz",
-              "path": "releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64d_musl-systemd-20261130T170103Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64d_musl-systemd-20261130T170103Z.tar.xz",
-              "size": 328637220,
+              "file": "stage3-rv64_lp64d_musl-systemd-20261207T170057Z.tar.xz",
+              "path": "releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64d_musl-systemd-20261207T170057Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64d_musl-systemd-20261207T170057Z.tar.xz",
+              "size": 328506264,
               "checksum": {
                 "type": "sha512",
-                "value": "32ffa0080e1f6f67d1226feebcf9f174e4c72b3580f031dcafb59fc5228b21c56d21413d4463d9113b752b2e12bd11644509a241c007461ec8105988fb24ecd6",
-                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64d_musl-systemd-20261130T170103Z.tar.xz.DIGESTS"
+                "value": "2df1466a3bd4d7dcc13a2fafe43bba751a43e227dd2815118090bf79159cc767c9546bec99a662707c8722a907db9141aec9353f1eb7acacaf2c1695c71c266d",
+                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64d_musl-systemd-20261207T170057Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64d_musl-systemd-20261130T170103Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64d_musl-systemd-20261207T170057Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1312,16 +1312,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-hardened-t64-openrc-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-openrc-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-openrc-20261201T170104Z.tar.xz",
-              "size": 284952584,
+              "file": "stage3-i686-hardened-t64-openrc-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-openrc-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-openrc-20261208T170055Z.tar.xz",
+              "size": 284252700,
               "checksum": {
                 "type": "sha512",
-                "value": "5ef4ec077c883c6276a6751a613f461293a248b48999bdfffcd648843a544244120514b2b4c696b6e1e115383bf99ae6637773c86cbb3b1a3b8b36e61a738ebf",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-openrc-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "7605ce28e486c03ab5335c37cb42d9f95c5ca53059c367451da20b9bf942ea51cac4bff1fee2e98626acd8cbceee4c3db4da111f728bc1bfe0e608dde4d257e8",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-openrc-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-openrc-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-openrc-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1335,16 +1335,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-hardened-t64-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-systemd-20261201T170104Z.tar.xz",
-              "size": 303705112,
+              "file": "stage3-i686-hardened-t64-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-systemd-20261208T170055Z.tar.xz",
+              "size": 303884904,
               "checksum": {
                 "type": "sha512",
-                "value": "e54a279111953e24852fa6dfeb8edcf530c92d9aa70d389af897d3cea9615087d3f9ca14a3b9feb7ee294e42ed4d07ce1eb4bc9fc3c8fa7567a657b531b44f43",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "ebfd7aefa0d7a85b65d81f9dcabe5f69857ed502668ec5043c3dec555b65f8609aa09ce372f6593435e94e0ba66a1ce997b39aeb12bc253e8aecea3f6ece2c87",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-hardened-t64-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-hardened-t64-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1381,16 +1381,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i486-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i486-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-systemd-20261201T170104Z.tar.xz",
-              "size": 305414592,
+              "file": "stage3-i486-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i486-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-systemd-20261208T170055Z.tar.xz",
+              "size": 305260756,
               "checksum": {
                 "type": "sha512",
-                "value": "4d1d87d6bbf5b18386543c8aedb38ee5e6d9d4368b073ecd3924b38270ee2b30b5afa72d32de0933a73303164456d355d2fa78d84e517f25003a8a10f38d6851",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "03f9a2cb09b53349ba9c9561c71aec85c8b2bce473149fac0ad5511f01848ca3ada0096e76cbdb762d0b22101cad5a859ef3d7af173c9e1864e476edfabee3c3",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1404,16 +1404,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i486-t64-openrc-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-openrc-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-openrc-20261201T170104Z.tar.xz",
-              "size": 284529440,
+              "file": "stage3-i486-t64-openrc-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-openrc-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-openrc-20261208T170055Z.tar.xz",
+              "size": 286215440,
               "checksum": {
                 "type": "sha512",
-                "value": "f403de1aa11dc637c0f9527d337de346d9efb80a7db2347ee8bbe01d898a53db3c914a892c5d00ca14dedc8d60f168352bb3a3b76165cef2cad1371980ab5730",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-openrc-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "df594aa2e20ba31b57ad050895e888c1ec43a4e453acb63a663dc2d507737f033ab082af24d25ab5b23dbccda5109ec084decfc8cf0376251612e43fdc79657a",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-openrc-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-openrc-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-openrc-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1427,16 +1427,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i486-t64-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-systemd-20261201T170104Z.tar.xz",
-              "size": 305360408,
+              "file": "stage3-i486-t64-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-systemd-20261208T170055Z.tar.xz",
+              "size": 305259132,
               "checksum": {
                 "type": "sha512",
-                "value": "a1192f8b21ce5fe2e2e1da5cf26c0855b3668206e8d7d1aeabf80acf20f4ea143df1fb355ab55e0e8fbeeec89cf49cdcd43d1c5ac6966f8a765e0bb431b1535c",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "de589ff2ce708b4219d406b25206c49aa9ea09e2bddd30982b6ff004037f4f223e9602ac98b7df7a03b319c1c0fd922f728d5d4ed9c185b4de1dbfc59f65855b",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i486-t64-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i486-t64-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1450,16 +1450,16 @@
             {
               "arch": "ppc64le",
               "format": "tar.xz",
-              "file": "stage3-power9le-desktop-openrc-20261202T020105Z.tar.xz",
-              "path": "releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-desktop-openrc-20261202T020105Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-desktop-openrc-20261202T020105Z.tar.xz",
-              "size": 794691808,
+              "file": "stage3-power9le-desktop-openrc-20261209T020056Z.tar.xz",
+              "path": "releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-desktop-openrc-20261209T020056Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-desktop-openrc-20261209T020056Z.tar.xz",
+              "size": 796554368,
               "checksum": {
                 "type": "sha512",
-                "value": "7dc155d04113ba53b2872e474d5405e7447bb7f90514fa1785c5fdfd61ccde251f6495a9709b13064059db496194a16497ec58060b7a8cfbc256548b8f48592b",
-                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-desktop-openrc-20261202T020105Z.tar.xz.DIGESTS"
+                "value": "417beef1158b219ff9202a72249ab0acee604061c9a6dbdd31538f9d7a4da2f22ac3177bb0a39560821c66779faf8b0b3963643abce62f159e74a84d6f52c323",
+                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-desktop-openrc-20261209T020056Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-desktop-openrc-20261202T020105Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-desktop-openrc-20261209T020056Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1542,16 +1542,16 @@
             {
               "arch": "ppc64le",
               "format": "tar.xz",
-              "file": "stage3-power9le-openrc-20261202T020105Z.tar.xz",
-              "path": "releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-openrc-20261202T020105Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-openrc-20261202T020105Z.tar.xz",
-              "size": 258386852,
+              "file": "stage3-power9le-openrc-20261209T020056Z.tar.xz",
+              "path": "releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-openrc-20261209T020056Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-openrc-20261209T020056Z.tar.xz",
+              "size": 255657544,
               "checksum": {
                 "type": "sha512",
-                "value": "d2c74d7dde980606c6ac2402c3842b8bc4faeb160688bb18a880dc7b0dad337efa1409338d6ca2fb1e39b4eb854e05f3b28703a7ab1061b904751228c9fa4107",
-                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-openrc-20261202T020105Z.tar.xz.DIGESTS"
+                "value": "eb48d800b509e9767c6df5ab3418a042ed4ba51149d086200a1d359ec1550895a1c13eb9cc6be4110c8fabf7b4058855a13d3dcee79d28fb17a30a101728d617",
+                "url": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-openrc-20261209T020056Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261202T020105Z/stage3-power9le-openrc-20261202T020105Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/ppc/autobuilds/20261209T020056Z/stage3-power9le-openrc-20261209T020056Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1588,16 +1588,16 @@
             {
               "arch": "riscv64",
               "format": "tar.xz",
-              "file": "stage3-rv64_lp64_musl-openrc-20261130T170103Z.tar.xz",
-              "path": "releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64_musl-openrc-20261130T170103Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64_musl-openrc-20261130T170103Z.tar.xz",
-              "size": 311074776,
+              "file": "stage3-rv64_lp64_musl-openrc-20261207T170057Z.tar.xz",
+              "path": "releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64_musl-openrc-20261207T170057Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64_musl-openrc-20261207T170057Z.tar.xz",
+              "size": 311410120,
               "checksum": {
                 "type": "sha512",
-                "value": "b395b37cc3849f445c151eb55efbc7e97c57066b23f9030c7b3bed0d9aac895c52bfa93739d2e5bc288d7d061af9942ef6ccf6abe6a78aeae630688d8f51e5a7",
-                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64_musl-openrc-20261130T170103Z.tar.xz.DIGESTS"
+                "value": "820f129df886cb2c4ce42f15a2a1fc45e3efa3a29f384c78a3a019f1dc31b4315bc3b2afe630b26dc443cdf432110f9e4beceb221253bc8276a3cee9ecd29032",
+                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64_musl-openrc-20261207T170057Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64_musl-openrc-20261130T170103Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64_musl-openrc-20261207T170057Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1634,16 +1634,16 @@
             {
               "arch": "riscv64",
               "format": "tar.xz",
-              "file": "stage3-rv64_lp64-openrc-20261130T170103Z.tar.xz",
-              "path": "releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-openrc-20261130T170103Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-openrc-20261130T170103Z.tar.xz",
-              "size": 324874176,
+              "file": "stage3-rv64_lp64-openrc-20261207T170057Z.tar.xz",
+              "path": "releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-openrc-20261207T170057Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-openrc-20261207T170057Z.tar.xz",
+              "size": 342395112,
               "checksum": {
                 "type": "sha512",
-                "value": "8291fa1ba9b7d4acbe9fa3dd26af1f09a9a4a67d9a4d89b068353bb237fd0967a7c623f60663bf7f71d89e76c0ede88278c5aa405c3e5d117f1637b3fa655ad3",
-                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-openrc-20261130T170103Z.tar.xz.DIGESTS"
+                "value": "55abafe2b16b63ae61f25732c31dda3fd5c6eab78101dadd9091db7db1c9ed8e135becc4c7ae5c6e6ba9230b87b5836122548defabc1dbcfc675b5f926b4d2ee",
+                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-openrc-20261207T170057Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-openrc-20261130T170103Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-openrc-20261207T170057Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1657,16 +1657,16 @@
             {
               "arch": "riscv64",
               "format": "tar.xz",
-              "file": "stage3-rv64_lp64-systemd-20261130T170103Z.tar.xz",
-              "path": "releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-systemd-20261130T170103Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-systemd-20261130T170103Z.tar.xz",
-              "size": 341095604,
+              "file": "stage3-rv64_lp64-systemd-20261207T170057Z.tar.xz",
+              "path": "releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-systemd-20261207T170057Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-systemd-20261207T170057Z.tar.xz",
+              "size": 359422552,
               "checksum": {
                 "type": "sha512",
-                "value": "40b715c43888abf61a293b52c1c83f195b4fe9bd2f49a091f84510d9343512a80d739f6728af5dcbf26f20d8be9e688eee319c007a9bcde80579452f23e19461",
-                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-systemd-20261130T170103Z.tar.xz.DIGESTS"
+                "value": "d8119b96e7cd8ddd8104434ca051cb68041358739549b0b110b69b81131d10b829222fa0056ff2d15d867ae667278ab6b8b837017d38a62587f9361fb04f9e15",
+                "url": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-systemd-20261207T170057Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261130T170103Z/stage3-rv64_lp64-systemd-20261130T170103Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/riscv/autobuilds/20261207T170057Z/stage3-rv64_lp64-systemd-20261207T170057Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1726,16 +1726,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-ssemath-t64-openrc-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-openrc-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-openrc-20261201T170104Z.tar.xz",
-              "size": 284000036,
+              "file": "stage3-i686-ssemath-t64-openrc-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-openrc-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-openrc-20261208T170055Z.tar.xz",
+              "size": 284594008,
               "checksum": {
                 "type": "sha512",
-                "value": "f539ad00eecd6e2d152e8131ced20c7264223a0fb6231a75d9d36dca698c276478b87877ffdf6b962038134bb2f339497a2c41905666a68af9e23f3b19a7a868",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-openrc-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "9db2b09e52528270403a8f57e27422f274b5490158f65b1d7293a82814e9c6133ea88c042b0c604787fd3cdc15fb3625f07f2d16c8a13f50b07568086f2240c0",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-openrc-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-openrc-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-openrc-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1749,16 +1749,16 @@
             {
               "arch": "i686",
               "format": "tar.xz",
-              "file": "stage3-i686-ssemath-t64-systemd-20261201T170104Z.tar.xz",
-              "path": "releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-systemd-20261201T170104Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-systemd-20261201T170104Z.tar.xz",
-              "size": 302360188,
+              "file": "stage3-i686-ssemath-t64-systemd-20261208T170055Z.tar.xz",
+              "path": "releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-systemd-20261208T170055Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-systemd-20261208T170055Z.tar.xz",
+              "size": 302679332,
               "checksum": {
                 "type": "sha512",
-                "value": "ad655c06130e80cc1b8489701469e2c138b125f71c22f69bd223a67f74bc1835310b7e7baf8988b0a87dc49123d5ec5e89a464ac50e480557822bd97bf7f4818",
-                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-systemd-20261201T170104Z.tar.xz.DIGESTS"
+                "value": "a720775c7734c38e42f4b2d53934f39860be8806adbbaaceefa947e1a5ed858f339859499b1892bc6c9ea316d23e2fd35cf77969a4d2bf733487219413e0b420",
+                "url": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-systemd-20261208T170055Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261201T170104Z/stage3-i686-ssemath-t64-systemd-20261201T170104Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/x86/autobuilds/20261208T170055Z/stage3-i686-ssemath-t64-systemd-20261208T170055Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
