@@ -5,7 +5,7 @@
     "https://cdimage.deepin.com/releases/",
     "https://www.deepin.org/en/wp-json/wp/v2/posts"
   ],
-  "updated": "2026-11-13",
+  "updated": "2026-12-11",
   "releases": [
     {
       "version": "25.3.0",
@@ -50,6 +50,21 @@
               },
               "signatureUrl": null,
               "torrentUrl": "https://storage.deepin.org/static/v25/deepin-desktop-community-25.3.0-arm64.iso.torrent"
+            },
+            {
+              "arch": "riscv64",
+              "format": "iso",
+              "file": "deepin-desktop-community-25.3.0-riscv64.iso",
+              "path": "25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso",
+              "url": "https://cdimage.deepin.com/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso",
+              "size": 4728858624,
+              "checksum": {
+                "type": "sha256",
+                "value": "ddb1c5a62bac0cb57fb279a47f3a3460f7aa7465395b963a46c745a409a9a1c5",
+                "url": "https://cdimage.deepin.com/releases/25.3.0/riscv64/SHA256SUMS"
+              },
+              "signatureUrl": null,
+              "torrentUrl": "https://storage.deepin.org/static/v25/deepin-desktop-community-25.3.0-riscv64.iso.torrent"
             }
           ]
         }
