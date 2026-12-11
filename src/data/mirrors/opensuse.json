@@ -5,7 +5,7 @@
     "https://get.opensuse.org/api/v0/distributions.json",
     "https://endoflife.date/opensuse"
   ],
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "mirrors": [
     {
       "url": "https://opensuse.ucom.am/",
@@ -59,6 +59,14 @@
       "url": "https://pkg.adfinis.com/opensuse/",
       "country": "CH",
       "name": "pkg.adfinis.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.sjtu.edu.cn/opensuse/",
+      "country": "CN",
+      "name": "mirror.sjtu.edu.cn",
       "lat": null,
       "lon": null,
       "score": null
@@ -187,6 +195,14 @@
       "url": "https://mirror.makelink.ee/",
       "country": "EE",
       "name": "mirror.makelink.ee",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://ftp.funet.fi/pub/mirrors/ftp.opensuse.com/pub/opensuse/",
+      "country": "FI",
+      "name": "ftp.funet.fi",
       "lat": null,
       "lon": null,
       "score": null
@@ -379,6 +395,14 @@
       "url": "https://slc-mirror.opensuse.org/",
       "country": "US",
       "name": "slc-mirror.opensuse.org",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.dc.uz/opensuse/",
+      "country": "UZ",
+      "name": "mirror.dc.uz",
       "lat": null,
       "lon": null,
       "score": null

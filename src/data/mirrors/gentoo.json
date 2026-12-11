@@ -3,7 +3,7 @@
   "sources": [
     "https://api.gentoo.org/mirrors/distfiles.xml"
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "mirrors": [
     {
       "url": "https://gentoo.zero.com.ar/gentoo/",
@@ -729,6 +729,14 @@
       "url": "https://rhea.kz.ext.planetunix.net/pub/gentoo/",
       "country": "KZ",
       "name": "PlanetUnix Networks",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.hosthink.net/gentoo/",
+      "country": "MD",
+      "name": "Hosthink Dedicated Servers",
       "lat": null,
       "lon": null,
       "score": null
