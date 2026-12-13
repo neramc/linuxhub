@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -105,14 +105,6 @@
       "url": "https://mirror.ourhost.az/ubuntu-releases/",
       "country": "AZ",
       "name": "OUR Host",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.yer.az/ubuntu/releases/",
-      "country": "AZ",
-      "name": "YER Hosting",
       "lat": null,
       "lon": null,
       "score": null
@@ -1126,6 +1118,14 @@
       "score": null
     },
     {
+      "url": "https://ubuntu.parsvds.com/ubuntu-releases/",
+      "country": "IR",
+      "name": "Parsvds.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://ubuntu.pishgaman.net/releases/",
       "country": "IR",
       "name": "Pishgaman Tose Ertebatat",
@@ -1193,14 +1193,6 @@
       "url": "https://ftp.yz.yamagata-u.ac.jp/pub/linux/ubuntu/releases/",
       "country": "JP",
       "name": "Yamagata University",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.hashy0917.net/ubuntu-releases/",
-      "country": "JP",
-      "name": "hashy10G",
       "lat": null,
       "lon": null,
       "score": null
