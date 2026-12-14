@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrormanager.fedoraproject.org/mirrors/CentOS?page_size=500&page_number=1"
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "mirrors": [
     {
       "url": "https://mirrors.teamcloud.am/centos-stream/",
@@ -465,6 +465,14 @@
       "url": "https://mirrors.nxthost.com/centos-stream/",
       "country": "RO",
       "name": "mirrors.nxthost.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.dsp-lab.space/centos-stream/",
+      "country": "RU",
+      "name": "mirror.dsp-lab.space",
       "lat": null,
       "lon": null,
       "score": null
