@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrormanager.fedoraproject.org/mirrors/Fedora/45/x86_64?page_size=500&page_number=1"
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "mirrors": [
     {
       "url": "https://at.mirrors.cicku.me/fedora/linux/",
@@ -505,6 +505,14 @@
       "url": "https://mirror.marwan.ma/fedora/fedora/linux/",
       "country": "MA",
       "name": "mirror.marwan.ma",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.ihost.md/fedora/linux/",
+      "country": "MD",
+      "name": "mirror.ihost.md",
       "lat": null,
       "lon": null,
       "score": null
