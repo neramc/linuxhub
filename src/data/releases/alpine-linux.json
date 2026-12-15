@@ -9,15 +9,15 @@
     "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/",
     "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/"
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-15",
   "releases": [
     {
-      "version": "3.25.0",
+      "version": "3.25.1",
       "channel": "stable",
       "codename": null,
-      "releaseDate": "2026-12-03",
+      "releaseDate": "2026-12-15",
       "eol": "2028-11-01",
-      "notesUrl": "https://alpinelinux.org/posts/Alpine-3.25.0-released.html",
+      "notesUrl": null,
       "editions": [
         {
           "id": "standard",
@@ -28,106 +28,106 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-x86_64.iso",
-              "path": "v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
+              "file": "alpine-standard-3.25.1-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso",
               "size": 396361728,
               "checksum": {
                 "type": "sha512",
-                "value": "bd0e490bdf63d7c4e711930625c26c607349866bc521e6780f65813ecd9f9f8f3bfe5575f3daaadfc670699ce6dfccf2e7e79e24f8478899a798af2a3fa267fe",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso.sha512"
+                "value": "8494fb6f8a37862e2b3f3f070e602737675a485ff6a3a525a0ab1940c78d1bc0eb92906b87333f7a48469d35d506c38e60cbd909f765ea5f47c90f8040d6f407",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "aarch64",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-aarch64.iso",
-              "path": "v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso",
-              "size": 432345088,
+              "file": "alpine-standard-3.25.1-aarch64.iso",
+              "path": "v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso",
+              "size": 432574464,
               "checksum": {
                 "type": "sha512",
-                "value": "6ebeb819e29512504ecaf235b46660ea29ce057301db25174cfb2117f03f095e1c3ebec8f009a4f51f19fec693c50087cb50aa4e052b9908ef72162b64d66b86",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso.sha512"
+                "value": "4176da60b7a3abb2336a9057f32be11dc7c8c2444ca8e8df413c949c2223ee8173902c34d756cbd01bd3701e49c99a76d43f60091b7422b737b61ada9fb25afb",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "i686",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-x86.iso",
-              "path": "v3.25/releases/x86/alpine-standard-3.25.0-x86.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.0-x86.iso",
+              "file": "alpine-standard-3.25.1-x86.iso",
+              "path": "v3.25/releases/x86/alpine-standard-3.25.1-x86.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.1-x86.iso",
               "size": 313524224,
               "checksum": {
                 "type": "sha512",
-                "value": "9dfa811023e255d90cd1d892ca5bfd6bba165e43b7899a2277b0b05fa66bedb48852b6f7b1cf20b905f4033ff1aee7c585e5e8ade77c55793894dcff21e12d1a",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.0-x86.iso.sha512"
+                "value": "1fa1c4efc9fd45c2d569509ee2931e5ef55dd9e243e245a422bdbc2e2f679e5e28f53e81ed7d9e730506e1e95e17b508217df9465ac57bbde641474a091343c2",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.1-x86.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.0-x86.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-standard-3.25.1-x86.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "armhf",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-armv7.iso",
-              "path": "v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso",
-              "size": 140214272,
+              "file": "alpine-standard-3.25.1-armv7.iso",
+              "path": "v3.25/releases/armv7/alpine-standard-3.25.1-armv7.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.1-armv7.iso",
+              "size": 140273664,
               "checksum": {
                 "type": "sha512",
-                "value": "d65754d022ad2e096a0fec67dc19dbc88cf350001e62bba1d38cd90718f689edf082ea33024037bda9a002899a73187d2709186fa72884e0475914c7751a8417",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso.sha512"
+                "value": "78f9e532acb2080ca87f98684b47dcc4f3f6a2079a5d969e19fe03aa63999d6f145900f10074f5aca3e6141e90aea2f1110bb8fc7eeb6bd329f4cb4b75c05301",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.1-armv7.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.0-armv7.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-standard-3.25.1-armv7.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "riscv64",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-riscv64.iso",
-              "path": "v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso",
-              "size": 92381184,
+              "file": "alpine-standard-3.25.1-riscv64.iso",
+              "path": "v3.25/releases/riscv64/alpine-standard-3.25.1-riscv64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.1-riscv64.iso",
+              "size": 93257728,
               "checksum": {
                 "type": "sha512",
-                "value": "2188a93acbf71773e407f23c432c1300b56d4efa70e5381c722d2567987db9546a965b99be59d02f9519ac005b09d05555a0b896691a203721e2999f8cd60ca9",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso.sha512"
+                "value": "7a84e41ffcbe5da9ab8bdd591132eba3321052b2f649c6d33f4fe91c04cced35a54e4e14fb283460746eae6e14fb5358bf4e8029274e9b6c0002ea48f4e3bc0e",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.1-riscv64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.0-riscv64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/riscv64/alpine-standard-3.25.1-riscv64.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "ppc64le",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-ppc64le.iso",
-              "path": "v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso",
-              "size": 257908736,
+              "file": "alpine-standard-3.25.1-ppc64le.iso",
+              "path": "v3.25/releases/ppc64le/alpine-standard-3.25.1-ppc64le.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.1-ppc64le.iso",
+              "size": 257945600,
               "checksum": {
                 "type": "sha512",
-                "value": "2294950f46f9074a8b5adc360acb520ec07118494bbf2ae11155c24603d83886b1f91a834dcf2454dc96ee3434fe54bfb71e07039e134c242900145fa728167d",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso.sha512"
+                "value": "c570b0031af04fb791940b632e301ec8bd96922e50dbf86c554931c5824253e8063f6473c3e53571bdecd9d8c510a1ccf73dda0c6489b10503037d249523582a",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.1-ppc64le.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.0-ppc64le.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/ppc64le/alpine-standard-3.25.1-ppc64le.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "s390x",
               "format": "iso",
-              "file": "alpine-standard-3.25.0-s390x.iso",
-              "path": "v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso",
-              "size": 94781440,
+              "file": "alpine-standard-3.25.1-s390x.iso",
+              "path": "v3.25/releases/s390x/alpine-standard-3.25.1-s390x.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.1-s390x.iso",
+              "size": 94842880,
               "checksum": {
                 "type": "sha512",
-                "value": "86a7d0d1fa548ac9c5eac090d29f63782bb3490f387c9f14237ed4f31bc3e3cc76d453ea3bf37e89eed2f8b20ce2cadd18d63f5263cf4a82b35ad8599be1ee33",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso.sha512"
+                "value": "02f69dcf815e35b4ef0e42d76f296edc6cf72fdcb4200e69c93022e21af36555047ed9cce46f856a3f9cdd026e9d98ae7d5f742cab6bf0db35f454c5f9cf944b",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.1-s390x.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.0-s390x.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/s390x/alpine-standard-3.25.1-s390x.iso.asc",
               "torrentUrl": null
             }
           ]
@@ -141,31 +141,31 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "alpine-extended-3.25.0-x86_64.iso",
-              "path": "v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
-              "size": 1573978112,
+              "file": "alpine-extended-3.25.1-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso",
+              "size": 1575518208,
               "checksum": {
                 "type": "sha512",
-                "value": "cbe148dd56916e85eded8362e2d1de8ccbb318860e9ad649db93c55e2df0800a0409178476b46627fef6a2fb4eb3bba827045c589fca1e2cc1bc1228a1da0800",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso.sha512"
+                "value": "052ee791669834324c91e7e4c145011a81e82675fdee8ad117dcc5ebc003f668d98fe0be38beeebdafcaf76b91df5f321568414403f5260cf85dd7ba7c4730e8",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "i686",
               "format": "iso",
-              "file": "alpine-extended-3.25.0-x86.iso",
-              "path": "v3.25/releases/x86/alpine-extended-3.25.0-x86.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.0-x86.iso",
+              "file": "alpine-extended-3.25.1-x86.iso",
+              "path": "v3.25/releases/x86/alpine-extended-3.25.1-x86.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.1-x86.iso",
               "size": 1419100160,
               "checksum": {
                 "type": "sha512",
-                "value": "20d89fbeed58d8f55cb05cc33370ff247b4b3a91da976570c5be6ddfb08c4bfb224b68327fe9176b9e04ebd70b20160bf59fad9422a336c79039523c9e6c5904",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.0-x86.iso.sha512"
+                "value": "fafa9bf58c3afda6c112922168f9fee0f97dc2e8a5acf36ee3288fa91a91638e73b5bdf4bfb2bda2e0fc6631466d25c95688a984407efae6dc13d4e9b56aacf8",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.1-x86.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.0-x86.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-extended-3.25.1-x86.iso.asc",
               "torrentUrl": null
             }
           ]
@@ -179,31 +179,31 @@
             {
               "arch": "aarch64",
               "format": "img.gz",
-              "file": "alpine-rpi-3.25.0-aarch64.img.gz",
-              "path": "v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz",
-              "size": 88465150,
+              "file": "alpine-rpi-3.25.1-aarch64.img.gz",
+              "path": "v3.25/releases/aarch64/alpine-rpi-3.25.1-aarch64.img.gz",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.1-aarch64.img.gz",
+              "size": 88608724,
               "checksum": {
                 "type": "sha512",
-                "value": "02a4c961b0a8b015abada03e37bbf3d25e121d399d7c220d3b7c6aba6594b755805b4e3ce16ca2830dcfeb402e3564bb3a97897583ddfc10bebda740f603f041",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz.sha512"
+                "value": "60a27ed0a8751dc8b6be1b9907e504554dbe231011568d9b7384e855eeefb86bb99e7962ace6b4c1b86b31985f749d1a19f2592e528ac911273c3eda731ec38a",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.1-aarch64.img.gz.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.0-aarch64.img.gz.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-rpi-3.25.1-aarch64.img.gz.asc",
               "torrentUrl": null
             },
             {
               "arch": "armhf",
               "format": "img.gz",
-              "file": "alpine-rpi-3.25.0-armhf.img.gz",
-              "path": "v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz",
-              "size": 70669006,
+              "file": "alpine-rpi-3.25.1-armhf.img.gz",
+              "path": "v3.25/releases/armhf/alpine-rpi-3.25.1-armhf.img.gz",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.1-armhf.img.gz",
+              "size": 71227011,
               "checksum": {
                 "type": "sha512",
-                "value": "c2a03969945a2be81e39d1838a8fb0534e93a892126384cb156d132b4de65c05eb2ac33176e9bc3551388da5e134d6029e6aee6ff2274b906b79007751e4c7e7",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz.sha512"
+                "value": "a512b59416a7eac3ae37e6d2fc6579d9c82144c5cc23b3e36fc5131b42d40b68d6c4f53c3bd8bd8d4063883164f1091c0dacfdba5ea5d11c23bbb3de148c83da",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.1-armhf.img.gz.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.0-armhf.img.gz.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armhf/alpine-rpi-3.25.1-armhf.img.gz.asc",
               "torrentUrl": null
             }
           ]
@@ -217,16 +217,16 @@
             {
               "arch": "armhf",
               "format": "img.gz",
-              "file": "alpine-rpi-3.25.0-armv7.img.gz",
-              "path": "v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz",
-              "size": 70248513,
+              "file": "alpine-rpi-3.25.1-armv7.img.gz",
+              "path": "v3.25/releases/armv7/alpine-rpi-3.25.1-armv7.img.gz",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.1-armv7.img.gz",
+              "size": 70550673,
               "checksum": {
                 "type": "sha512",
-                "value": "3f27a7da9bc9b908e428a82ca110ee1657ef201cac23e961ce5e8e82fe8fde8cd3ce6a8456e2c387575e048394ee7560d5fcea8f2ee4635a616efdcfd4cab734",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz.sha512"
+                "value": "984b4352dfdd83f9f975a2f82e5632d82f799277fa22f1ce3e1aac667f25d9a28ac617ec732f3a193d7dc65922f9019e612f12dc4ba32b97d5383a899092333c",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.1-armv7.img.gz.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.0-armv7.img.gz.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-rpi-3.25.1-armv7.img.gz.asc",
               "torrentUrl": null
             }
           ]
@@ -240,61 +240,61 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "alpine-virt-3.25.0-x86_64.iso",
-              "path": "v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
+              "file": "alpine-virt-3.25.1-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso",
               "size": 71303168,
               "checksum": {
                 "type": "sha512",
-                "value": "f2b7f1a697f83560996b7fdd44436e1c63dd4a300c0291f64394200f6cecafd0419174fab67602547ac8b8dc5a42f4c08ecfeec2b143251e3abc8b9ae82e5925",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso.sha512"
+                "value": "76729757c4b339ddc610069c217395e0dc91e6046817e97c46d6c0b791417daa68a74205c6ace3198412f0ec068e21185446c411320157ba4bf674800fc4fe40",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "aarch64",
               "format": "iso",
-              "file": "alpine-virt-3.25.0-aarch64.iso",
-              "path": "v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso",
-              "size": 106803200,
+              "file": "alpine-virt-3.25.1-aarch64.iso",
+              "path": "v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso",
+              "size": 106985472,
               "checksum": {
                 "type": "sha512",
-                "value": "2334e6d09f5923afe8575971bd36d2615dd8a313d3f66540de320716077bd1beafb813763665c130f77f5f207d52d017405e18eb4bc2c3d8d0ff778e33f6bc84",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso.sha512"
+                "value": "877941bc37d68153d44ced6806de2c6180ef496c51c394b5658f0c20d11c6892484992f069e8da35cc41e3317e05d472a8100b7459f95d9d8f56676c0256767a",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "i686",
               "format": "iso",
-              "file": "alpine-virt-3.25.0-x86.iso",
-              "path": "v3.25/releases/x86/alpine-virt-3.25.0-x86.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.0-x86.iso",
+              "file": "alpine-virt-3.25.1-x86.iso",
+              "path": "v3.25/releases/x86/alpine-virt-3.25.1-x86.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.1-x86.iso",
               "size": 53477376,
               "checksum": {
                 "type": "sha512",
-                "value": "dc9f5ad86895f6d139c846e06d2b6ba63d9b5d9bedf454bd63f7148fc0b29075d96b2982fcc80fc061bf2292b6072d0c3aef5bf45e9cae40bcec742f5ca58723",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.0-x86.iso.sha512"
+                "value": "f8afcf7fe71355650726c5f942156a4054209fadbf09312a5a56bf8681eae1e8ee89288de945f1e9da2c770dd8572d07f37fd27cd27edd179065545ce3367bc7",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.1-x86.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.0-x86.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86/alpine-virt-3.25.1-x86.iso.asc",
               "torrentUrl": null
             },
             {
               "arch": "armhf",
               "format": "iso",
-              "file": "alpine-virt-3.25.0-armv7.iso",
-              "path": "v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso",
-              "size": 50262016,
+              "file": "alpine-virt-3.25.1-armv7.iso",
+              "path": "v3.25/releases/armv7/alpine-virt-3.25.1-armv7.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.1-armv7.iso",
+              "size": 50415616,
               "checksum": {
                 "type": "sha512",
-                "value": "4b8268ba5aea1790775d209a7ed9e20a29cbe9e24cdcf41fe611bb00bf002ca4fb0d9c1a9100f24848d561049b71fec7ce22a1f646cd4d1269f4d3d9f9e87c1f",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso.sha512"
+                "value": "959a8eee053bfb1464b145a032eb3769a69791a05de0eab3c4446b435ba82d057e14ff080750356491b183f3b391551e9d7a597251559b3a86a36f5799f40db6",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.1-armv7.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.0-armv7.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/armv7/alpine-virt-3.25.1-armv7.iso.asc",
               "torrentUrl": null
             }
           ]
@@ -308,16 +308,16 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "alpine-xen-3.25.0-x86_64.iso",
-              "path": "v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso",
-              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso",
+              "file": "alpine-xen-3.25.1-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-xen-3.25.1-x86_64.iso",
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.1-x86_64.iso",
               "size": 1644167168,
               "checksum": {
                 "type": "sha512",
-                "value": "6e6361275bbc6945b53202cca0e8889ec23783a8857de19d8d3bba001457d2a81a9c709f6a27cacf632c1a2531e10145aedecd413eae669fbc940cea0ba67b7b",
-                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso.sha512"
+                "value": "1c6c18b25d645ecfc36c65e5a4e0328be015311a8b6f3118b2ac6e108ef6e7d3d1ba0b9876041139cf98a8a98a62f4065a6761d77089fd65828dae7761d35159",
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.1-x86_64.iso.sha512"
               },
-              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso.asc",
+              "signatureUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-xen-3.25.1-x86_64.iso.asc",
               "torrentUrl": null
             }
           ]
