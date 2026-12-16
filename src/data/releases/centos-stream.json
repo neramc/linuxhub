@@ -4,7 +4,7 @@
     "https://www.centos.org/download/",
     "https://endoflife.date/centos-stream"
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "releases": [
     {
       "version": "10",
@@ -26,10 +26,10 @@
               "file": "CentOS-Stream-10-latest-x86_64-dvd1.iso",
               "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-dvd1.iso&redirect=1&protocol=https",
-              "size": 10988158976,
+              "size": 10992025600,
               "checksum": {
                 "type": "sha256",
-                "value": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c",
+                "value": "644e0a870f81a7f133b54399ba9eba159c33e53dc3bd6aa3e093d73e63810427",
                 "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -41,10 +41,10 @@
               "file": "CentOS-Stream-10-latest-aarch64-dvd1.iso",
               "path": "10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-latest-aarch64-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-latest-aarch64-dvd1.iso&redirect=1&protocol=https",
-              "size": 10371989504,
+              "size": 10375987200,
               "checksum": {
                 "type": "sha256",
-                "value": "2b686a5f055847c07ff29c9ed27bef7e2d34643580b11eea3b629726d6aada6a",
+                "value": "3ecb0bfdf8f3988a39969622898fd295f4b507c13ad1b9a5b878ea936004b615",
                 "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-latest-aarch64-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -56,10 +56,10 @@
               "file": "CentOS-Stream-10-latest-ppc64le-dvd1.iso",
               "path": "10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-latest-ppc64le-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-latest-ppc64le-dvd1.iso&redirect=1&protocol=https",
-              "size": 9620226048,
+              "size": 9623699456,
               "checksum": {
                 "type": "sha256",
-                "value": "4dc96de7d5dc44107e8c270b2bf9cb9e6fe1b5be4ffe287be6e25a10de59a780",
+                "value": "af94393947b9362c0b89a77afc6fff15b1d5bca37fcdbbc106753065adebc199",
                 "url": "https://mirror.stream.centos.org/10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-latest-ppc64le-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -71,10 +71,10 @@
               "file": "CentOS-Stream-10-latest-s390x-dvd1.iso",
               "path": "10-stream/BaseOS/s390x/iso/CentOS-Stream-10-latest-s390x-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/10-stream/BaseOS/s390x/iso/CentOS-Stream-10-latest-s390x-dvd1.iso&redirect=1&protocol=https",
-              "size": 8912764928,
+              "size": 8921612288,
               "checksum": {
                 "type": "sha256",
-                "value": "87c8db839ce57c9dc8bcf0297b33ac9891804c2472ab937b9704342b77c0a8bd",
+                "value": "e459d2bebb38d80d882f06b211750a91e4c41584cab867fe410bf2479a3fe7a9",
                 "url": "https://mirror.stream.centos.org/10-stream/BaseOS/s390x/iso/CentOS-Stream-10-latest-s390x-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -94,10 +94,10 @@
               "file": "CentOS-Stream-GenericCloud-10-latest.x86_64.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-latest.x86_64.qcow2",
-              "size": 1094844416,
+              "size": 1095696384,
               "checksum": {
                 "type": "sha256",
-                "value": "15fb60af0b09b3964c0d33436af46a3ce46b81e6907e8e5ae308914125f7dd9a",
+                "value": "85f792e7758a40b5d14736c423e8f4a23a6f261ae718b2d7e512dfa87cd6eb77",
                 "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -109,10 +109,10 @@
               "file": "CentOS-Stream-GenericCloud-10-latest.aarch64.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CentOS-Stream-GenericCloud-10-latest.aarch64.qcow2",
-              "size": 933888000,
+              "size": 934019072,
               "checksum": {
                 "type": "sha256",
-                "value": "32eacbff8c8a637ea62a7f4ee77ebde530091d611d313bc405823b7f0b4ce095",
+                "value": "e61113fa34640056a576675415ed0e0cd819d067d5b87e61fcb8eb72214badef",
                 "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -124,10 +124,10 @@
               "file": "CentOS-Stream-GenericCloud-10-latest.ppc64le.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/10-stream/ppc64le/images/CentOS-Stream-GenericCloud-10-latest.ppc64le.qcow2",
-              "size": 936099840,
+              "size": 936130560,
               "checksum": {
                 "type": "sha256",
-                "value": "b1229feed612a2015fa8db250052ce62b231bd6f331c42eba3461b29b24ac8ba",
+                "value": "ec40ed3264ab0fd76bab9f34b0f7f855535aff17c0e24a04426d1077e311626b",
                 "url": "https://cloud.centos.org/centos/10-stream/ppc64le/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -139,10 +139,10 @@
               "file": "CentOS-Stream-GenericCloud-10-latest.s390x.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/10-stream/s390x/images/CentOS-Stream-GenericCloud-10-latest.s390x.qcow2",
-              "size": 863776768,
+              "size": 863610880,
               "checksum": {
                 "type": "sha256",
-                "value": "29b656e9fa94346ce321705edf33fc3fb84e2c3058a0a6d3094a4f30429ae108",
+                "value": "a76f452ec943dc5e361ef923c65a6a5b63aa56a01eea735682894101342b5b48",
                 "url": "https://cloud.centos.org/centos/10-stream/s390x/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -162,10 +162,10 @@
               "file": "CentOS-Stream-ec2-10-latest.x86_64.raw.xz",
               "path": null,
               "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-ec2-10-latest.x86_64.raw.xz",
-              "size": 958044648,
+              "size": 957867040,
               "checksum": {
                 "type": "sha256",
-                "value": "19b14b83a263df69bfe6e1c2dd5bde2429dca543ebf1ca53c26662a776582b5b",
+                "value": "c30e0dc361dd84b978c9ae0e2289468e059b2244346c294684063cf1b301b992",
                 "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -177,10 +177,10 @@
               "file": "CentOS-Stream-ec2-10-latest.aarch64.raw.xz",
               "path": null,
               "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CentOS-Stream-ec2-10-latest.aarch64.raw.xz",
-              "size": 779303616,
+              "size": 779417308,
               "checksum": {
                 "type": "sha256",
-                "value": "63402675b5a3afb6e0ef14b80ff9b1c0d1d5fe4d7af8a70bf548fd535f91d7a9",
+                "value": "47d1594edf0b05b7b8dcfcfccaabdeab512da4941623351e9d94ce16882d059a",
                 "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -210,10 +210,10 @@
               "file": "CentOS-Stream-9-latest-x86_64-dvd1.iso",
               "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso&redirect=1&protocol=https",
-              "size": 15996157952,
+              "size": 16022175744,
               "checksum": {
                 "type": "sha256",
-                "value": "018cdb7598f40d74238ff5d85e1a2cc4a37baa3e116ad2848da099b52acbbf36",
+                "value": "e7f1991bdabb6dbb7cb1fdb0a746d6d60b8d45e5e5421a7ba9b4458bc345f160",
                 "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -225,10 +225,10 @@
               "file": "CentOS-Stream-9-latest-aarch64-dvd1.iso",
               "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso&redirect=1&protocol=https",
-              "size": 13829799936,
+              "size": 13832355840,
               "checksum": {
                 "type": "sha256",
-                "value": "fcd6669d9ba8108739dc4102b5bb0fe5178dedfdaeeb83c530af8c3af7e31237",
+                "value": "f6329c9e6d078b24ea5d36f130ed5400b68e3c6a08256dd468b3078e176deb2a",
                 "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -240,10 +240,10 @@
               "file": "CentOS-Stream-9-latest-ppc64le-dvd1.iso",
               "path": "9-stream/BaseOS/ppc64le/iso/CentOS-Stream-9-latest-ppc64le-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/9-stream/BaseOS/ppc64le/iso/CentOS-Stream-9-latest-ppc64le-dvd1.iso&redirect=1&protocol=https",
-              "size": 13190234112,
+              "size": 13191544832,
               "checksum": {
                 "type": "sha256",
-                "value": "0724632340a3193c0596f7a17772266c0ea53f0951a4b89e1e2be535638f8484",
+                "value": "7691a911079f5e9bfd2b72e9faf15e41718f416ad1559d748f790f5afc4409a8",
                 "url": "https://mirror.stream.centos.org/9-stream/BaseOS/ppc64le/iso/CentOS-Stream-9-latest-ppc64le-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -255,10 +255,10 @@
               "file": "CentOS-Stream-9-latest-s390x-dvd1.iso",
               "path": "9-stream/BaseOS/s390x/iso/CentOS-Stream-9-latest-s390x-dvd1.iso",
               "url": "https://mirrors.centos.org/mirrorlist?path=/9-stream/BaseOS/s390x/iso/CentOS-Stream-9-latest-s390x-dvd1.iso&redirect=1&protocol=https",
-              "size": 11691950080,
+              "size": 11690639360,
               "checksum": {
                 "type": "sha256",
-                "value": "a1ed9eeff273f7d1fd49a7c62bb658038c3de3004f4a065a2ca4015790cdff2b",
+                "value": "0257a18acd085ce7cf50c5ec4dd35279a027f365bf57ecb147937c58b6f01e4e",
                 "url": "https://mirror.stream.centos.org/9-stream/BaseOS/s390x/iso/CentOS-Stream-9-latest-s390x-dvd1.iso.SHA256SUM"
               },
               "signatureUrl": null,
@@ -278,10 +278,10 @@
               "file": "CentOS-Stream-GenericCloud-9-latest.x86_64.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-latest.x86_64.qcow2",
-              "size": 1276182528,
+              "size": 1275723776,
               "checksum": {
                 "type": "sha256",
-                "value": "b66a028bfb1a7381e021a31af56b02749d663043a82552ca0312c54885d80989",
+                "value": "fd6b277f092cef6552f7163b8bcafa51e89e7b0524f029fea09f76e845afc7ca",
                 "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -293,10 +293,10 @@
               "file": "CentOS-Stream-GenericCloud-9-latest.aarch64.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CentOS-Stream-GenericCloud-9-latest.aarch64.qcow2",
-              "size": 1189150720,
+              "size": 1190789120,
               "checksum": {
                 "type": "sha256",
-                "value": "a1528f9d817abc205cc89876f156aab3dd96c4693ceb4a602d0ac1923815a365",
+                "value": "b00e044f83936e7a23485aa0b93ebde629c8a8778a81f27411f8ec1fb79e355f",
                 "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -308,10 +308,10 @@
               "file": "CentOS-Stream-GenericCloud-9-latest.ppc64le.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/9-stream/ppc64le/images/CentOS-Stream-GenericCloud-9-latest.ppc64le.qcow2",
-              "size": 1198194176,
+              "size": 1198128640,
               "checksum": {
                 "type": "sha256",
-                "value": "4004e786b8d1eadf286ed50a78a283a24a6d238786db9ae62af5a7d3ef0cc351",
+                "value": "f4c685fdb13bc6a9e6e5140ed0ff331c7fee3e236f2133c62ba5bf3ad7a59aa3",
                 "url": "https://cloud.centos.org/centos/9-stream/ppc64le/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -323,10 +323,10 @@
               "file": "CentOS-Stream-GenericCloud-9-latest.s390x.qcow2",
               "path": null,
               "url": "https://cloud.centos.org/centos/9-stream/s390x/images/CentOS-Stream-GenericCloud-9-latest.s390x.qcow2",
-              "size": 1123095552,
+              "size": 1123597824,
               "checksum": {
                 "type": "sha256",
-                "value": "95799195af4af9c786a7f15f86d854c7f7cbe0149c3dffb9def2bdaa0cf0009f",
+                "value": "07766880e990b0c0dbb71d385bf242605760cc25f2f816a3237e9f284130b06d",
                 "url": "https://cloud.centos.org/centos/9-stream/s390x/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -346,10 +346,10 @@
               "file": "CentOS-Stream-ec2-9-latest.x86_64.raw.xz",
               "path": null,
               "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-ec2-9-latest.x86_64.raw.xz",
-              "size": 1208997956,
+              "size": 1208629928,
               "checksum": {
                 "type": "sha256",
-                "value": "f16e42379e3da2f193735a2bebd94a145be16fb9790d10fd84eda7e80220198f",
+                "value": "d5a43fc7c3479eaac8d2aaf2e2a96f223ed894d9cb8893671e4b8cd86f049920",
                 "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CHECKSUM"
               },
               "signatureUrl": null,
@@ -361,10 +361,10 @@
               "file": "CentOS-Stream-ec2-9-latest.aarch64.raw.xz",
               "path": null,
               "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CentOS-Stream-ec2-9-latest.aarch64.raw.xz",
-              "size": 1118745772,
+              "size": 1118315644,
               "checksum": {
                 "type": "sha256",
-                "value": "79ed24170f930a1ac0317885e37fd48105281cfe5e109eb8ffd40dd4e6351f44",
+                "value": "2b8d3926cd0bdfd7a92008645f56a29c3687436b65c166ee7cb843a68fa264d4",
                 "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CHECKSUM"
               },
               "signatureUrl": null,
