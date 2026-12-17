@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -1969,6 +1969,14 @@
       "url": "https://mirror.premierdc.com.tr/ubuntu-releases/",
       "country": "TR",
       "name": "PremierDC VeriMerkezi",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.rabisu.com/ubuntu/ubuntu-releases/",
+      "country": "TR",
+      "name": "Rabisu",
       "lat": null,
       "lon": null,
       "score": null
