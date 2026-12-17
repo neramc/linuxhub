@@ -13,10 +13,10 @@
   "updated": "2026-12-17",
   "releases": [
     {
-      "version": "20261206",
+      "version": "20261217",
       "channel": "rolling",
       "codename": null,
-      "releaseDate": "2026-12-06",
+      "releaseDate": "2026-12-17",
       "eol": null,
       "notesUrl": "https://www.gentoo.org/news/",
       "editions": [
@@ -29,16 +29,16 @@
             {
               "arch": "x86_64",
               "format": "iso",
-              "file": "install-amd64-minimal-20261206T170153Z.iso",
-              "path": "releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso",
-              "size": 1052233728,
+              "file": "install-amd64-minimal-20261217T134558Z.iso",
+              "path": "releases/amd64/autobuilds/20261217T134558Z/install-amd64-minimal-20261217T134558Z.iso",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/install-amd64-minimal-20261217T134558Z.iso",
+              "size": 1053984768,
               "checksum": {
                 "type": "sha512",
-                "value": "dea3879ce8465ef9e03e45a546b576b0061fbc6761f37822cd3d8f129f82f0f12f3b4d2abc9eb6923bf5c6d7103c810d82c4efcc409367486ed064dc90996a14",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso.DIGESTS"
+                "value": "b9d74db97b9ce4069c45f725374b8a090c8a7ef56f2edb3a874f731d29adb6c738cf970b3c6b3608d54bde06945f8083f99924ea4e42613511daa6eb854504b2",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/install-amd64-minimal-20261217T134558Z.iso.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/install-amd64-minimal-20261206T170153Z.iso.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/install-amd64-minimal-20261217T134558Z.iso.asc",
               "torrentUrl": null
             },
             {
@@ -120,16 +120,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-openrc-20261206T170153Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz",
-              "size": 276766396,
+              "file": "stage3-amd64-openrc-20261217T134558Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-openrc-20261217T134558Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-openrc-20261217T134558Z.tar.xz",
+              "size": 278025716,
               "checksum": {
                 "type": "sha512",
-                "value": "4acaad85e39e0742d8be95a8df3c9ea0f4f4a62124b5451ac6665823c073a666ea631616cf86ca75ef4cce837bf125e5c3e0498f8ea8a888b11c335f6eeedd3d",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz.DIGESTS"
+                "value": "201136acf12858e2820bd37fe0b9153580323ef408f6af510ab677eeb56250395020ee7fef825f7cbd7706137bb38824a6e785a350f393f82b81b53da1644375",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-openrc-20261217T134558Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-openrc-20261206T170153Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-openrc-20261217T134558Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -346,16 +346,16 @@
             {
               "arch": "x86_64",
               "format": "tar.xz",
-              "file": "stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz",
-              "path": "releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz",
-              "size": 906286396,
+              "file": "stage3-amd64-desktop-openrc-20261217T134558Z.tar.xz",
+              "path": "releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-desktop-openrc-20261217T134558Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-desktop-openrc-20261217T134558Z.tar.xz",
+              "size": 911805124,
               "checksum": {
                 "type": "sha512",
-                "value": "f4c412a34b482ed60eadfb959a45d0a3442632d305ff6c98ce8ec205a38a6ad35ca1076dd39a364351435d97ff9d7b23c53ed09da9e6985744cae0103652a51d",
-                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz.DIGESTS"
+                "value": "4d6ba95384a7b057e0b034319317b7333319d287a28ea56160007dbbd428d1a92494c9b3ec9c1515ee96257739e681cf93d529c4f22a07b56389e186b7336bc9",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-desktop-openrc-20261217T134558Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261206T170153Z/stage3-amd64-desktop-openrc-20261206T170153Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/20261217T134558Z/stage3-amd64-desktop-openrc-20261217T134558Z.tar.xz.asc",
               "torrentUrl": null
             },
             {
@@ -1772,16 +1772,16 @@
             {
               "arch": "armhf",
               "format": "tar.xz",
-              "file": "stage3-armv7a_hardfp-t64-openrc-20261209T233046Z.tar.xz",
-              "path": "releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-openrc-20261209T233046Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-openrc-20261209T233046Z.tar.xz",
-              "size": 234028416,
+              "file": "stage3-armv7a_hardfp-t64-openrc-20261216T233408Z.tar.xz",
+              "path": "releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-openrc-20261216T233408Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-openrc-20261216T233408Z.tar.xz",
+              "size": 235176076,
               "checksum": {
                 "type": "sha512",
-                "value": "85cee01b88bf4302a2113ad447b1ca8eedfbc83026423484e1b234056f20f89b8e3390c674b9001d4b640deaecab2b09024f0990bb789cf59409df89d1d2d8a7",
-                "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-openrc-20261209T233046Z.tar.xz.DIGESTS"
+                "value": "46de46812a4b7022deb3083a17cb0fd5b0c847646ab67140fea734d8a6171d198395def1c0a1129bbba1f9f0f8a12bf4fb8a5770cddbb02f480ee3a9b3bcb0a5",
+                "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-openrc-20261216T233408Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-openrc-20261209T233046Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-openrc-20261216T233408Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
@@ -1795,16 +1795,16 @@
             {
               "arch": "armhf",
               "format": "tar.xz",
-              "file": "stage3-armv7a_hardfp-t64-systemd-20261209T233046Z.tar.xz",
-              "path": "releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-systemd-20261209T233046Z.tar.xz",
-              "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-systemd-20261209T233046Z.tar.xz",
-              "size": 248597156,
+              "file": "stage3-armv7a_hardfp-t64-systemd-20261216T233408Z.tar.xz",
+              "path": "releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-systemd-20261216T233408Z.tar.xz",
+              "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-systemd-20261216T233408Z.tar.xz",
+              "size": 248955156,
               "checksum": {
                 "type": "sha512",
-                "value": "f4899bf6bc11b4b6e6a3868d7b97aa0f4f6fbeb7486d935fdf388bd7ab1263f590fafd0657644c2ccf461615a58f4f59694c58ca90abcfc0364303f620d48a66",
-                "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-systemd-20261209T233046Z.tar.xz.DIGESTS"
+                "value": "906b3873cee25e30ce9740b478cd0c734809370e7f25cdcd184450ccee347a8704f2baedcc95c9d89732ef06d16f16d5ee981cdb2c451278c2b16bbc854220b8",
+                "url": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-systemd-20261216T233408Z.tar.xz.DIGESTS"
               },
-              "signatureUrl": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261209T233046Z/stage3-armv7a_hardfp-t64-systemd-20261209T233046Z.tar.xz.asc",
+              "signatureUrl": "https://distfiles.gentoo.org/releases/arm/autobuilds/20261216T233408Z/stage3-armv7a_hardfp-t64-systemd-20261216T233408Z.tar.xz.asc",
               "torrentUrl": null
             }
           ]
