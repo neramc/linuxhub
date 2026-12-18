@@ -6,8 +6,87 @@
     "https://www.linuxmint.com/hwe.php",
     "https://pub.linuxmint.io/"
   ],
-  "updated": "2026-10-28",
+  "updated": "2026-12-18",
   "releases": [
+    {
+      "version": "27",
+      "channel": "lts",
+      "codename": "Adrien",
+      "releaseDate": "2026-12-18",
+      "eol": "2031-04-30",
+      "notesUrl": "https://linuxmint.com/rel_adrien.php",
+      "editions": [
+        {
+          "id": "cinnamon",
+          "name": "Cinnamon Edition",
+          "desktop": "cinnamon",
+          "kind": "desktop",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "linuxmint-27-cinnamon-64bit.iso",
+              "path": "stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "url": "https://pub.linuxmint.io/stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "size": 3322363904,
+              "checksum": {
+                "type": "sha256",
+                "value": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec",
+                "url": "https://pub.linuxmint.io/stable/27/sha256sum.txt"
+              },
+              "signatureUrl": "https://pub.linuxmint.io/stable/27/sha256sum.txt.gpg",
+              "torrentUrl": "https://www.linuxmint.com/torrents/linuxmint-27-cinnamon-64bit.iso.torrent"
+            }
+          ]
+        },
+        {
+          "id": "mate",
+          "name": "MATE Edition",
+          "desktop": "mate",
+          "kind": "desktop",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "linuxmint-27-mate-64bit.iso",
+              "path": "stable/27/linuxmint-27-mate-64bit.iso",
+              "url": "https://pub.linuxmint.io/stable/27/linuxmint-27-mate-64bit.iso",
+              "size": 3399122944,
+              "checksum": {
+                "type": "sha256",
+                "value": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18",
+                "url": "https://pub.linuxmint.io/stable/27/sha256sum.txt"
+              },
+              "signatureUrl": "https://pub.linuxmint.io/stable/27/sha256sum.txt.gpg",
+              "torrentUrl": "https://www.linuxmint.com/torrents/linuxmint-27-mate-64bit.iso.torrent"
+            }
+          ]
+        },
+        {
+          "id": "xfce",
+          "name": "Xfce Edition",
+          "desktop": "xfce",
+          "kind": "desktop",
+          "artifacts": [
+            {
+              "arch": "x86_64",
+              "format": "iso",
+              "file": "linuxmint-27-xfce-64bit.iso",
+              "path": "stable/27/linuxmint-27-xfce-64bit.iso",
+              "url": "https://pub.linuxmint.io/stable/27/linuxmint-27-xfce-64bit.iso",
+              "size": 3271557120,
+              "checksum": {
+                "type": "sha256",
+                "value": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25",
+                "url": "https://pub.linuxmint.io/stable/27/sha256sum.txt"
+              },
+              "signatureUrl": "https://pub.linuxmint.io/stable/27/sha256sum.txt.gpg",
+              "torrentUrl": "https://www.linuxmint.com/torrents/linuxmint-27-xfce-64bit.iso.torrent"
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "22.3",
       "channel": "lts",
