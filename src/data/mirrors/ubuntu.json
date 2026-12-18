@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -57,6 +57,14 @@
       "url": "https://ubuntu.anexia.at/ubuntu-releases/",
       "country": "AT",
       "name": "ANEXIA Internetdienstleistungs GmbH",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://ubuntu.lagis.at/releases/",
+      "country": "AT",
+      "name": "Linz Strom Gas Wärme GmbH",
       "lat": null,
       "lon": null,
       "score": null
@@ -193,14 +201,6 @@
       "url": "https://mirror.hypehost.com.br/ubuntu-releases/",
       "country": "BR",
       "name": "HypeHost",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.pop-sc.rnp.br/mirror/ubuntu-releases/",
-      "country": "BR",
-      "name": "PoP-SC/RNP",
       "lat": null,
       "lon": null,
       "score": null
@@ -1201,14 +1201,6 @@
       "url": "https://ftp.maru.co.jp/ubuntu-releases/",
       "country": "JP",
       "name": "OTO GK",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://ftp.riken.jp/Linux/ubuntu-releases/",
-      "country": "JP",
-      "name": "RIKEN",
       "lat": null,
       "lon": null,
       "score": null
@@ -2238,6 +2230,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.math.princeton.edu/pub/ubuntu-iso/",
+      "country": "US",
+      "name": "Princeton Mathematics",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.mrjester.net/ubuntu/release/",
       "country": "US",
       "name": "MrJester",
@@ -2257,14 +2257,6 @@
       "url": "https://mirror.pilotfiber.com/ubuntu-iso/",
       "country": "US",
       "name": "Pilot Fiber",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.pnl.gov/releases/",
-      "country": "US",
-      "name": "Pacific NorthWest National Lab",
       "lat": null,
       "lon": null,
       "score": null

@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrors.alpinelinux.org/mirrors.json"
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "mirrors": [
     {
       "url": "https://mirror.alwyzon.net/alpine/",
@@ -438,6 +438,14 @@
       "score": null
     },
     {
+      "url": "https://eu.edge.kernel.org/alpine/",
+      "country": "NL",
+      "name": "eu.edge.kernel.org",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://ftp.nluug.nl/pub/os/Linux/distr/alpine/",
       "country": "NL",
       "name": "ftp.nluug.nl",
@@ -566,14 +574,6 @@
       "score": null
     },
     {
-      "url": "https://mirror.kku.ac.th/alpine/",
-      "country": "TH",
-      "name": "Khon Kaen University",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://mirror.verinomi.com/alpine/",
       "country": "TR",
       "name": "mirror.verinomi.com",
@@ -630,9 +630,9 @@
       "score": null
     },
     {
-      "url": "https://dl-cdn.alpinelinux.org/alpine/",
+      "url": "https://cdn.alpinelinux.org/",
       "country": "US",
-      "name": "dl-cdn.alpinelinux.org",
+      "name": "cdn.alpinelinux.org",
       "lat": null,
       "lon": null,
       "score": null
@@ -670,9 +670,9 @@
       "score": null
     },
     {
-      "url": "https://mirror.pilotfiber.com/alpinelinux/",
+      "url": "https://mirrors.edge.kernel.org/alpine/",
       "country": "US",
-      "name": "Pilot",
+      "name": "na.edge.kernel.org",
       "lat": null,
       "lon": null,
       "score": null
