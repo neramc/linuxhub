@@ -5,7 +5,7 @@
     "https://get.opensuse.org/api/v0/distributions.json",
     "https://endoflife.date/opensuse"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "mirrors": [
     {
       "url": "https://opensuse.ucom.am/",
@@ -59,6 +59,14 @@
       "url": "https://pkg.adfinis.com/opensuse/",
       "country": "CH",
       "name": "pkg.adfinis.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.sjtu.edu.cn/opensuse/",
+      "country": "CN",
+      "name": "mirror.sjtu.edu.cn",
       "lat": null,
       "lon": null,
       "score": null

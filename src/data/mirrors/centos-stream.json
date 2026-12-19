@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrormanager.fedoraproject.org/mirrors/CentOS?page_size=500&page_number=1"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "mirrors": [
     {
       "url": "https://mirrors.teamcloud.am/centos-stream/",
@@ -206,6 +206,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.rabisu.com/mirrors/centos-stream/",
+      "country": "DE",
+      "name": "mirror.rabisu.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.stadtwerke-soest.de/centos-stream/",
       "country": "DE",
       "name": "mirror.stadtwerke-soest.de",
@@ -249,14 +257,6 @@
       "url": "https://mirrors.xtom.ee/centos-stream/",
       "country": "EE",
       "name": "mirrors.xtom.ee",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://fr2.rpmfind.net/linux/centos-stream/",
-      "country": "FR",
-      "name": "fr2.rpmfind.net",
       "lat": null,
       "lon": null,
       "score": null
