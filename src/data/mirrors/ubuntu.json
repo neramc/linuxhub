@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -113,6 +113,14 @@
       "url": "https://mirror.ourhost.az/ubuntu-releases/",
       "country": "AZ",
       "name": "OUR Host",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.yer.az/ubuntu/releases/",
+      "country": "AZ",
+      "name": "YER Hosting",
       "lat": null,
       "lon": null,
       "score": null
@@ -393,6 +401,14 @@
       "url": "https://mirrors.qlu.edu.cn/ubuntu-releases/",
       "country": "CN",
       "name": "Qilu Univertity of Technology",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirrors.sjtug.sjtu.edu.cn/ubuntu-cd/",
+      "country": "CN",
+      "name": "Shanghai Jiao Tong University Linux User Group",
       "lat": null,
       "lon": null,
       "score": null
@@ -1230,6 +1246,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.hashy0917.net/ubuntu-releases/",
+      "country": "JP",
+      "name": "hashy10G",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.kairun.jp/ubuntu-releases/",
       "country": "JP",
       "name": "Kairun Services (amd64)",
@@ -1313,14 +1337,6 @@
       "url": "https://mirror.koreapixel.kr/ubuntu-releases/",
       "country": "KR",
       "name": "Daon Mirror",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.krfoss.org/ubuntu-releases/",
-      "country": "KR",
-      "name": "ROKFOSS PROJECT - CD",
       "lat": null,
       "lon": null,
       "score": null
@@ -2001,14 +2017,6 @@
       "url": "https://ftp.ubuntu-tw.net/ubuntu-releases/",
       "country": "TW",
       "name": "Ubuntu-TW",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.ossplanet.net/ubuntu-releases/",
-      "country": "TW",
-      "name": "OSSPlanet",
       "lat": null,
       "lon": null,
       "score": null

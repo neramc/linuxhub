@@ -9,7 +9,7 @@
     "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-netinst-arm64.iso?mirrorlist",
     "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-purple-amd64.iso?mirrorlist"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "mirrors": [
     {
       "url": "https://kali.itsec.am/kali-images/",
@@ -204,6 +204,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.vsm.sh/kali-images/",
+      "country": "DE",
+      "name": "mirror.vsm.sh",
+      "lat": 53.6148,
+      "lon": 10.4046,
+      "score": null
+    },
+    {
       "url": "https://mirrors.dotsrc.org/kali-images/",
       "country": "DK",
       "name": "mirrors.dotsrc.org",
@@ -273,6 +281,14 @@
       "name": "mirror.vinehost.net",
       "lat": 51.5081,
       "lon": -0.1278,
+      "score": null
+    },
+    {
+      "url": "https://ftp.cc.uoc.gr/mirrors/linux/kali/kali-images/",
+      "country": "GR",
+      "name": "ftp.cc.uoc.gr",
+      "lat": 35.3277,
+      "lon": 25.0615,
       "score": null
     },
     {
@@ -388,14 +404,6 @@
       "score": null
     },
     {
-      "url": "https://ftp.nluug.nl/os/Linux/distr/kali-images/",
-      "country": "NL",
-      "name": "ftp.nluug.nl",
-      "lat": 52.3824,
-      "lon": 4.8995,
-      "score": null
-    },
-    {
       "url": "https://mirror.hacker.nl/kali-images/",
       "country": "NL",
       "name": "mirror.hacker.nl",
@@ -412,25 +420,9 @@
       "score": null
     },
     {
-      "url": "https://hlzmel.fsmg.org.nz/kali-images/",
-      "country": "NZ",
-      "name": "hlzmel.fsmg.org.nz",
-      "lat": -42.0009,
-      "lon": 173.998,
-      "score": null
-    },
-    {
       "url": "https://mirror.2degrees.nz/kali-images/",
       "country": "NZ",
       "name": "mirror.2degrees.nz",
-      "lat": -42.0009,
-      "lon": 173.998,
-      "score": null
-    },
-    {
-      "url": "https://wlglam.fsmg.org.nz/kali-images/",
-      "country": "NZ",
-      "name": "wlglam.fsmg.org.nz",
       "lat": -42.0009,
       "lon": 173.998,
       "score": null
