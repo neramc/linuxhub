@@ -9,7 +9,7 @@
     "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-netinst-arm64.iso?mirrorlist",
     "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-purple-amd64.iso?mirrorlist"
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "mirrors": [
     {
       "url": "https://kali.itsec.am/kali-images/",
@@ -17,6 +17,22 @@
       "name": "kali.itsec.am",
       "lat": 40.25,
       "lon": 45,
+      "score": null
+    },
+    {
+      "url": "https://kali.mirror1.gnc.am/kali-images/",
+      "country": "AM",
+      "name": "kali.mirror1.gnc.am",
+      "lat": 40.1814,
+      "lon": 44.5102,
+      "score": null
+    },
+    {
+      "url": "https://kali.mirror2.gnc.am/kali-images/",
+      "country": "AM",
+      "name": "kali.mirror2.gnc.am",
+      "lat": 40.1814,
+      "lon": 44.5102,
       "score": null
     },
     {
@@ -228,6 +244,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.cspacehostings.com/kali-images/",
+      "country": "EE",
+      "name": "mirror.cspacehostings.com",
+      "lat": 59,
+      "lon": 26,
+      "score": null
+    },
+    {
       "url": "https://mirror.es.cdn-perfprod.com/kali-images/",
       "country": "ES",
       "name": "mirror.es.cdn-perfprod.com",
@@ -340,14 +364,6 @@
       "score": null
     },
     {
-      "url": "https://mirror.siwoo.org/kali-images/",
-      "country": "KR",
-      "name": "mirror.siwoo.org",
-      "lat": 35.2119,
-      "lon": 126.8545,
-      "score": null
-    },
-    {
       "url": "https://mirror.techlabs.co.kr/kali-images/",
       "country": "KR",
       "name": "mirror.techlabs.co.kr",
@@ -372,19 +388,19 @@
       "score": null
     },
     {
-      "url": "https://mirror.zzunipark.com/kali-images/",
-      "country": "KR",
-      "name": "mirror.zzunipark.com",
-      "lat": 37.5112,
-      "lon": 126.9741,
-      "score": null
-    },
-    {
       "url": "https://mirror2.keiminem.com/kali-images/",
       "country": "KR",
       "name": "mirror2.keiminem.com",
       "lat": 37.5112,
       "lon": 126.9741,
+      "score": null
+    },
+    {
+      "url": "https://mirror2.krfoss.org/kali-images/",
+      "country": "KR",
+      "name": "mirror2.krfoss.org",
+      "lat": 35.8237,
+      "lon": 127.1476,
       "score": null
     },
     {
@@ -404,6 +420,14 @@
       "score": null
     },
     {
+      "url": "https://ftp.nluug.nl/os/Linux/distr/kali-images/",
+      "country": "NL",
+      "name": "ftp.nluug.nl",
+      "lat": 52.3824,
+      "lon": 4.8995,
+      "score": null
+    },
+    {
       "url": "https://mirror.hacker.nl/kali-images/",
       "country": "NL",
       "name": "mirror.hacker.nl",
@@ -420,9 +444,25 @@
       "score": null
     },
     {
+      "url": "https://hlzmel.fsmg.org.nz/kali-images/",
+      "country": "NZ",
+      "name": "hlzmel.fsmg.org.nz",
+      "lat": -42.0009,
+      "lon": 173.998,
+      "score": null
+    },
+    {
       "url": "https://mirror.2degrees.nz/kali-images/",
       "country": "NZ",
       "name": "mirror.2degrees.nz",
+      "lat": -42.0009,
+      "lon": 173.998,
+      "score": null
+    },
+    {
+      "url": "https://wlglam.fsmg.org.nz/kali-images/",
+      "country": "NZ",
+      "name": "wlglam.fsmg.org.nz",
       "lat": -42.0009,
       "lon": 173.998,
       "score": null
