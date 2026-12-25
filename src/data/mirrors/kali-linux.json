@@ -3,13 +3,13 @@
   "sources": [
     "https://www.kali.org/get-kali/",
     "https://cdimage.kali.org/README?mirrorstats",
-    "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-amd64.iso?mirrorlist",
-    "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-netinst-amd64.iso?mirrorlist",
-    "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-arm64.iso?mirrorlist",
-    "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-netinst-arm64.iso?mirrorlist",
-    "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-purple-amd64.iso?mirrorlist"
+    "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-amd64.iso?mirrorlist",
+    "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-netinst-amd64.iso?mirrorlist",
+    "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-arm64.iso?mirrorlist",
+    "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-netinst-arm64.iso?mirrorlist",
+    "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-purple-amd64.iso?mirrorlist"
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "mirrors": [
     {
       "url": "https://kali.itsec.am/kali-images/",
@@ -388,19 +388,19 @@
       "score": null
     },
     {
-      "url": "https://mirror2.keiminem.com/kali-images/",
+      "url": "https://mirror.zzunipark.com/kali-images/",
       "country": "KR",
-      "name": "mirror2.keiminem.com",
+      "name": "mirror.zzunipark.com",
       "lat": 37.5112,
       "lon": 126.9741,
       "score": null
     },
     {
-      "url": "https://mirror2.krfoss.org/kali-images/",
+      "url": "https://mirror2.keiminem.com/kali-images/",
       "country": "KR",
-      "name": "mirror2.krfoss.org",
-      "lat": 35.8237,
-      "lon": 127.1476,
+      "name": "mirror2.keiminem.com",
+      "lat": 37.5112,
+      "lon": 126.9741,
       "score": null
     },
     {
@@ -417,14 +417,6 @@
       "name": "mirror.lagoon.nc",
       "lat": -21.5,
       "lon": 165.5,
-      "score": null
-    },
-    {
-      "url": "https://ftp.nluug.nl/os/Linux/distr/kali-images/",
-      "country": "NL",
-      "name": "ftp.nluug.nl",
-      "lat": 52.3824,
-      "lon": 4.8995,
       "score": null
     },
     {
@@ -665,14 +657,6 @@
       "name": "kali.koyanet.lv",
       "lat": 56.9473,
       "lon": 24.0979,
-      "score": null
-    },
-    {
-      "url": "https://mirror.krfoss.org/kali-images/",
-      "country": null,
-      "name": "mirror.krfoss.org",
-      "lat": 37.5112,
-      "lon": 126.9741,
       "score": null
     }
   ]
