@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -337,6 +337,14 @@
       "url": "https://mirror.solnet.ch/ubuntu-releases/",
       "country": "CH",
       "name": "BSE Software GmbH, SolNet",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://elmirror.cl/ubuntu-releases/",
+      "country": "CL",
+      "name": "ElMirror.cl",
       "lat": null,
       "lon": null,
       "score": null
@@ -1494,14 +1502,6 @@
       "score": null
     },
     {
-      "url": "https://ftp.nluug.nl/os/Linux/distr/ubuntu-releases/",
-      "country": "NL",
-      "name": "Nluug",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://ftp.snt.utwente.nl/pub/linux/ubuntu-releases/",
       "country": "NL",
       "name": "University of Twente",
@@ -2009,6 +2009,14 @@
       "url": "https://free.nchc.org.tw/ubuntu-cd/",
       "country": "TW",
       "name": "NCHC, Taiwan",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://ftp.tc.edu.tw/iso/Ubuntu/",
+      "country": "TW",
+      "name": "TaiChung City Education Network Center",
       "lat": null,
       "lon": null,
       "score": null

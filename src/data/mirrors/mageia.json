@@ -7,7 +7,7 @@
     "https://mirrors.mageia.org/api/mageia.10.i686.list",
     "https://mirrors.mageia.org/api/mageia.10.x86_64.list"
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "mirrors": [
     {
       "url": "https://mirror.aarnet.edu.au/pub/mageia/",
@@ -146,6 +146,14 @@
       "score": null
     },
     {
+      "url": "https://ftp.nluug.nl/pub/os/Linux/distr/mageia/",
+      "country": "NL",
+      "name": "ftp.nluug.nl",
+      "lat": 52.5,
+      "lon": 5.75,
+      "score": null
+    },
+    {
       "url": "https://ftp.icm.edu.pl/pub/Linux/sunsite/distributions/mageia/",
       "country": "PL",
       "name": "ftp.icm.edu.pl",
@@ -183,14 +191,6 @@
       "name": "free.nchc.org.tw",
       "lat": 24.805,
       "lon": 120.982,
-      "score": null
-    },
-    {
-      "url": "https://distrohub.kyiv.ua/mageia/",
-      "country": "UA",
-      "name": "distrohub.kyiv.ua",
-      "lat": 50.45,
-      "lon": 30.5233,
       "score": null
     },
     {
@@ -234,17 +234,17 @@
       "score": null
     },
     {
-      "url": "https://fr2.rpmfind.net/linux/mageia/",
+      "url": "https://distrohub.kyiv.ua/mageia/",
       "country": null,
-      "name": "fr2.rpmfind.net",
+      "name": "distrohub.kyiv.ua",
       "lat": null,
       "lon": null,
       "score": null
     },
     {
-      "url": "https://ftp.nluug.nl/pub/os/Linux/distr/mageia/",
+      "url": "https://fr2.rpmfind.net/linux/mageia/",
       "country": null,
-      "name": "ftp.nluug.nl",
+      "name": "fr2.rpmfind.net",
       "lat": null,
       "lon": null,
       "score": null
