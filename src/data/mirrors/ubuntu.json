@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -209,6 +209,14 @@
       "url": "https://mirror.hypehost.com.br/ubuntu-releases/",
       "country": "BR",
       "name": "HypeHost",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.pop-sc.rnp.br/mirror/ubuntu-releases/",
+      "country": "BR",
+      "name": "PoP-SC/RNP",
       "lat": null,
       "lon": null,
       "score": null
@@ -1702,14 +1710,6 @@
       "score": null
     },
     {
-      "url": "https://mirrors.nav.ro/ubuntu-releases/",
-      "country": "RO",
-      "name": "NAV Communications",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://mirrors.nxthost.com/ubuntu-releases/",
       "country": "RO",
       "name": "NXTHOST.COM",
@@ -2265,6 +2265,14 @@
       "url": "https://mirror.pilotfiber.com/ubuntu-iso/",
       "country": "US",
       "name": "Pilot Fiber",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.pnl.gov/releases/",
+      "country": "US",
+      "name": "Pacific NorthWest National Lab",
       "lat": null,
       "lon": null,
       "score": null
