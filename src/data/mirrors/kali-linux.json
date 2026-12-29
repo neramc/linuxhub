@@ -9,7 +9,7 @@
     "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-netinst-arm64.iso?mirrorlist",
     "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-purple-amd64.iso?mirrorlist"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "mirrors": [
     {
       "url": "https://kali.itsec.am/kali-images/",
@@ -47,6 +47,14 @@
       "url": "https://mirror.ourhost.az/kali-images/",
       "country": "AZ",
       "name": "mirror.ourhost.az",
+      "lat": 40.3771,
+      "lon": 49.8875,
+      "score": null
+    },
+    {
+      "url": "https://mirror.yer.az/kali-images/",
+      "country": "AZ",
+      "name": "mirror.yer.az",
       "lat": 40.3771,
       "lon": 49.8875,
       "score": null
@@ -295,8 +303,8 @@
       "url": "https://mirror.vinehost.net/kali-images/",
       "country": "GB",
       "name": "mirror.vinehost.net",
-      "lat": 51.5081,
-      "lon": -0.1278,
+      "lat": 50.7143,
+      "lon": -1.8816,
       "score": null
     },
     {
@@ -412,14 +420,6 @@
       "score": null
     },
     {
-      "url": "https://ftp.nluug.nl/os/Linux/distr/kali-images/",
-      "country": "NL",
-      "name": "ftp.nluug.nl",
-      "lat": 52.3824,
-      "lon": 4.8995,
-      "score": null
-    },
-    {
       "url": "https://mirror.hacker.nl/kali-images/",
       "country": "NL",
       "name": "mirror.hacker.nl",
@@ -527,8 +527,8 @@
       "url": "https://kali.cs.nycu.edu.tw/kali-images/",
       "country": "TW",
       "name": "kali.cs.nycu.edu.tw",
-      "lat": 24,
-      "lon": 121,
+      "lat": 24.8065,
+      "lon": 120.9706,
       "score": null
     },
     {

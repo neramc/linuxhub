@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrors.almalinux.org/"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "mirrors": [
     {
       "url": "https://mirror.sitsa.com.ar/almalinux/",
@@ -121,14 +121,6 @@
       "url": "https://mirror.ourhost.az/almalinux/",
       "country": "AZ",
       "name": "mirror.ourhost.az",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.yer.az/almalinux/",
-      "country": "AZ",
-      "name": "mirror.yer.az",
       "lat": null,
       "lon": null,
       "score": null
@@ -286,25 +278,9 @@
       "score": null
     },
     {
-      "url": "https://mirror.hep.gg/almalinux/",
-      "country": "CA",
-      "name": "mirror.hep.gg",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://mirror.mtl2.ca.leaseweb.net/almalinux/",
       "country": "CA",
       "name": "mirror.mtl2.ca.leaseweb.net",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://mirror.rcg.sfu.ca/AlmaLinux/",
-      "country": "CA",
-      "name": "mirror.rcg.sfu.ca",
       "lat": null,
       "lon": null,
       "score": null
@@ -374,6 +350,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.nyist.edu.cn/almalinux/",
+      "country": "CN",
+      "name": "mirror.nyist.edu.cn",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.sjtu.edu.cn/almalinux/",
       "country": "CN",
       "name": "mirror.sjtu.edu.cn",
@@ -382,17 +366,33 @@
       "score": null
     },
     {
-      "url": "https://mirrors.qlu.edu.cn/almalinux/",
+      "url": "https://mirrors.aliyun.com/almalinux/",
       "country": "CN",
-      "name": "mirrors.qlu.edu.cn",
+      "name": "mirrors.aliyun.com",
       "lat": null,
       "lon": null,
       "score": null
     },
     {
-      "url": "https://mirrors.zju.edu.cn/almalinux/",
+      "url": "https://mirrors.hit.edu.cn/almalinux/",
       "country": "CN",
-      "name": "mirrors.zju.edu.cn",
+      "name": "mirrors.hit.edu.cn",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirrors.nju.edu.cn/almalinux/",
+      "country": "CN",
+      "name": "mirrors.nju.edu.cn",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirrors.qlu.edu.cn/almalinux/",
+      "country": "CN",
+      "name": "mirrors.qlu.edu.cn",
       "lat": null,
       "lon": null,
       "score": null
@@ -1102,14 +1102,6 @@
       "score": null
     },
     {
-      "url": "https://ftp.sakura.ad.jp/almalinux/",
-      "country": "JP",
-      "name": "ftp.sakura.ad.jp",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://ftp.udx.icscoe.jp/Linux/almalinux/",
       "country": "JP",
       "name": "ftp.udx.icscoe.jp",
@@ -1177,6 +1169,14 @@
       "url": "https://mirror.sabay.com.kh/almalinux/",
       "country": "KH",
       "name": "mirror.sabay.com.kh",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.elice.io/almalinux/",
+      "country": "KR",
+      "name": "mirror.elice.io",
       "lat": null,
       "lon": null,
       "score": null
@@ -1854,14 +1854,6 @@
       "score": null
     },
     {
-      "url": "https://mirror.aptus.co.tz/pub/almalinux/",
-      "country": "TZ",
-      "name": "mirror.aptus.co.tz",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
       "url": "https://almalinux-mirror.freehost.com.ua/",
       "country": "UA",
       "name": "almalinux-mirror.freehost.com.ua",
@@ -2481,6 +2473,14 @@
       "url": "https://ord.mirror.rackspace.com/almalinux/",
       "country": "US",
       "name": "ord.mirror.rackspace.com",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://pit.mirror.jurassicinnovations.com/almalinux/",
+      "country": "US",
+      "name": "pit.mirror.jurassicinnovations.com",
       "lat": null,
       "lon": null,
       "score": null
