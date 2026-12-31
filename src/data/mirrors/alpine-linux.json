@@ -3,7 +3,7 @@
   "sources": [
     "https://mirrors.alpinelinux.org/mirrors.json"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "mirrors": [
     {
       "url": "https://mirror.alwyzon.net/alpine/",
@@ -593,6 +593,14 @@
       "url": "https://mirror.tux.si/alpine/",
       "country": "SI",
       "name": "mirror.tux.si",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://tux.rainside.sk/alpine/",
+      "country": "SK",
+      "name": "Rainside",
       "lat": null,
       "lon": null,
       "score": null
