@@ -3,7 +3,7 @@
   "sources": [
     "https://api.launchpad.net/devel/ubuntu/cdimage_mirrors"
   ],
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "mirrors": [
     {
       "url": "https://ae.releases.ubuntu.com/",
@@ -889,6 +889,14 @@
       "url": "https://mirror.freethought-internet.co.uk/ubuntu-releases/",
       "country": "GB",
       "name": "Freethought Internet",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
+      "url": "https://mirror.marcusn.net/ubuntu-releases/",
+      "country": "GB",
+      "name": "Marcus N",
       "lat": null,
       "lon": null,
       "score": null
@@ -2022,6 +2030,14 @@
       "score": null
     },
     {
+      "url": "https://mirror.ossplanet.net/ubuntu-releases/",
+      "country": "TW",
+      "name": "OSSPlanet",
+      "lat": null,
+      "lon": null,
+      "score": null
+    },
+    {
       "url": "https://mirror.twds.com.tw/ubuntu-releases/",
       "country": "TW",
       "name": "Taiwan Digital Streaming Co.",
@@ -2545,14 +2561,6 @@
       "url": "https://ubuntu.mirror.shastacoe.net/ubuntu-releases/",
       "country": "US",
       "name": "Shasta County Office of Education",
-      "lat": null,
-      "lon": null,
-      "score": null
-    },
-    {
-      "url": "https://ubuntu.mirrors.hoobly.com/",
-      "country": "US",
-      "name": "Hoobly Classifieds",
       "lat": null,
       "lon": null,
       "score": null
